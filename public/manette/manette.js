@@ -62,11 +62,19 @@
     };
   }
 
+  // Garde-fou : un appui commencé sur l'écran précédent (doigt resté sur le buzzer) ou un
+  // double appui réflexe ne doit jamais valider un bouton de l'écran qui vient d'apparaître.
+  let appui = 0, ouvertA = 0;
+  const armer = (ms) => { ouvertA = performance.now() + ms; };
+  const bloquer = (e) => { e.stopImmediatePropagation(); e.preventDefault(); };
+  addEventListener('pointerdown', (e) => { appui = performance.now(); if (appui < ouvertA && ecran.contains(e.target)) bloquer(e); }, true);
+  addEventListener('click', (e) => { if (e.detail !== 0 && appui < ouvertA && ecran.contains(e.target)) bloquer(e); }, true);
+
   function changer(nom) { if (nettoyer) { try { nettoyer(); } catch {} } nettoyer = null; temporaire = null; courant = nom; ecran.className = 'e-' + nom; ecran.innerHTML = ''; }
   function afficher(nom, d, temps) {
     if (nom === 'salon' && courant === 'salon') { E.salon(d); return; }
-    if (nom === courant && E[nom].maj) { E[nom].maj(d); return; }
-    changer(nom); if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+    if (nom === courant && E[nom].maj) { if (d.aMoi) armer(250); E[nom].maj(d); return; }
+    changer(nom); armer(d.presse ? 500 : ['buzzer', 'pile', 'maintenir', 'joystick', 'simon', 'curseur'].includes(nom) ? 0 : 150); if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
     nettoyer = (E[nom] || E.attente)(d) || null;
     if (temps && !['maintenir', 'joystick', 'curseur', 'buzzer'].includes(nom)) { const b = document.createElement('div'); b.className = 'temps'; b.innerHTML = `<i style="animation-duration:${temps.total}ms;animation-delay:-${temps.total - temps.reste}ms"></i>`; ecran.prepend(b); }
     const g = $('#givre'); g.hidden = !d.gele; if (d.gele) geler(g);
@@ -98,7 +106,7 @@
     },
     cadeaux(d) { ecran.innerHTML = `<p class="t">${esc(d.capitaine)} choisit une porte. C’est le moment de jouer un cadeau, ou de le garder.</p>${listeCadeaux(d)}`; brancherCadeaux(d); },
     qcm(d) {
-      ecran.innerHTML = `<p class="question">${esc(d.q)}</p><div class="reponses">${d.options.map((o, i) => `<button data-i="${i}" style="--t:${TEINTES[i]}" ${d.barre.includes(i) ? 'disabled' : ''}>${forme(i)}<span>${esc(o)}</span></button>`).join('')}</div>`;
+      ecran.innerHTML = `<p class="question">${esc(d.q)}</p><div class="reponses ${d.presse ? 'arrive' : ''}">${d.options.map((o, i) => `<button data-i="${i}" style="--t:${TEINTES[i]}" ${d.barre.includes(i) ? 'disabled' : ''}>${forme(i)}<span>${esc(o)}</span></button>`).join('')}</div>`;
       $$('[data-i]').forEach((b) => { b.onclick = () => { $$('[data-i]').forEach((x) => { x.disabled = true; }); b.classList.add('choisi'); vibre(30); env({ a: 'rep', i: +b.dataset.i }); }; });
     },
     buzzer(d) {

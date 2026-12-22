@@ -2,7 +2,7 @@ const { QUESTIONS } = require('../contenu/questions');
 const { preparer, barrer } = require('./commun');
 
 // Une manche de buzzer. `manches` : [{ qp, scene }]. Sert au buzzer classique et au blind test.
-async function partieBuzzer(jeu, manches, { entete, dureeEcoute, msReponse = 8000 }) {
+async function partieBuzzer(jeu, manches, { entete, dureeEcoute, msReponse = 9000 }) {
   for (let n = 0; n < manches.length; n++) {
     const { qp, scene } = manches[n];
     const elimines = new Set();

@@ -6,6 +6,7 @@ const path = require('path');
 const { spawn } = require('child_process');
 const { WebSocketServer } = require('ws');
 const { Jeu } = require('./jeu');
+const { preparerDossier } = require('./dossier');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
 const PORT_VOULU = Number(process.env.PORT) || 2412;
@@ -47,7 +48,7 @@ const serveur = http.createServer((req, res) => {
 });
 
 const jeu = new Jeu({
-  dossier: process.env.DONNEES || path.join(__dirname, '..', 'donnees'),
+  dossier: process.env.DONNEES || preparerDossier(path.join(__dirname, '..')),
   vitesse: Number(process.env.VITESSE) || 1,
 });
 const wss = new WebSocketServer({ server: serveur, maxPayload: 8192 });

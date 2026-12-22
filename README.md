@@ -26,7 +26,7 @@ Sans fichier ZIP (Mac, Linux ou développeurs) : installe [Node.js](https://node
 | Dernière carte | On suit la couleur ou le symbole, avec +2, +4, jokers et contre |
 | Douze flocons | Douze cartes cachées, le plus petit total gagne |
 
-Le classement général est gardé dans `donnees/classement.json`. Pour le conserver en changeant de version, copie le dossier `donnees`.
+Le classement général et la liste des questions déjà vues sont gardés dans ton dossier personnel (sous Windows : `%APPDATA%\Minuit moins une`). Ils suivent tout seuls quand tu changes de version du jeu.
 
 ## Si un téléphone ne se connecte pas
 
