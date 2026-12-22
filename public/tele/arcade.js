@@ -101,7 +101,7 @@
     const surv = () => { $('.surv', el).innerHTML = J.map((j) => `<span class="${d.survivants.includes(j.id) ? '' : 'ko'} ${(d.finis || []).includes(j.id) && d.survivants.includes(j.id) ? 'fait' : ''}" style="--c:${couleurDe(j.avatar)}">${avatar(j.avatar)}</span>`).join(''); };
     surv();
     if (d.phase === 'montre') d.suite.forEach((n, i) => l.push(setTimeout(() => { Son.boule(n); b[n].classList.add('on'); setTimeout(() => b[n].classList.remove('on'), d.pas * 0.62); }, 1400 + i * d.pas)));
-    return { maj: () => { surv(); $('.consigne-s', el).textContent = { joue: 'À vous de jouer !', point: `Encore ${d.survivants.length} en course`, montre: 'Regardez bien…', fini: '' }[d.phase]; if (d.phase === 'fini' && !$('.arrivee', el)) { d.ordre = J.map((j) => j.id).sort((x, y) => (d.gains[y] || 0) - (d.gains[x] || 0)); resultats(el, d, 'Quelle mémoire !'); } }, fin: () => l.forEach(clearTimeout) };
+    return { maj: () => { surv(); $('.consigne-s', el).textContent = { joue: 'À vous de jouer\u00a0!', point: `Encore ${d.survivants.length} en course`, montre: 'Regardez bien…', fini: '' }[d.phase]; if (d.phase === 'fini' && !$('.arrivee', el)) { d.ordre = J.map((j) => j.id).sort((x, y) => (d.gains[y] || 0) - (d.gains[x] || 0)); resultats(el, d, 'Quelle mémoire !'); } }, fin: () => l.forEach(clearTimeout) };
   };
 
   // ───── La hotte percée ─────
@@ -114,7 +114,7 @@
     const objet = (k, id, px, py, t) => {
       x.save(); x.translate(px, py); x.rotate(Math.sin(t / 260 + id) * 0.25);
       if (k === 'cadeau') { x.fillStyle = COUL[id % 4]; x.fillRect(-28, -24, 56, 50); x.fillStyle = 'rgba(0,0,0,.15)'; x.fillRect(6, -24, 22, 50); x.fillStyle = '#f6ecd8'; x.fillRect(-6, -24, 12, 50); x.fillRect(-28, -5, 56, 11); x.beginPath(); x.ellipse(-12, -31, 13, 8, 0.5, 0, 7); x.ellipse(12, -31, 13, 8, -0.5, 0, 7); x.fill(); }
-      else if (k === 'charbon') { x.fillStyle = '#10131c'; x.beginPath(); x.moveTo(-28, 8); x.lineTo(-16, -20); x.lineTo(10, -26); x.lineTo(30, -4); x.lineTo(20, 22); x.lineTo(-14, 25); x.fill(); x.fillStyle = '#3d4660'; x.beginPath(); x.moveTo(-16, -20); x.lineTo(10, -26); x.lineTo(2, -6); x.lineTo(-20, 0); x.fill(); x.strokeStyle = '#7f9cc0'; x.lineWidth = 2; x.stroke(); }
+      else if (k === 'charbon') { x.fillStyle = '#39415c'; x.beginPath(); x.moveTo(-28, 8); x.lineTo(-16, -20); x.lineTo(10, -26); x.lineTo(30, -4); x.lineTo(20, 22); x.lineTo(-14, 25); x.fill(); x.fillStyle = '#6d7897'; x.beginPath(); x.moveTo(-16, -20); x.lineTo(10, -26); x.lineTo(2, -6); x.lineTo(-20, 0); x.fill(); x.beginPath(); x.moveTo(-28, 8); x.lineTo(-16, -20); x.lineTo(10, -26); x.lineTo(30, -4); x.lineTo(20, 22); x.lineTo(-14, 25); x.closePath(); x.strokeStyle = '#ff7a66'; x.lineWidth = 4; x.stroke(); }
       else { x.fillStyle = '#f4b63f'; x.shadowColor = '#ffd873'; x.shadowBlur = 30; x.beginPath(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 15 : 36, g = (i * Math.PI) / 5 - Math.PI / 2; x.lineTo(Math.cos(g) * r, Math.sin(g) * r); } x.fill(); }
       x.restore();
     };

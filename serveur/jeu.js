@@ -20,6 +20,8 @@ const MODES = {
 };
 const DUREES = { courte: 8, normale: 14, grande: 20 };
 const MAX = 8;
+// Espaces insécables de la typographie française, pour qu'un « ! » ne passe jamais seul à la ligne.
+const typo = (s) => s.replace(/ ([!?:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 const melanger = (t) => { const a = [...t]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const auHasard = (t) => t[Math.floor(Math.random() * t.length)];
 
@@ -77,8 +79,8 @@ class Jeu {
   annulerTout() { const l = [...this.minuteurs]; this.minuteurs.clear(); for (const m of l) m.non(new PartieAnnulee()); }
 
   // ───── Envois ─────
-  envoyer(ws, o) { if (ws && ws.readyState === 1) ws.send(JSON.stringify(o)); }
-  versTele(o) { const s = JSON.stringify(o); for (const ws of this.teles) if (ws.readyState === 1) ws.send(s); }
+  envoyer(ws, o) { if (ws && ws.readyState === 1) ws.send(typo(JSON.stringify(o))); }
+  versTele(o) { const s = typo(JSON.stringify(o)); for (const ws of this.teles) if (ws.readyState === 1) ws.send(s); }
   temps(x) { return x.fin == null ? null : { reste: Math.max(0, x.fin - this.t) / this.vitesse, total: x.total / this.vitesse }; }
 
   tele(nom, data = {}, duree = null) {

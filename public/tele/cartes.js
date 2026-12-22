@@ -16,7 +16,7 @@
       const N = d.ordre.length;
       $('.sieges', el).innerHTML = d.ordre.map((id, i) => {
         const a = Math.PI / 2 + (i / N) * Math.PI * 2, n = d.nb[id];
-        return `<div class="siege ${d.tour === id ? 'actif' : ''}" style="left:${960 + Math.cos(a) * 700}px;top:${350 + Math.sin(a) * 262}px">${pastille(id)}<div class="eventail">${'<div class="ch dos"></div>'.repeat(Math.min(n, 9))}</div><b>${n} carte${n > 1 ? 's' : ''}</b>${d.annonces.includes(id) && n === 1 ? '<span class="une">Dernière carte !</span>' : ''}</div>`;
+        return `<div class="siege ${d.tour === id ? 'actif' : ''}" style="left:${960 + Math.cos(a) * 700}px;top:${350 + Math.sin(a) * 272}px">${pastille(id)}<div class="eventail">${'<div class="ch dos"></div>'.repeat(Math.min(n, 9))}</div><b>${n} carte${n > 1 ? 's' : ''}</b>${d.annonces.includes(id) && n === 1 ? '<span class="une">Dernière carte !</span>' : ''}</div>`;
       }).join('') + `<span class="fleche" style="position:absolute;left:1240px;top:560px;font-size:34px;font-weight:800">${d.sens > 0 ? '↻' : '↺'}</span>`;
     };
     rendre(); return { maj: rendre };

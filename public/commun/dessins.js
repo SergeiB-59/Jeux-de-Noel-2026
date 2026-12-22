@@ -83,7 +83,7 @@
     });
     return `<svg class="etoile ${cls}" viewBox="0 0 100 100" aria-hidden="true">${s}</svg>`;
   };
-  window.esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  window.esc = (s) => String(s == null ? '' : s).replace(/ ([!?:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   window.nb = (n) => Number(n).toLocaleString('fr-FR');
   window.signe = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + nb(Math.abs(n));
 })();

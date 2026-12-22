@@ -155,8 +155,8 @@
       $$('[data-i]').forEach((b) => { b.onpointerdown = (e) => { e.preventDefault(); vibre(20); b.classList.remove('flash'); void b.offsetWidth; b.classList.add('flash'); env({ a: 'boule', i: +b.dataset.i }); const p = $$('.points i')[n++]; if (p) p.className = 'on'; }; });
     },
     curseur(d) {
-      ecran.innerHTML = `<div class="glisse"><div class="moi-t" style="left:${d.x * 100}%">${avatar(moi ? moi.avatar : 'lutin')}</div><span>Glisse ton doigt</span></div>`; const z = $('.glisse'), t = $('.moi-t'); let dernier = 0, x = d.x;
-      const bouge = (e) => { if (e.type === 'pointermove' && e.pointerType === 'mouse' && !e.buttons) return; e.preventDefault(); const r = z.getBoundingClientRect(); x = Math.max(0, Math.min(1, (e.clientX - r.left - 30) / (r.width - 60))); t.style.left = x * 100 + '%'; const n = performance.now(); if (n - dernier > 30) { dernier = n; env({ a: 'pos', x: +x.toFixed(3) }); } };
+      ecran.innerHTML = `<div class="glisse"><div class="moi-t" style="left:calc(54px + ${d.x} * (100% - 108px))">${avatar(moi ? moi.avatar : 'lutin')}</div><span>Glisse ton doigt</span></div>`; const z = $('.glisse'), t = $('.moi-t'); let dernier = 0, x = d.x;
+      const bouge = (e) => { if (e.type === 'pointermove' && e.pointerType === 'mouse' && !e.buttons) return; e.preventDefault(); const r = z.getBoundingClientRect(); x = Math.max(0, Math.min(1, (e.clientX - r.left - 54) / (r.width - 108))); t.style.left = `calc(54px + ${x} * (100% - 108px))`; const n = performance.now(); if (n - dernier > 30) { dernier = n; env({ a: 'pos', x: +x.toFixed(3) }); } };
       z.onpointerdown = (e) => { z.setPointerCapture(e.pointerId); bouge(e); }; z.onpointermove = bouge; const r = setInterval(() => env({ a: 'pos', x: +x.toFixed(3) }), 250); return () => clearInterval(r);
     },
   };

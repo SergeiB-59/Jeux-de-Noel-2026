@@ -58,7 +58,10 @@ function reagir(jeu, j, nom, data) {
       boucle(260, () => {
         const h = jeu.hotte; if (!h) return;
         const moi = h.e[j.id];
-        const o = h.objets().filter((q) => q.k !== 'charbon' && q.y > 150 && q.y < 660).sort((a, b) => Math.abs(a.x - moi.x) - Math.abs(b.x - moi.x) + (a.y < b.y ? 60 : -60))[0];
+        // Chaque lutin suit sa propre cible, pour qu'ils ne se collent pas tous au même endroit.
+        const visibles = h.objets().filter((q) => q.k !== 'charbon' && q.y > 60 && q.y < 660);
+        let o = visibles.find((q) => q.id === moi.but);
+        if (!o) { o = visibles[Math.floor(Math.random() * visibles.length)]; moi.but = o && o.id; }
         if (o) jeu.surEntree(j, { a: 'pos', x: (o.x + alea(-45, 45)) / h.L });
       });
       break;
