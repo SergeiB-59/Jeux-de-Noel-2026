@@ -1,0 +1,26 @@
+// Airs du domaine public. Notation : note/durée en temps (« r » = silence).
+const M = (titre, genre, tempo, notes, info = '') => ({ titre, genre, tempo, notes, info });
+exports.MELODIES = [
+  M('Vive le vent', 'noel', 190, 'B4 B4 B4/2 B4 B4 B4/2 B4 D5 G4/1.5 A4/.5 B4/4 C5 C5 C5/1.5 C5/.5 C5 B4 B4 B4/.5 B4/.5 B4 A4 A4 B4 A4/2 D5/2', '« Jingle Bells » a été écrite pour Thanksgiving, pas pour Noël.'),
+  M('Douce nuit', 'noel', 130, 'G4/1.5 A4/.5 G4 E4/3 G4/1.5 A4/.5 G4 E4/3 D5/2 D5 B4/3 C5/2 C5 G4/3 A4/2 A4 C5/1.5 B4/.5 A4 G4/1.5 A4/.5 G4 E4/3', 'Jouée pour la première fois en Autriche, le 24 décembre 1818.'),
+  M('Mon beau sapin', 'noel', 110, 'C4 F4/.75 F4/.25 F4 G4 A4/.75 A4/.25 A4/1.5 A4/.5 G4/.5 A4/.5 Bb4 E4 G4 F4 r C4 F4/.75 F4/.25 F4 G4 A4/.75 A4/.25 A4/1.5 A4/.5 G4/.5 A4/.5 Bb4 E4 G4 F4'),
+  M('Les anges dans nos campagnes', 'noel', 150, 'A4 A4 A4 C5 C5/1.5 Bb4/.5 A4/2 A4 G4 A4 C5 A4/1.5 G4/.5 F4/2 A4 A4 A4 C5 C5/1.5 Bb4/.5 A4/2 A4 G4 A4 C5 A4/1.5 G4/.5 F4/2'),
+  M('We Wish You a Merry Christmas', 'noel', 170, 'D4 G4 G4/.5 A4/.5 G4/.5 F#4/.5 E4 E4 E4 A4 A4/.5 B4/.5 A4/.5 G4/.5 F#4 D4 D4 B4 B4/.5 C5/.5 B4/.5 A4/.5 G4 E4 D4/.5 D4/.5 E4 A4 F#4 G4/2'),
+  M('Joy to the World', 'noel', 110, 'C5 B4/.75 A4/.25 G4/1.5 F4/.5 E4 D4 C4/1.5 G4/.5 A4/1.5 A4/.5 B4/1.5 B4/.5 C5/3'),
+  M('Deck the Halls', 'noel', 170, 'G4/1.5 F4/.5 E4 D4 C4 D4 E4 C4 D4/.5 E4/.5 F4/.5 D4/.5 E4/1.5 D4/.5 C4 B3 C4/2 G4/1.5 F4/.5 E4 D4 C4 D4 E4 C4 D4/.5 E4/.5 F4/.5 D4/.5 E4/1.5 D4/.5 C4 B3 C4/2'),
+  M('Amazing Grace', 'monde', 100, 'D4 G4/2 B4/.5 G4/.5 B4/2 A4 G4/2 E4 D4/2 D4 G4/2 B4/.5 G4/.5 B4/2 A4 D5/4'),
+  M('Au clair de la lune', 'enfance', 130, 'C4 C4 C4 D4 E4/2 D4/2 C4 E4 D4 D4 C4/4 C4 C4 C4 D4 E4/2 D4/2 C4 E4 D4 D4 C4/4'),
+  M('Frère Jacques', 'enfance', 140, 'C4 D4 E4 C4 C4 D4 E4 C4 E4 F4 G4/2 E4 F4 G4/2 G4/.5 A4/.5 G4/.5 F4/.5 E4 C4 G4/.5 A4/.5 G4/.5 F4/.5 E4 C4 C4 G3 C4/2 C4 G3 C4/2'),
+  M('Sur le pont d’Avignon', 'enfance', 160, 'F4 F4 F4/2 G4 G4 G4/2 A4 Bb4 C5 F4 E4 F4 G4 C4 F4 F4 F4/2 G4 G4 G4/2 A4 Bb4 C5 F4 G4 E4 F4/2'),
+  M('Ah ! vous dirai-je, maman', 'enfance', 140, 'C4 C4 G4 G4 A4 A4 G4/2 F4 F4 E4 E4 D4 D4 C4/2 G4 G4 F4 F4 E4 E4 D4/2', 'Mozart en a tiré douze variations. En anglais, c’est « Twinkle Twinkle Little Star ».'),
+  M('Joyeux anniversaire', 'enfance', 110, 'C4/.75 C4/.25 D4 C4 F4 E4/2 C4/.75 C4/.25 D4 C4 G4 F4/2 C4/.75 C4/.25 C5 A4 F4 E4 D4 Bb4/.75 Bb4/.25 A4 F4 G4 F4/2'),
+  M('La Marseillaise', 'monde', 112, 'D4/.25 D4/.75 D4/.25 G4 G4 A4 A4 D5/1.5 B4/.5 G4/.75 B4/.25 G4/.75 E4/.25 C5/2 A4/.75 F#4/.25 G4/2', 'Composée à Strasbourg par Rouget de Lisle, en 1792.'),
+  M('L’Hymne à la joie (Beethoven)', 'classique', 140, 'E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4/1.5 D4/.5 D4/2 E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4/1.5 C4/.5 C4/2'),
+  M('La Lettre à Élise (Beethoven)', 'classique', 140, 'E5/.5 D#5/.5 E5/.5 D#5/.5 E5/.5 B4/.5 D5/.5 C5/.5 A4 r/.5 C4/.5 E4/.5 A4/.5 B4 r/.5 E4/.5 G#4/.5 B4/.5 C5 r/.5 E4/.5 E5/.5 D#5/.5 E5/.5 D#5/.5 E5/.5 B4/.5 D5/.5 C5/.5 A4/2'),
+  M('La 5e symphonie (Beethoven)', 'classique', 150, 'r/.5 G4/.5 G4/.5 G4/.5 Eb4/3 r/.5 F4/.5 F4/.5 F4/.5 D4/4 r/.5 G4/.5 G4/.5 G4/.5 Eb4/.5 Ab4/.5 Ab4/.5 Ab4/.5 G4/.5 Eb5/.5 Eb5/.5 Eb5/.5 C5/3'),
+  M('La Petite Musique de nuit (Mozart)', 'classique', 140, 'G4 r/.5 D4/.5 G4 r/.5 D4/.5 G4/.5 D4/.5 G4/.5 B4/.5 D5 r C5 r/.5 A4/.5 C5 r/.5 A4/.5 C5/.5 A4/.5 F#4/.5 A4/.5 D4 r'),
+  M('Le Printemps (Vivaldi)', 'classique', 105, 'E4/.5 G#4/.5 G#4/.5 G#4/.5 F#4/.25 E4/.25 B4/1.5 B4/.25 A4/.25 G#4/.5 G#4/.5 G#4/.5 F#4/.25 E4/.25 B4/1.5 B4/.25 A4/.25 G#4/.5 A4/.25 B4/.25 A4/.5 G#4/.5 F#4/1'),
+  M('Le French cancan (Offenbach)', 'classique', 230, 'C5/2 D5/.5 F5/.5 E5/.5 D5/.5 G5 G5 G5/.5 A5/.5 E5/.5 F5/.5 D5 D5 D5/.5 F5/.5 E5/.5 D5/.5 C5/.5 C6/.5 B5/.5 A5/.5 G5/.5 F5/.5 E5/.5 D5/.5 C5/2 D5/.5 F5/.5 E5/.5 D5/.5 G5 G5 G5/.5 A5/.5 E5/.5 F5/.5 D5 D5 E5 D5 C5/2'),
+  M('Le Lac des cygnes (Tchaïkovski)', 'classique', 100, 'E5/2 A4/.5 B4/.5 C5/.5 D5/.5 E5/1.5 C5/.5 E5/1.5 C5/.5 E5/1.5 A4/.5 C5/.5 A4/.5 F4/.5 C5/.5 A4/3'),
+  M('La Marche nuptiale (Wagner)', 'classique', 100, 'G4 C5/.75 C5/.25 C5/2 G4 D5/.75 B4/.25 C5/2 G4 C5/.75 F5/.25 F5 E5/.75 D5/.25 C5 B4/.75 C5/.25 D5/2'),
+];

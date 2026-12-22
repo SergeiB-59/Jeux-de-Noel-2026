@@ -1,0 +1,27 @@
+{
+  "name": "minuit-moins-une",
+  "version": "1.0.0",
+  "description": "Le grand jeu de Noël : une télé, des téléphones, de 2 à 8 joueurs.",
+  "private": true,
+  "main": "serveur/index.js",
+  "scripts": {
+    "start": "node serveur/index.js",
+    "test": "node outils/partie-test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "*",
+    "@fontsource-variable/grenze-gotisch": "*",
+    "country-flag-icons": "^1.6.20",
+    "nosleep.js": "*",
+    "qrcode-generator": "*",
+    "simple-icons": "^16.41.0",
+    "topojson-client": "*",
+    "world-atlas": "*"
+  }
+}

@@ -1,0 +1,17 @@
+@font-face { font-family: 'Grenze'; src: url('/polices/grenze.woff2') format('woff2'); font-weight: 100 900; font-display: block; }
+@font-face { font-family: 'Bricolage'; src: url('/polices/bricolage.woff2') format('woff2'); font-weight: 200 800; font-display: block; }
+:root {
+  --nuit: #0d1c33; --encre: #14294a; --ardoise: #21406b; --brume: #7f9cc0;
+  --papier: #f6ecd8; --papier-ombre: #dccfb4; --encre-papier: #23304a;
+  --rouge: #d8402f; --ambre: #f4b63f; --sapin: #2f9a6f; --glace: #4ba3d6;
+  --titre: 'Grenze', serif; --texte: 'Bricolage', system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; }
+button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
+[hidden] { display: none !important; }
+
+/* Cartes à jouer, communes à la télé et aux téléphones. La taille se règle avec --l (largeur). */
+.ch, .cd { position: relative; display: inline-grid; place-items: center; width: var(--l); height: calc(var(--l) * 1.46); border-radius: calc(var(--l) * .12); border: calc(var(--l) * .06) solid #fff; background: var(--t); color: #fff; font: 800 calc(var(--l) * .5)/1 var(--texte); box-shadow: 0 3px 8px rgba(8,18,34,.45); flex: none; overflow: hidden; }
+.ch .forme { position: absolute; width: calc(var(--l) * .26); height: calc(var(--l) * .26); left: 7%; top: 5%; } .ch .forme.bas { left: auto; top: auto; right: 7%; bottom: 5%; } .ch b { text-shadow: 0 2px 0 rgba(0,0,0,.25); font-weight: 800; letter-spacing: -.04em; } .ch .icone { width: 1.15em; height: 1.15em; }
+.ch.joker { background: conic-gradient(#d8402f 0 25%, #4ba3d6 0 50%, #2f9a6f 0 75%, #f4b63f 0); } .ch.dos, .cd.dos { background: repeating-linear-gradient(45deg, #1f4a78 0 12%, #2a5f96 12% 24%); } .ch.dos::after, .cd.dos::after { content: '✶'; color: #fff3d2; font-size: calc(var(--l) * .6); }
+.cd.vide { background: none; border: 2px dashed #ffffff40; box-shadow: none; }
