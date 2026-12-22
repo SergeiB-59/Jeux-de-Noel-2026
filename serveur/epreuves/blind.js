@@ -30,6 +30,8 @@ module.exports = {
     if (!urls.some(Boolean)) jeu.sansExtraits = Date.now() + 120000;
     const tubes = candidats.map((c, i) => [c, urls[i]]).filter((x) => x[1]).slice(0, voulus).map(([c, u]) => enTube(c, u));
     const airs = jeu.registre.piocher('melodies', MELODIES, nb - tubes.length, (m) => m.titre).map(auCarillon);
-    await partieBuzzer(jeu, melanger([...tubes, ...airs]), { entete: { titre: 'Blind test', theme: 'musique', mode: 'son' }, dureeEcoute: () => 16000 });
+    await partieBuzzer(jeu, melanger([...tubes, ...airs]), { entete: { titre: 'Blind test', theme: 'musique', mode: 'son' }, dureeEcoute: () => 16000,
+      secours: () => { jeu.sansExtraits = Date.now() + 120000; return jeu.registre.piocher('melodies', MELODIES, 1, (m) => m.titre).map(auCarillon)[0]; },
+    });
   },
 };

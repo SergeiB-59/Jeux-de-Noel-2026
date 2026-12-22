@@ -5,7 +5,7 @@ Des planètes du système solaire|Mercure;Vénus;Mars;Jupiter;Saturne;Uranus;Nep
 Des fromages français|Comté;Reblochon;Saint-nectaire;Munster;Livarot;Époisses;Cantal|Gouda;Manchego;Pecorino
 Des villes d’Italie|Turin;Bologne;Vérone;Palerme;Gênes;Bari;Padoue|Split;Lugano;Porto
 Des capitales|Canberra;Ottawa;Ankara;Berne;Rabat;Wellington;Brasilia|Sydney;Zurich;Casablanca
-Des rois de France nommés Louis ont porté ces surnoms|Le Pieux;Le Bègue;Le Gros;Le Hutin;Le Bien-Aimé;Le Juste|Le Bel;Le Hardi;Le Chauve
+Des surnoms de rois de France nommés Louis|Le Pieux;Le Bègue;Le Gros;Le Hutin;Le Bien-Aimé;Le Juste|Le Bel;Le Hardi;Le Chauve
 Des pays traversés ou bordés par le Danube|Allemagne;Autriche;Slovaquie;Hongrie;Croatie;Serbie;Roumanie|Pologne;Italie;Suisse
 Des instruments à vent|Flûte;Hautbois;Clarinette;Basson;Tuba;Saxophone;Cor|Alto;Luth;Timbales
 Des instruments à cordes|Violon;Harpe;Contrebasse;Luth;Mandoline;Banjo;Alto|Ocarina;Célesta;Triangle

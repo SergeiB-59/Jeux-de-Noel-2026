@@ -93,7 +93,9 @@ window.Son = (() => {
   let extrait = null;
   function preparerExtrait(url, surErreur) {
     if (extrait) extrait.pause();
-    extrait = new Audio(); extrait.preload = 'auto'; extrait.src = url; extrait.onerror = () => { if (surErreur) surErreur(); };
+    extrait = new Audio(); extrait.preload = 'auto'; extrait.src = url; const a = extrait; let signale = false;
+    const rate = () => { if (signale || extrait !== a) return; signale = true; if (surErreur) surErreur(); };
+    a.onerror = rate; setTimeout(() => { if (a.readyState < 2) rate(); }, 7000); // réseau trop lent : on passe au titre suivant
   }
   function jouerExtrait(depuis = null) {
     if (!extrait) return; const a = extrait;

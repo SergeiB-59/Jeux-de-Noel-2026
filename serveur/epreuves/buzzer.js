@@ -2,7 +2,7 @@ const { tirer, echelle } = require('../contenu/reserve');
 const { preparer, barrer } = require('./commun');
 
 // Une manche de buzzer. `manches` : [{ qp, scene }]. Sert au buzzer classique et au blind test.
-async function partieBuzzer(jeu, manches, { entete, dureeEcoute, msReponse = 9000 }) {
+async function partieBuzzer(jeu, manches, { entete, dureeEcoute, msReponse = 9000, secours }) {
   for (let n = 0; n < manches.length; n++) {
     const { qp, scene } = manches[n];
     const elimines = new Set();
@@ -44,7 +44,10 @@ async function partieBuzzer(jeu, manches, { entete, dureeEcoute, msReponse = 900
       await jeu.attendre(1900);
     }
     jeu.surEntree = null;
-    if (jeu.extraitKo && gagnant == null) { continue; } // extrait introuvable : on passe au titre suivant
+    if (jeu.extraitKo && gagnant == null && secours) { // extrait illisible : un air au carillon prend sa place
+      for (let k = n; k < manches.length; k++) if (k === n || manches[k].scene.extrait) manches[k] = secours();
+      n--; continue;
+    }
     const gains = {};
     if (gagnant) { gains[gagnant.id] = jeu.gagner(gagnant, points); gagnant.stats.buzz++; gagnant.stats.bonnes++; }
     jeu.diffuserJoueurs();

@@ -53,3 +53,4 @@
 [data-mode=indices][data-phase=reponse] .quatre, [data-mode=indices][data-phase=revele] .quatre { opacity: 1; top: 150px; gap: 8px; } [data-mode=indices][data-phase=reponse] .quatre li, [data-mode=indices][data-phase=revele] .quatre li { min-height: 60px; padding: 6px 24px; font-size: 27px; } [data-mode=indices][data-phase=reponse] .quatre li b, [data-mode=indices][data-phase=revele] .quatre li b { font-size: 34px; }
 [data-mode=indices] .main { top: 440px; } [data-mode=indices] .tuiles { translate: 0 50px; }
 .etat-g { width: max-content; margin: 0 auto; padding: 6px 30px 8px; background: #0d1c33d9; border-radius: 12px; }
+.vinyle { top: 136px; } .vinyle + .enonce { transition: opacity .25s; } [data-mode=son][data-phase=reponse] .vinyle + .enonce, [data-mode=son][data-phase=revele] .vinyle + .enonce { opacity: 0; }

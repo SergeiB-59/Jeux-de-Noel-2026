@@ -19,14 +19,23 @@ Sans fichier ZIP (Mac, Linux ou développeurs) : installe [Node.js](https://node
 
 | Mode | Principe |
 |---|---|
-| La grande soirée | 12 épreuves, une étoile à six éclats, des cadeaux pour se venger, une finale à mises secrètes |
+| La grande soirée | Toutes les épreuves, une étoile à six éclats, des cadeaux pour se venger, une finale à mises secrètes |
+| Le grand plateau | Que des épreuves façon jeu télévisé : boule de neige, qui suis-je, glace qui craque, tribunal, bluff… |
+| L'ascension du sapin | Des questions de plus en plus dures, des cabanes pour se mettre à l'abri, un seul grappin |
+| Le mot défendu | Fais deviner un mot à voix haute sans dire les mots interdits (2 vrais joueurs au minimum, mieux à 3) |
+| Mimes & croquis | Mime ou dessine sur ton téléphone, les autres devinent |
+| Blind test | De vrais tubes et des airs célèbres au carillon |
 | Tour du monde | Monuments et silhouettes de pays à placer sur la carte |
 | Logo mystère | Un logo se dévoile, le premier qui buzze répond |
 | Arcade des lutins | Les cinq mini-jeux d'action à la suite |
 | Dernière carte | On suit la couleur ou le symbole, avec +2, +4, jokers et contre |
 | Douze flocons | Douze cartes cachées, le plus petit total gagne |
 
-Le classement général et la liste des questions déjà vues sont gardés dans ton dossier personnel (sous Windows : `%APPDATA%\Minuit moins une`). Ils suivent tout seuls quand tu changes de version du jeu.
+Dans la grande soirée, le meilleur de chaque manche gagne un éclat, et les épreuves et les questions sont tirées au hasard, en évitant celles que vous avez déjà vues.
+
+**Blind test :** le PC a besoin d'Internet pour jouer les tubes. Le jeu lit l'extrait de 30 secondes que Deezer ou Apple Music proposent en écoute libre, et ne garde rien. Sans Internet, il joue seulement les airs au carillon.
+
+Le classement général, tes propres questions et la liste des questions déjà vues sont gardés dans ton dossier personnel (sous Windows : `%APPDATA%\Minuit moins une`). Ils suivent tout seuls quand tu changes de version du jeu.
 
 ## Si un téléphone ne se connecte pas
 
@@ -37,13 +46,11 @@ Le classement général et la liste des questions déjà vues sont gardés dans 
 
 Si un téléphone se verrouille ou se ferme, il retrouve sa place et son score en rouvrant la page.
 
-## Ajouter ses propres questions
+## Ajouter ses propres thèmes et questions
 
-Ouvre `serveur/contenu/questions.js` avec le Bloc-notes et copie une ligne :
+Sur l'écran d'accueil du jeu, clique sur **Ajouter mes questions**. Tu peux créer un thème (« La famille »), y écrire tes questions une par une, ou en coller beaucoup d'un coup depuis Excel. Il faut au moins 4 questions pour jouer avec un nouveau thème.
 
-```js
-['Quel est le plat raté de Mamie en 2019 ?', 'La bûche', ['La dinde', 'Le gratin', 'Les huîtres'], 'On en parle encore.'],
-```
+Pour choisir les six thèmes d'une partie, clique sur **Je choisis** dans la partie « Thèmes ». Sinon, ils changent au hasard à chaque partie.
 
 ## Développement
 
@@ -51,4 +58,4 @@ Ouvre `serveur/contenu/questions.js` avec le Bloc-notes et copie une ligne :
 - `node outils/preparer-ressources.js` régénère la carte, les pays, les drapeaux et les logos.
 - `node outils/fabriquer-zip.js` fabrique le ZIP Windows dans `dist/`.
 
-Cartes : Natural Earth (domaine public). Drapeaux : country-flag-icons (MIT). Logos : Simple Icons (CC0) ; les marques appartiennent à leurs propriétaires. Polices : Grenze Gotisch et Bricolage Grotesque (OFL). QR code : qrcode-generator (MIT). Veille de l'écran : NoSleep.js (MIT).
+Cartes : Natural Earth (domaine public), images satellite NASA Blue Marble. Drapeaux : country-flag-icons (MIT). Logos : Simple Icons (CC0) ; les marques appartiennent à leurs propriétaires. Polices : Grenze Gotisch et Bricolage Grotesque (OFL). QR code : qrcode-generator (MIT). Veille de l'écran : NoSleep.js (MIT).

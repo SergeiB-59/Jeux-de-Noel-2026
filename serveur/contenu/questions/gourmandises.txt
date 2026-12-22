@@ -3,7 +3,7 @@
 1|De quel animal vient le lait du roquefort ?|La brebis|La vache|La chèvre|La bufflonne
 1|Avec quelle céréale fait-on le pop-corn ?|Le maïs|Le blé|Le riz|L’avoine
 1|De quel pays vient la pizza ?|L’Italie|L’Espagne|La Grèce|Les États-Unis
-1|Quel fruit donne-t-on pour faire du cidre ?|La pomme|La poire|Le raisin|Le coing
+1|Avec quel fruit fait-on du cidre ?|La pomme|La poire|Le raisin|Le coing
 1|Quel insecte fabrique le miel ?|L’abeille|La guêpe|Le bourdon|La fourmi
 1|Quel aliment est l’ingrédient principal des frites ?|La pomme de terre|Le panais|La patate douce|Le navet
 1|Quelle boisson chaude est à base de feuilles infusées ?|Le thé|Le café|Le chocolat|Le bouillon
@@ -30,13 +30,13 @@
 2|Quelle sauce contient des œufs, du beurre fondu et du citron ?|La hollandaise|La béchamel|La vinaigrette|La bolognaise
 2|Quel fruit trouve-t-on dans une tarte Tatin ?|La pomme|La poire|L’abricot|La fraise
 2|Comment appelle-t-on des pâtes en forme de papillon ?|Les farfalle|Les penne|Les fusilli|Les rigatoni
-3|Quelles herbes composent les « fines herbes » classiques, avec persil, ciboulette et cerfeuil ?|L’estragon|Le romarin|Le thym|La sauge
+3|Quelle herbe complète les « fines herbes », avec le persil, la ciboulette et le cerfeuil ?|L’estragon|Le romarin|Le thym|La sauge
 3|Quelle épice donne sa couleur jaune au curry ?|Le curcuma|Le cumin|Le paprika|La cardamome
 3|De quel arbre vient la cannelle ?|Le cannelier, par son écorce|Le muscadier, par ses fruits|Le giroflier, par ses fleurs|Le laurier, par ses feuilles
 3|D’où vient la vanille ?|D’une orchidée|D’un palmier|D’une rose|D’un cactus
 3|Quel fromage suisse est célèbre pour ses trous ?|L’emmental|Le gruyère suisse|L’appenzell|La raclette
 3|Quel cépage blanc domine en Bourgogne ?|Le chardonnay|Le sauvignon|Le riesling|Le chenin
-3|Quels cépages composent le champagne le plus classique, avec chardonnay et meunier ?|Le pinot noir|Le merlot|Le gamay|La syrah
+3|Quel est le troisième grand cépage du champagne, avec le chardonnay et le meunier ?|Le pinot noir|Le merlot|Le gamay|La syrah
 3|Quel chef français a inventé la soupe VGE aux truffes, en 1975 ?|Paul Bocuse|Joël Robuchon|Alain Ducasse|Michel Guérard
 3|Qu’est-ce que le « natto » japonais ?|Du soja fermenté|Des algues grillées|Du poisson séché|Un alcool de riz
 3|Quel poisson utilise-t-on pour la brandade de Nîmes ?|La morue|Le thon|La sardine|Le hareng

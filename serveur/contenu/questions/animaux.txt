@@ -35,7 +35,7 @@
 3|Combien d’estomacs, ou compartiments, compte celui de la vache ?|4|2|3|1
 3|Quelle est la couleur de la langue de la girafe, à l’avant ?|Bleu-noir|Rose vif|Blanche|Orange
 3|Quelle est la durée de gestation d’une éléphante, environ ?|22 mois|9 mois|12 mois|36 mois
-3|Quel animal ne peut pas sauter une fois adulte, du fait de son poids ?|L’éléphant|Le rhinocéros laineux|Le guépard|Le lama
+3|Quel animal ne peut pas sauter une fois adulte, du fait de son poids ?|L’éléphant|Le tigre|Le guépard|Le lama
 3|Quel est le plus grand reptile actuel ?|Le crocodile marin|L’anaconda|Le dragon de Komodo|La tortue luth
 3|Quel est le plus grand lézard du monde ?|Le dragon de Komodo|L’iguane vert|Le varan du Nil|Le basilic
 3|De quelle île les lémuriens sont-ils originaires ?|Madagascar|Bornéo|Sumatra|La Tasmanie
