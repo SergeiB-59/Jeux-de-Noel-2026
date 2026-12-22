@@ -257,11 +257,11 @@ class Jeu {
       for (const x of m.questions.slice(0, 500)) {
         const q = { q: texte(x.q, 180), b: texte(x.b, 60), f: (Array.isArray(x.f) ? x.f : []).map((y) => texte(y, 60)).filter(Boolean).slice(0, 3), niv: [1, 2, 3].includes(x.niv) ? x.niv : 2, info: texte(x.info, 200) };
         if (!q.q || !q.b || q.f.length < 3 || new Set([q.b, ...q.f].map((y) => y.toLowerCase())).size < 4 || l.length >= 1000) { refus++; continue; }
-        const i = l.findIndex((y) => y.q === (x.remplace || q.q)); if (i >= 0) l[i] = q; else l.push(q);
+        const i = l.findIndex((y) => y.q === (texte(x.remplace, 180) || q.q)); if (i >= 0) l[i] = q; else l.push(q);
       }
       if (refus) { this.registre.ecrirePerso(p); this.diffuserSalon(); return etat(refus === 1 ? 'Une question n’a pas été gardée : il faut un énoncé, une bonne réponse et trois mauvaises, toutes différentes.' : `${refus} questions n’ont pas été gardées : il faut une bonne réponse et trois mauvaises, toutes différentes.`); }
     } else if (m.a === 'ed-suppr') {
-      if (p.ajouts[m.theme]) p.ajouts[m.theme] = p.ajouts[m.theme].filter((x) => x.q !== m.q);
+      if (p.ajouts[m.theme]) p.ajouts[m.theme] = p.ajouts[m.theme].filter((x) => x.q !== texte(m.q, 180));
     } else if (m.a !== 'ed-lire') return;
     if (m.a !== 'ed-lire') { this.registre.ecrirePerso(p); this.diffuserSalon(); }
     etat();

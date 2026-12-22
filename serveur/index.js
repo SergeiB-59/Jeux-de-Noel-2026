@@ -12,7 +12,7 @@ const PUBLIC = path.join(__dirname, '..', 'public');
 const PORT_VOULU = Number(process.env.PORT) || 2412;
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
-  '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png', '.webmanifest': 'application/manifest+json',
+  '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.webmanifest': 'application/manifest+json',
 };
 
 // Adresses locales, les plus probables d'abord (les cartes virtuelles passent en dernier).
@@ -43,7 +43,7 @@ const serveur = http.createServer((req, res) => {
   if (!fichier.startsWith(PUBLIC + path.sep)) { res.writeHead(403).end(); return; }
   fs.readFile(fichier, (err, contenu) => {
     if (err) { res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }).end('Page introuvable'); return; }
-    res.writeHead(200, { 'Content-Type': TYPES[path.extname(fichier)] || 'application/octet-stream', 'Cache-Control': 'no-cache' });
+    res.writeHead(200, { 'Content-Type': TYPES[path.extname(fichier)] || 'application/octet-stream', 'Cache-Control': /\.(jpg|woff2)$/.test(fichier) ? 'max-age=86400' : 'no-cache' });
     res.end(contenu);
   });
 });

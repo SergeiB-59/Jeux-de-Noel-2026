@@ -50,3 +50,6 @@
 
 /* ── Carte en relief ── */
 .monde { background: #14385a; } .terre { fill: none; stroke: #fff3d2; stroke-opacity: .55; } .front { stroke: #fff3d2; stroke-opacity: .5; } .pays-cible { fill: #f4b63f; fill-opacity: 0; stroke: #f4b63f; stroke-opacity: 0; transition: 1s; } .fini .pays-cible { fill: #f4b63f; fill-opacity: .72; stroke-opacity: 1; } .fil { filter: drop-shadow(0 0 3px #0009); }
+[data-mode=indices][data-phase=reponse] .quatre, [data-mode=indices][data-phase=revele] .quatre { opacity: 1; top: 150px; gap: 8px; } [data-mode=indices][data-phase=reponse] .quatre li, [data-mode=indices][data-phase=revele] .quatre li { min-height: 60px; padding: 6px 24px; font-size: 27px; } [data-mode=indices][data-phase=reponse] .quatre li b, [data-mode=indices][data-phase=revele] .quatre li b { font-size: 34px; }
+[data-mode=indices] .main { top: 440px; } [data-mode=indices] .tuiles { translate: 0 50px; }
+.etat-g { width: max-content; margin: 0 auto; padding: 6px 30px 8px; background: #0d1c33d9; border-radius: 12px; }
