@@ -43,6 +43,10 @@ window.Son = (() => {
     buzz: (t) => { osc('sawtooth', 190, t, 0.45, 0.3, busFx, 130); osc('square', 95, t, 0.45, 0.18); },
     bon: (t) => { [659, 784, 988, 1319].forEach((f, i) => cloche(f, t + i * 0.07, 0.25, 1.1)); },
     mauvais: (t) => { osc('triangle', 300, t, 0.3, 0.3, busFx, 200); osc('triangle', 210, t + 0.22, 0.55, 0.35, busFx, 90); },
+    abri: (t) => { [784, 988, 1175].forEach((f, i) => cloche(f, t + i * 0.05, 0.18, 0.6)); },
+    grossit: (t) => { osc('sine', 320, t, 0.14, 0.16, busFx, 620); },
+    fond: (t) => { bruit(t, 0.35, 0.22, 900, 150, 'lowpass'); osc('triangle', 260, t, 0.3, 0.18, busFx, 90); },
+    conteste: (t) => { osc('square', 330, t, 0.18, 0.15); },
     tic: (t) => { osc('square', 1500, t, 0.035, 0.07); },
     alerte: (t) => { osc('square', 880, t, 0.09, 0.12); },
     vlan: (t) => { bruit(t, 0.5, 0.5, 300, 2600); },
@@ -85,7 +89,20 @@ window.Son = (() => {
       t += noire * 2;
     }
   }
+  // Extrait d'un vrai tube, lu en ligne. Sans réponse du réseau, la question est passée.
+  let extrait = null;
+  function preparerExtrait(url, surErreur) {
+    if (extrait) extrait.pause();
+    extrait = new Audio(); extrait.preload = 'auto'; extrait.src = url; extrait.onerror = () => { if (surErreur) surErreur(); };
+  }
+  function jouerExtrait(depuis = null) {
+    if (!extrait) return; const a = extrait;
+    try { if (depuis != null && Math.abs(a.currentTime - depuis) > 1.5) a.currentTime = depuis; } catch {}
+    a.volume = 0.15; clearInterval(a._f); a._f = setInterval(() => { a.volume = Math.min(0.9, a.volume + 0.08); if (a.volume >= 0.9) clearInterval(a._f); }, 60);
+    a.play().catch(() => {});
+  }
   function arreterMelodie() {
+    if (extrait) { clearInterval(extrait._f); extrait.pause(); }
     const t = ctx ? ctx.currentTime : 0;
     for (const x of melodie) { try { if (x.gain) { x.gain.cancelScheduledValues(t); x.gain.setTargetAtTime(0, t, 0.03); } else x.stop(t + 0.15); } catch {} }
     melodie = [];
@@ -141,8 +158,8 @@ window.Son = (() => {
   }
   const taire = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); if (ctx) busMusique.gain.setTargetAtTime(0.5, ctx.currentTime, 0.3); };
   return {
-    demarrer, joue, boule, jouerMelodie, arreterMelodie, ambiance: jouerAmbiance, dire, taire,
+    demarrer, joue, boule, preparerExtrait, jouerExtrait, jouerMelodie, arreterMelodie, ambiance: jouerAmbiance, dire, taire,
     basculerMusique: () => (musique = !musique), basculerVoix: () => { voixActive = !voixActive; if (!voixActive) taire(); return voixActive; },
-    voixDisponible: () => !!voix, pause: (p) => { if (ctx) p ? ctx.suspend() : ctx.resume(); },
+    voixDisponible: () => !!voix, pause: (p) => { if (extrait) { if (p) { extrait._r = !extrait.paused; extrait.pause(); } else if (extrait._r) extrait.play().catch(() => {}); } if (ctx) p ? ctx.suspend() : ctx.resume(); },
   };
 })();

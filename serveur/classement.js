@@ -26,6 +26,23 @@ class Registre {
       fs.renameSync(this.fichier + '.tmp', this.fichier);
     } catch (e) { console.error('Classement non sauvegardé :', e.message); }
   }
+  // Thèmes et questions ajoutés par les joueurs, dans leur propre fichier.
+  lirePerso() {
+    try { const p = JSON.parse(fs.readFileSync(path.join(this.dossier, 'mes-questions.json'), 'utf8')); return { themes: Array.isArray(p.themes) ? p.themes : [], ajouts: p.ajouts && typeof p.ajouts === 'object' ? p.ajouts : {} }; } catch { return { themes: [], ajouts: {} }; }
+  }
+  ecrirePerso(p) {
+    const f = path.join(this.dossier, 'mes-questions.json');
+    try { fs.mkdirSync(this.dossier, { recursive: true }); fs.writeFileSync(f + '.tmp', JSON.stringify(p, null, 1)); fs.renameSync(f + '.tmp', f); } catch (e) { console.error('Questions non sauvegardées :', e.message); }
+  }
+  chargerPreferences(config, modes, durees) {
+    const c = this.donnees.config; if (!c) return;
+    if (Object.hasOwn(modes, c.mode)) config.mode = c.mode;
+    if (Object.hasOwn(durees, c.duree)) config.duree = c.duree;
+    if (['facile', 'melange', 'corse'].includes(c.difficulte)) config.difficulte = c.difficulte;
+    if (typeof c.auto === 'boolean') config.auto = c.auto;
+    if (Array.isArray(c.themes) && c.themes.length === 6) config.themes = c.themes;
+  }
+  noterPreferences(config) { this.donnees.config = { ...config }; this.sauver(); }
   // classes : joueurs triés du premier au dernier (les lutins de l'ordinateur ne comptent pas)
   enregistrer(classes) {
     classes.forEach((j, rang) => {
@@ -46,6 +63,10 @@ class Registre {
       .sort((a, b) => b.points - a.points || b.victoires - a.victoires || b.record - a.record).slice(0, 12);
   }
   effacer() { this.donnees.joueurs = {}; this.donnees.parties = 0; this.sauver(); }
+
+  vus(tas) { return new Set(this.donnees.vus[tas] || []); }
+  noter(tas, id) { (this.donnees.vus[tas] = this.donnees.vus[tas] || []).push(id); }
+  oublier(tas) { this.donnees.vus[tas] = []; }
 
   // Pioche des éléments en évitant ceux déjà vus lors des parties précédentes.
   piocher(tas, elements, n, id) {

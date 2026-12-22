@@ -1,4 +1,4 @@
-const { QUESTIONS } = require('../contenu/questions');
+const { tirer, echelle } = require('../contenu/reserve');
 const { preparer, qcm, reveler, melanger } = require('./commun');
 const MISES = [
   { id: 'prudent', nom: 'Prudent', plus: 150, moins: 50 },
@@ -27,6 +27,7 @@ module.exports = {
     await jeu.attendre(12000, { passable: true });
 
     const themes = melanger(jeu.themes).slice(0, 5);
+    const niveaux = echelle(jeu.config.difficulte, 5);
     for (let n = 0; n < 5; n++) {
       if (n === 2) { jeu.masque = true; jeu.diffuserJoueurs(); }
       jeu.heure = 23 * 60 + 55 + n;
@@ -43,8 +44,8 @@ module.exports = {
       jeu.tele('mises', { heure: jeu.heure, num: n + 1, sur: 5, theme: theme.id, mises: MISES, masque: jeu.masque, repondus: [] }, duree);
       jeu.ecrans('mise', { mises: MISES, theme: jeu.themes.find((t) => t.id === theme.id).nom }, duree);
       await jeu.attendreTous(duree, (j) => mises[j.id]);
-      const qp = preparer(jeu.registre.piocher('q-' + theme.id, QUESTIONS[theme.id], 1, (q) => q[0])[0]);
-      const rep = await qcm(jeu, qp, { duree: 16000, entete: { titre: 'Le dernier carillon', theme: theme.id, num: n + 1, sur: 5, finale: true, heure: jeu.heure } });
+      const question = tirer(jeu.registre, theme.id, 1, [niveaux[n]])[0], qp = preparer(question);
+      const rep = await qcm(jeu, qp, { duree: 16000, entete: { titre: 'Le dernier carillon', theme: theme.id, num: n + 1, sur: 5, niv: question.niv, finale: true, heure: jeu.heure } });
       const gains = {};
       for (const j of jeu.joueurs) {
         const x = mises[j.id] || MISES[0]; const r = rep[j.id];

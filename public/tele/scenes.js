@@ -3,8 +3,9 @@ window.Scenes = {};
 (() => {
   const $ = (s, r) => r.querySelector(s), $$ = (s, r) => [...r.querySelectorAll(s)];
   const theme = (id) => lesThemes().find((t) => t.id === id);
-  const etiq = (id) => { const t = theme(id); return t ? `<span class="etiq" style="--t:${t.couleur}">${icone(t.id)}${esc(t.nom)}</span>` : ''; };
-  const entete = (d) => `<header class="entete"><h2>${esc(d.titre)}</h2>${etiq(d.theme)}${d.sur ? `<span class="num">${d.num} / ${d.sur}</span>` : ''}</header>`;
+  const etiq = (id, info) => { const t = info || theme(id); return t ? `<span class="etiq" style="--t:${t.couleur}">${icone(t.id)}${esc(t.nom)}</span>` : ''; };
+  const entete = (d) => `<header class="entete"><h2>${esc(d.titre)}</h2>${etiq(d.theme, d.themeInfo)}${d.niv ? `<span class="niv">${[1, 2, 3].map((i) => `<i class="${i <= d.niv ? 'on' : ''}"></i>`).join('')}${['', 'facile', 'moyen', 'difficile'][d.niv]}</span>` : ''}${d.sur ? `<span class="num">${d.num} / ${d.sur}</span>` : ''}</header>`;
+  window.enteteScene = entete;
   const plusTard = (l, ms, f) => l.push(setTimeout(f, ms));
 
   // ───── Salon ─────
@@ -24,27 +25,36 @@ window.Scenes = {};
         $('.adr', el).innerHTML = `ou tape <b>${esc(url.replace('http://', ''))}</b>${d.adresses.length > 1 ? '<button class="lien autre">Ça ne marche pas ? Essayer une autre adresse</button>' : ''}`;
         const b = $('.autre', el); if (b) b.onclick = () => { ip++; rendre(d); };
       } else { $('.qr', el).innerHTML = ''; $('.adr', el).textContent = 'Aucun réseau détecté : connecte ce PC au Wi-Fi de la maison.'; }
-      $('.options', el).innerHTML = `<div class="opt"><h3>Mode de jeu</h3><div class="choix modes">${Object.entries(d.modes).map(([k, m]) => `<button data-mode="${k}" class="${d.config.mode === k ? 'on' : ''}">${icone(m.icone)}<span>${esc(m.nom)}</span></button>`).join('')}</div><p class="accroche">${esc(d.modes[d.config.mode].accroche)}</p></div><div class="opt"><h3>Durée</h3><div class="choix">${[['courte', 'Courte'], ['normale', 'Normale'], ['grande', 'Grande veillée']].map(([k, n], i) => `<button data-duree="${k}" class="${d.config.duree === k ? 'on' : ''}">${n}<small>${d.modes[d.config.mode].temps[i]}</small></button>`).join('')}</div></div>
-        <div class="opt" ${d.config.mode === 'soiree' ? '' : 'hidden'}><h3>Les six thèmes de l’étoile</h3><div class="choix themes">${d.themes.map((t) => `<button data-theme="${t.id}" style="--t:${t.couleur}" class="${d.config.themes.includes(t.id) ? 'on' : ''}">${icone(t.id)}${esc(t.nom)}</button>`).join('')}</div><p class="aide"></p></div>
-        <div class="opt general"><h3>Classement général</h3>${d.classement.length ? `<ol>${d.classement.slice(0, d.config.mode === 'soiree' ? 3 : 6).map((c) => `<li>${avatar(c.avatar)}<b>${esc(c.nom)}</b><span>${c.points} pts</span><small>${c.victoires} victoire${c.victoires > 1 ? 's' : ''}</small></li>`).join('')}</ol>` : '<p>Personne pour l’instant. La première partie ouvre le bal.</p>'}</div>`;
-      let choisis = [...d.config.themes];
+      const C = d.config, M = d.modes[C.mode], avecThemes = ['soiree', 'plateau'].includes(C.mode);
+      const quiz = ['soiree', 'plateau', 'defendu'].includes(C.mode), choisisT = d.themes.filter((t) => C.themes.includes(t.id));
+      $('.options', el).innerHTML = `<div class="opt"><h3>Mode de jeu</h3><div class="choix modes">${Object.entries(d.modes).map(([k, m]) => `<button data-mode="${k}" class="${C.mode === k ? 'on' : ''}">${icone(m.icone)}<span>${esc(m.nom)}</span></button>`).join('')}</div><p class="accroche">${esc(M.accroche)}</p></div>
+        <div class="opt"><h3>Durée</h3><div class="choix">${[['courte', 'Courte'], ['normale', 'Normale'], ['grande', 'Grande veillée']].map(([k, n], i) => `<button data-duree="${k}" class="${C.duree === k ? 'on' : ''}">${n}<small>${M.temps[i]}</small></button>`).join('')}</div></div>
+        <div class="opt" ${quiz ? '' : 'hidden'}><h3>Difficulté</h3><div class="choix">${[['facile', 'Facile'], ['melange', 'Mélangée'], ['corse', 'Corsée']].map(([k, n]) => `<button data-diff="${k}" class="${C.difficulte === k ? 'on' : ''}">${n}</button>`).join('')}</div></div>
+        <div class="opt" ${avecThemes ? '' : 'hidden'}><h3>Thèmes</h3><div class="outils-s"><button data-auto class="${C.auto ? 'on' : ''}">Au hasard à chaque partie</button><button data-choisir class="${C.auto ? '' : 'on'}">Je choisis</button></div>${C.auto ? '' : `<div class="resume-themes" style="margin-top:10px"><div class="pictos">${choisisT.map((t) => `<span style="--t:${t.couleur}" title="${esc(t.nom)}">${icone(t.id)}</span>`).join('')}</div></div>`}</div>
+        <div class="opt outils-s"><a href="/editeur" target="_blank">Ajouter mes questions</a><button data-general>Classement général</button></div>`;
       $$('[data-mode]', el).forEach((b) => { b.onclick = () => envoyer({ a: 'config', mode: b.dataset.mode }); });
       $$('[data-duree]', el).forEach((b) => { b.onclick = () => envoyer({ a: 'config', duree: b.dataset.duree }); });
-      $$('[data-theme]', el).forEach((b) => { b.onclick = () => {
-        const t = b.dataset.theme; choisis = choisis.includes(t) ? choisis.filter((x) => x !== t) : [...choisis, t];
-        b.classList.toggle('on', choisis.includes(t));
-        const n = choisis.length; $('.aide', el).textContent = n === 6 ? '' : n < 6 ? `Choisis encore ${6 - n} thème${n < 5 ? 's' : ''}` : `Retire ${n - 6} thème${n > 7 ? 's' : ''}`;
-        if (n === 6) envoyer({ a: 'config', themes: choisis });
-      }; });
+      $$('[data-diff]', el).forEach((b) => { b.onclick = () => envoyer({ a: 'config', difficulte: b.dataset.diff }); });
+      $('[data-auto]', el).onclick = () => envoyer({ a: 'config', auto: true });
+      $('[data-choisir]', el).onclick = () => voletThemes(d);
+      $('[data-general]', el).onclick = () => volet(`<h2>Classement général</h2><div class="general-fin">${d.classement.length ? `<table><tr><th></th><th></th><th>Points</th><th>Victoires</th><th>Parties</th></tr>${d.classement.slice(0, 9).map((c, i) => `<tr><td>${i + 1}</td><td>${avatar(c.avatar)}${esc(c.nom)}</td><td><b>${nb(c.points)}</b></td><td>${c.victoires}</td><td>${c.parties}</td></tr>`).join('')}</table>` : '<p>Personne pour l’instant. La première partie ouvre le bal.</p>'}</div>`);
+    };
+    const volet = (html, bas = '') => { $('.volet', el)?.remove(); const v = document.createElement('div'); v.className = 'volet'; v.innerHTML = html + `<div class="bas">${bas}<button class="second" data-fermer>Fermer</button></div>`; el.appendChild(v); $('[data-fermer]', v).onclick = () => v.remove(); return v; };
+    const voletThemes = (d) => {
+      let choisis = d.config.themes.filter((t) => d.themes.some((x) => x.id === t));
+      const v = volet(`<h2>Les six thèmes de la partie</h2><p class="aide"></p><div class="grille-t">${d.themes.map((t) => `<button data-t="${t.id}" style="--t:${t.couleur}">${icone(t.id)}${esc(t.nom)}</button>`).join('')}</div>`, '<button class="gros" data-ok>Jouer avec ces thèmes</button>');
+      const rendre = () => { $$('[data-t]', v).forEach((b) => b.classList.toggle('on', choisis.includes(b.dataset.t))); const n = choisis.length; $('.aide', v).textContent = n === 6 ? 'Six thèmes, c’est parfait.' : n < 6 ? `Encore ${6 - n} à choisir` : `${n - 6} de trop`; $('[data-ok]', v).disabled = n !== 6; };
+      $$('[data-t]', v).forEach((b) => { b.onclick = () => { const t = b.dataset.t; choisis = choisis.includes(t) ? choisis.filter((x) => x !== t) : [...choisis, t]; rendre(); }; });
+      $('[data-ok]', v).onclick = () => { envoyer({ a: 'config', themes: choisis }); v.remove(); }; rendre();
     };
     const joueurs = () => {
       const n = J.length;
       $('.invites', el).innerHTML = J.map((j) => `<div class="invite" style="--c:${couleurDe(j.avatar)}">${avatar(j.avatar)}<b>${esc(j.nom)}</b><small>${j.bot ? 'ordinateur' : j.chef ? 'meneur' : j.enfant ? 'petit lutin' : '&nbsp;'}</small><button data-a="retirer" data-id="${j.id}" title="Retirer" aria-label="Retirer ${esc(j.nom)}">×</button></div>`).join('')
         + (n < 8 ? `<button class="invite vide" data-a="lutin"><i>+</i><b>Ajouter un lutin</b><small>joué par le PC</small></button>` : '')
-        + `<div class="depart"><button class="gros" data-a="lancer" ${n < 2 ? 'disabled' : ''}>Lancer la soirée</button><small>${n < 2 ? 'Il faut au moins 2 joueurs' : `${n} joueurs, c’est parti ?`}</small></div>`;
+        + `<div class="depart"><button class="gros" data-a="lancer" ${n < 2 ? 'disabled' : ''}>Lancer la partie</button><small>${n < 2 ? 'Il faut au moins 2 joueurs' : `${n} joueurs, c’est parti ?`}</small></div>`;
     };
     rendre(d); joueurs();
-    return { maj: (_, x) => rendre(x), joueurs };
+    return { maj: (_, x) => rendre(x), joueurs, fx: (t, x) => { if (t === 'refus') { $('#refus', el)?.remove(); const p = document.createElement('p'); p.id = 'refus'; p.textContent = x.texte; el.appendChild(p); setTimeout(() => p.remove(), 4500); } } };
   };
 
   // ───── Introduction ─────
@@ -80,7 +90,7 @@ window.Scenes = {};
   Scenes.annonce = (el, d) => {
     if (d.mode) definirThemes([]);
     Son.joue('vlan'); Son.ambiance(d.famille === 'finale' ? 'finale' : d.famille === 'arcade' ? 'action' : 'choix');
-    el.innerHTML = `<div class="carton f-${d.famille}"><div class="medaillon">${icone(d.type)}</div><h1>${esc(d.nom)}</h1><p>${esc(d.regle)}</p>${etiq(d.theme)}${d.doree ? '<span class="etiq or">Heure dorée ×2</span>' : ''}</div>`;
+    el.innerHTML = `<div class="carton f-${d.famille}"><div class="medaillon">${icone(d.type)}</div><h1>${esc(d.nom)}</h1><p>${esc(d.regle)}</p>${etiq(d.theme, d.themeInfo)}${d.doree ? '<span class="etiq or">Heure dorée ×2</span>' : ''}</div>`;
     Son.dire(d.nom + '. ' + d.regle);
   };
 
@@ -111,12 +121,14 @@ window.Scenes = {};
 
   // ───── Buzzer et blind test ─────
   Scenes.buzzer = (el, d) => {
-    const son = d.mode === 'son', logo = d.mode === 'logo';
+    const son = d.mode === 'son', logo = d.mode === 'logo', ind = d.mode === 'indices', tube = son && d.extrait;
+    el.dataset.mode = d.mode;
+    if (tube) Son.preparerExtrait(d.extrait, () => envoyer({ a: 'extrait-ko' }));
     Son.ambiance(son ? null : 'reflexion');
-    el.innerHTML = entete(d) + (son ? `<div class="carillon">${[0, 1, 2, 3, 4, 5, 6].map((i) => `<i style="--i:${i}">${icone('blind')}</i>`).join('')}</div><h1 class="enonce">Quel est cet air ?</h1>` : logo ? `<div class="logo-m e-${d.effet}"><svg viewBox="0 0 24 24"><path d="${LOGOS[d.logo].p}"/></svg><div class="caches">${'<i></i>'.repeat(60)}</div></div>` : `<h1 class="enonce lettre"></h1>`)
+    el.innerHTML = entete(d) + (tube ? '<div class="vinyle"></div><h1 class="enonce">Quelle est cette chanson ?</h1>' : ind ? `<ol class="quatre">${d.indices.map((t, i) => `<li><b>${i + 1}</b>${esc(t)}</li>`).join('')}</ol>` : son ? `<div class="carillon">${[0, 1, 2, 3, 4, 5, 6].map((i) => `<i style="--i:${i}">${icone('blind')}</i>`).join('')}</div><h1 class="enonce">Quel est cet air ?</h1>` : logo ? `<div class="logo-m e-${d.effet}"><svg viewBox="0 0 24 24"><path d="${LOGOS[d.logo].p}"/></svg><div class="caches">${'<i></i>'.repeat(60)}</div></div>` : `<h1 class="enonce lettre"></h1>`)
       + `<div class="valeur" hidden><b></b><span>points</span></div><div class="main" hidden></div><div class="tuiles"></div>`;
     const en = $('.enonce', el); let boucle, ecoule = 0, t0 = 0, actif = false, phase0 = '';
-    const lettres = son || logo ? null : [...d.q];
+    const lettres = son || logo || ind ? null : [...d.q];
     if (lettres) en.innerHTML = lettres.join('').split(' ').map((m) => `<span class="mot">${[...m].map((c) => `<i>${esc(c)}</i>`).join('')}</span>`).join(' ');
     const li = lettres ? $$('i', en) : [];
     // Logo : trois façons de se dévoiler (zoom arrière, tuiles qui tombent, rotation dans le brouillard).
@@ -129,8 +141,9 @@ window.Scenes = {};
       else { im.style.transform = `rotate(${(1 - u) * 540}deg) scale(${0.5 + u * 0.5})`; im.style.filter = `blur(${(1 - u) ** 1.4 * 26}px)`; }
     };
     if (logo) devoile(0);
+    let dits = -1; const indices = (ms) => { const n = Math.min(3, Math.floor(ms / (d.ecoute / 4))); $$('.quatre li', el).forEach((x, i) => x.classList.toggle('vu', i <= n)); if (n > dits) { dits = n; if (actif) { Son.joue('indice'); Son.dire(d.indices[n]); } } };
     const duree = d.ecoute + 7000;
-    const montrer = (ms) => { const n = Math.floor((ms / d.ecoute) * li.length); li.forEach((x, i) => x.classList.toggle('vue', i < n)); if (logo) devoile(Math.min(1, ms / (d.ecoute + 3000))); $('.valeur b', el).textContent = Math.round(300 - 180 * Math.min(1, ms / duree)); };
+    const montrer = (ms) => { const n = Math.floor((ms / d.ecoute) * li.length); li.forEach((x, i) => x.classList.toggle('vue', i < n)); if (logo) devoile(Math.min(1, ms / (d.ecoute + 3000))); if (ind) indices(ms); $('.valeur b', el).textContent = Math.round(300 - 180 * Math.min(1, ms / duree)); };
     const tic = () => { if (actif) montrer(ecoule + performance.now() - t0); boucle = requestAnimationFrame(tic); };
     tic();
     const rendre = () => {
@@ -139,14 +152,14 @@ window.Scenes = {};
       const main = $('.main', el); $('.valeur', el).hidden = !['ecoute', 'reponse'].includes(d.phase);
       if (d.phase === 'ecoute') {
         ecoule = d.ecoule; t0 = performance.now(); actif = true; main.hidden = true; $('.tuiles', el).innerHTML = '';
-        if (son) Son.jouerMelodie(d.melodie, d.ecoule / 1000); else if (!d.ecoule && !logo) Son.dire(d.q);
+        if (tube) Son.jouerExtrait(d.ecoule / 1000); else if (son) Son.jouerMelodie(d.melodie, d.ecoule / 1000); else if (!d.ecoule && !logo && !ind) Son.dire(d.q);
       } else { actif = false; if (d.phase !== 'revele' || !son) Son.arreterMelodie(); Son.taire(); }
       if (d.phase === 'reponse') { montrer(d.ecoule); Son.joue('buzz'); main.hidden = false; main.innerHTML = pastille(d.buzzeur, 'grande') + '<p>a la main !</p>'; $('.tuiles', el).innerHTML = tuiles(d.options); }
       if (d.phase === 'erreur') { Son.joue('mauvais'); main.innerHTML = pastille(d.buzzeur, 'grande') + `<p>${d.mauvais == null ? 'trop lent' : 'raté'} ! ${signe(d.perte)}</p>`; $('.tuiles', el).innerHTML = ''; }
       if (d.phase === 'revele') {
         li.forEach((x) => x.classList.add('vue')); if (logo) { devoile(1); im.style.fill = LOGOS[d.logo].c; $('.logo-m', el).classList.add('fini'); } $('.tuiles', el).innerHTML = tuiles(d.options); devoiler(el, d);
         main.hidden = false; main.innerHTML = d.buzzeur ? pastille(d.buzzeur, 'grande') + `<p>${signe(d.gains[d.buzzeur])} points</p>` : '<p>Personne n’a trouvé…</p>';
-        if (son) Son.jouerMelodie(d.melodie);
+        if (ind) $$('.quatre li', el).forEach((x) => x.classList.add('vu')); if (tube) Son.jouerExtrait(); else if (son) Son.jouerMelodie(d.melodie);
       }
     };
     rendre(); return { maj: rendre, fin: () => { cancelAnimationFrame(boucle); Son.arreterMelodie(); } };
@@ -207,7 +220,7 @@ window.Scenes = {};
       const k = w / 1720, bx = CX(L.lon), by = CY(L.lat);
       $('.fenetre', el).classList.add('petite'); $('.indices', el).remove();
       const m = document.createElement('div'); m.className = 'monde';
-      m.innerHTML = `<svg viewBox="${vx} ${vy} ${w} ${h}"><path d="${CARTE.terres}" class="terre"/>${d.silhouette ? `<path d="${PAYS[d.dessin].carte}" class="pays-cible" fill-rule="evenodd"/>` : ''}<path d="${CARTE.frontieres}" class="front" style="stroke-width:${1.1 * k}"/>${d.resultats.map((r, i) => `<g class="pose" data-n="${i}"><path class="fil" style="stroke-width:${4 * k};stroke:${couleurDe(joueur(r.id).avatar)}" d="M${CX(r.lon)} ${CY(r.lat)}L${bx} ${by}"/><g transform="translate(${CX(r.lon)} ${CY(r.lat)}) scale(${k})"><circle r="9" fill="${couleurDe(joueur(r.id).avatar)}" stroke="#0d1c33" stroke-width="3"/><path d="M0 0V-40" stroke="#fff" stroke-width="4"/><g transform="translate(-27 -92) scale(.54)"><circle cx="50" cy="50" r="52" fill="${couleurDe(joueur(r.id).avatar)}"/>${avatar(joueur(r.id).avatar).replace('<svg', '<svg width="100" height="100"')}</g></g></g>`).join('')}<g class="cible" transform="translate(${bx} ${by}) scale(${k})"><circle r="34" class="onde"/><path d="M0-30l8 18 20 2-15 13 4 20-17-10-17 10 4-20-15-13 20-2z" fill="#f4b63f" stroke="#7a4a10" stroke-width="3"/></g></svg><ol class="distances">${[...d.resultats].reverse().map((r, i) => `<li data-n="${d.resultats.length - 1 - i}">${pastille(r.id)}<b>${nb(r.km)} km</b><i>${signe(d.gains[r.id] || 0)}</i></li>`).join('')}</ol>`;
+      m.innerHTML = `<svg viewBox="${vx} ${vy} ${w} ${h}"><image href="/commun/monde.jpg" width="3600" height="1420" preserveAspectRatio="none"/><path d="${CARTE.terres}" class="terre" style="stroke-width:${1.4 * k}"/>${d.silhouette ? `<path d="${PAYS[d.dessin].carte}" class="pays-cible" fill-rule="evenodd"/>` : ''}<path d="${CARTE.frontieres}" class="front" style="stroke-width:${1.1 * k}"/>${d.resultats.map((r, i) => `<g class="pose" data-n="${i}"><path class="fil" style="stroke-width:${4 * k};stroke:${couleurDe(joueur(r.id).avatar)}" d="M${CX(r.lon)} ${CY(r.lat)}L${bx} ${by}"/><g transform="translate(${CX(r.lon)} ${CY(r.lat)}) scale(${k})"><circle r="9" fill="${couleurDe(joueur(r.id).avatar)}" stroke="#0d1c33" stroke-width="3"/><path d="M0 0V-40" stroke="#fff" stroke-width="4"/><g transform="translate(-27 -92) scale(.54)"><circle cx="50" cy="50" r="52" fill="${couleurDe(joueur(r.id).avatar)}"/>${avatar(joueur(r.id).avatar).replace('<svg', '<svg width="100" height="100"')}</g></g></g>`).join('')}<g class="cible" transform="translate(${bx} ${by}) scale(${k})"><circle r="34" class="onde"/><path d="M0-30l8 18 20 2-15 13 4 20-17-10-17 10 4-20-15-13 20-2z" fill="#f4b63f" stroke="#7a4a10" stroke-width="3"/></g></svg><ol class="distances">${[...d.resultats].reverse().map((r, i) => `<li data-n="${d.resultats.length - 1 - i}">${pastille(r.id)}<b>${nb(r.km)} km</b><i>${signe(d.gains[r.id] || 0)}</i></li>`).join('')}</ol>`;
       el.appendChild(m);
       d.resultats.forEach((r, i) => plusTard(l, 700 + i * 700, () => { $$(`[data-n="${i}"]`, m).forEach((q) => q.classList.add('vu')); Son.joue('drapeau'); }));
       plusTard(l, 1100 + d.resultats.length * 700, () => { m.classList.add('fini'); Son.joue('cymbale'); const n = document.createElement('div'); n.className = 'nom-lieu'; n.innerHTML = `<h1>${esc(L.nom)}</h1><p>${L.pays ? esc(L.pays) + '. ' : ''}${esc(L.info)}</p>`; el.appendChild(n); Son.dire(`C’était ${L.nom}${L.pays ? ', ' + L.pays : ''}.`); });

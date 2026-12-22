@@ -23,6 +23,7 @@
       case 'moi': moi = m.moi; cadeaux = m.cadeaux; phase = m.phase; $('#paused').hidden = !m.pause; $('#reprendre').hidden = !moi.chef; entete(); break;
       case 'ecran': afficher(m.nom, m.data, m.temps); break;
       case 'vibre': vibre(m.motif); break;
+      case 'essai': { const i = $('#mens'); if (i) { i.classList.remove('non'); void i.offsetWidth; i.classList.add('non'); vibre(60); } break; }
       case 'erreur': toast(m.texte); if (temporaire) temporaire(); break;
       case 'vu': document.body.classList.add('pris'); setTimeout(() => document.body.classList.remove('pris'), 700); break;
       case 'vies': { const v = $('.vies'); if (v) v.innerHTML = '<i></i>'.repeat(m.n); break; }
@@ -76,6 +77,7 @@
     if (nom === courant && E[nom].maj) { if (d.aMoi) armer(250); E[nom].maj(d); return; }
     changer(nom); armer(d.presse ? 500 : ['buzzer', 'pile', 'maintenir', 'joystick', 'simon', 'curseur'].includes(nom) ? 0 : 150); if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
     nettoyer = (E[nom] || E.attente)(d) || null;
+    if (temps && d.total) temps.total = Math.max(temps.reste, d.total);
     if (temps && !['maintenir', 'joystick', 'curseur', 'buzzer'].includes(nom)) { const b = document.createElement('div'); b.className = 'temps'; b.innerHTML = `<i style="animation-duration:${temps.total}ms;animation-delay:-${temps.total - temps.reste}ms"></i>`; ecran.prepend(b); }
     const g = $('#givre'); g.hidden = !d.gele; if (d.gele) geler(g);
   }
@@ -95,7 +97,7 @@
 
   const E = {
     salon(d) {
-      ecran.innerHTML = `<div class="centre salon"><div class="gros-avatar">${avatar(moi ? moi.avatar : 'lutin')}</div><h1>${esc(moi ? moi.nom : '')}</h1><p>${d.chef ? `Tu es le meneur. Au programme : ${esc(d.mode)}.` : 'Tu es dans la partie. Regarde la télé !'}</p>${d.chef ? `<button id="go" class="gros" ${d.nb < 2 ? 'disabled' : ''}>Lancer la soirée</button><small>${d.nb < 2 ? 'Il faut au moins 2 joueurs. Tu peux ajouter un lutin joué par le PC.' : `${d.nb} joueurs`}</small><button id="lutin" class="second">Ajouter un lutin</button>` : ''}${boutonsEmotes()}<button id="partir" class="lien">Changer de prénom ou de personnage</button></div>`;
+      ecran.innerHTML = `<div class="centre salon"><div class="gros-avatar">${avatar(moi ? moi.avatar : 'lutin')}</div><h1>${esc(moi ? moi.nom : '')}</h1><p>${d.chef ? `Tu es le meneur. Au programme : ${esc(d.mode)}.` : 'Tu es dans la partie. Regarde la télé !'}</p>${d.chef ? `<button id="go" class="gros" ${d.nb < 2 ? 'disabled' : ''}>Lancer la partie</button><small>${d.nb < 2 ? 'Il faut au moins 2 joueurs. Tu peux ajouter un lutin joué par le PC.' : `${d.nb} joueurs`}</small><button id="lutin" class="second">Ajouter un lutin</button>` : ''}${boutonsEmotes()}<button id="partir" class="lien">Changer de prénom ou de personnage</button></div>`;
       brancherEmotes(); if ($('#go')) { $('#go').onclick = () => { reveiller(); env({ a: 'lancer' }); }; $('#lutin').onclick = () => env({ a: 'lutin' }); }
       $('#partir').onclick = () => env({ a: 'quitter' });
     },
@@ -124,7 +126,7 @@
       const b = $('.gros'), i = $('#mens'); const go = () => { const v = i.value.trim(); if (v) { b.disabled = true; env({ a: 'texte', v }); } }; b.onclick = go; i.onkeydown = (e) => { if (e.key === 'Enter') go(); }; temporaire = () => { b.disabled = false; };
     },
     vote(d) {
-      ecran.innerHTML = `<p class="question">${esc(d.q).replace('___', '<u></u>')}</p><div class="votes">${d.options.map((o) => `<button data-i="${o.i}" ${o.moi ? 'disabled' : ''}>${esc(o.texte)}${o.moi ? '<small>ton mensonge</small>' : ''}</button>`).join('')}</div>`;
+      ecran.innerHTML = `<p class="question">${esc(d.q).replace('___', '<u></u>')}</p><div class="votes">${d.options.map((o) => `<button data-i="${o.i}" ${o.moi ? 'disabled' : ''} class="${o.avatar ? 'av' : ''}">${o.avatar ? avatar(o.avatar) : ''}${esc(o.texte)}${o.moi ? '<small>ton mensonge</small>' : ''}</button>`).join('')}</div>`;
       $$('[data-i]').forEach((b) => { b.onclick = () => { vibre(30); env({ a: 'rep', i: +b.dataset.i }); }; });
     },
     mise(d) {
@@ -139,6 +141,52 @@
     resultat(d) { ecran.innerHTML = `<div class="centre resultat ${d.ok ? 'bon' : d.neutre ? '' : 'rate'}"><h1>${esc(d.titre)}</h1><b class="gain">${d.points ? signe(d.points) : d.ok || d.neutre ? '' : '0'}</b><p>${esc(d.texte || '')}</p></div>${boutonsEmotes()}`; brancherEmotes(); if (d.ok) vibre([40, 40, 90]); },
     bilan(d) { ecran.innerHTML = `<div class="centre bilan"><p>Tu es</p><h1 class="rang">${d.rang}<sup>${d.rang === 1 ? 'er' : 'e'}</sup></h1><p><b>${nb(d.score)}</b> points (${signe(d.gain) || '0'})</p>${d.eclat ? '<p class="eclat">Tu gagnes un éclat d’étoile !</p>' : ''}${d.cadeau ? `<div class="recu">${icone(d.cadeau.id)}<span><b>${esc(d.cadeau.nom)}</b>${esc(d.cadeau.texte)}</span></div>` : ''}</div>`; if (d.cadeau || d.eclat) vibre([60, 40, 60]); },
     fin(d) { ecran.innerHTML = `<div class="centre bilan"><p>Tu finis</p><h1 class="rang">${d.rang}<sup>${d.rang === 1 ? 'er' : 'e'}</sup></h1><p><b>${nb(d.score)}</b> points</p>${d.titre ? `<div class="recu">${icone('sport')}<span><b>${esc(d.titre)}</b>Ton titre de la soirée</span></div>` : ''}${moi && moi.chef ? '<button class="gros suite">Continuer</button>' : ''}</div>${boutonsEmotes()}`; brancherEmotes(); if ($('.suite')) $('.suite').onclick = () => env({ a: 'passer' }); },
+
+    // ───── Épreuves de plateau ─────
+    rafale(d) {
+      ecran.innerHTML = `<div class="abri-m"><button class="mettre" ${d.boule ? '' : 'disabled'}>À l’abri <b>+${d.boule}</b></button><span><b>${nb(d.abri)}</b> à l’abri</span></div><p class="question ${d.flash === 'bon' ? 'flash-ok' : ''}">${esc(d.q)}</p><div class="reponses">${d.options.map((o, i) => `<button data-i="${i}" style="--t:${TEINTES[i]}" ${d.barre.includes(i) ? 'disabled' : ''}>${forme(i)}<span>${esc(o)}</span></button>`).join('')}</div>`;
+      if (d.flash) vibre(d.flash === 'bon' ? 25 : [30, 30, 60]);
+      $('.mettre').onclick = () => env({ a: 'abri' });
+      $$('[data-i]').forEach((b) => { b.onclick = () => { $$('[data-i]').forEach((x) => { x.disabled = true; }); b.classList.add('choisi'); env({ a: 'rep', i: +b.dataset.i }); }; });
+    },
+    blocs(d) {
+      ecran.innerHTML = `<p class="question">${esc(d.consigne)}</p><p class="petit">Bloc solide : ${d.gain} points. Trois blocs sont des pièges.</p><div class="blocs">${d.blocs.map((b) => `<button data-i="${b.i}" ${b.libre ? '' : 'disabled'}>${esc(b.t)}</button>`).join('')}</div>`;
+      $$('[data-i]').forEach((b) => { b.onclick = () => { vibre(30); env({ a: 'bloc', i: +b.dataset.i }); }; });
+    },
+    orateur(d) {
+      const mime = d.type === 'mime';
+      if (d.phase === 'pret') { ecran.innerHTML = `<div class="centre"><h1>${mime ? 'À toi de mimer !' : 'À toi de parler !'}</h1><p>${mime ? 'Lève-toi. Pas un son, que des gestes.' : 'Fais deviner chaque mot à voix haute, sans dire les mots interdits ni un mot de la même famille.'}</p><p>Cache ton écran, puis touche le prénom de celui qui trouve.</p><button class="gros">Je suis prêt</button></div>`; vibre([80, 50, 80]); $('.gros').onclick = () => { reveiller(); env({ a: 'pret' }); }; return; }
+      if (d.flash) vibre(d.flash === 'triche' ? 300 : 40);
+      ecran.innerHTML = `${d.flash === 'triche' ? '<p class="alerte-m">Mot interdit, −50 !</p>' : ''}<div class="carte-mot"><h1>${esc(d.mot)}</h1>${d.interdits.length ? `<ul>${d.interdits.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div><p class="petit">Qui a trouvé ?</p><div class="trouveurs" data-n="${d.joueurs.length}">${d.joueurs.map((j) => `<button data-j="${j.id}" style="--c:${couleurDe(j.avatar)}">${avatar(j.avatar)}<span>${esc(j.nom)}</span></button>`).join('')}</div><button class="second passe">Passer ce mot</button>`;
+      $$('[data-j]').forEach((b) => { b.onclick = () => env({ a: 'trouve', id: b.dataset.j }); }); $('.passe').onclick = () => env({ a: 'mot-passe' });
+    },
+    devineur(d) {
+      ecran.innerHTML = `<div class="centre"><h1>Crie ta réponse !</h1><p>${d.type === 'mime' ? `${esc(d.orateur)} mime. Dis tout ce qui te passe par la tête.` : `Écoute ${esc(d.orateur)}. Un mot interdit t’a échappé dans l’oreille ? Dénonce !`}</p>${d.type === 'mime' ? '' : '<button class="denonce">Mot interdit !</button>'}</div>`;
+      const b = $('.denonce'); if (b) b.onclick = () => { b.disabled = true; b.textContent = 'Signalé'; vibre(60); env({ a: 'conteste' }); };
+    },
+    devine(d) {
+      ecran.innerHTML = `<p class="question">Que dessine-t-on ?</p><p class="indice-m">${[...d.indice].map((c) => (c === '_' ? '<i></i>' : c === ' ' ? '<s></s>' : esc(c))).join('')}</p><input id="mens" maxlength="30" placeholder="Ta réponse…" autocomplete="off" autocapitalize="off" enterkeyhint="send"><button class="gros">Proposer</button><p class="petit">Tu as droit à autant d’essais que tu veux.</p>`;
+      const i = $('#mens'), go = () => { const v = i.value.trim(); if (v) { env({ a: 'texte', v }); i.value = ''; i.focus(); } }; $('.gros').onclick = go; i.onkeydown = (e) => { if (e.key === 'Enter') { e.preventDefault(); go(); } };
+    },
+    dessin(d) {
+      const C = ['#23304a', '#d8402f', '#e89a2e', '#2f9a6f', '#2f74a8', '#fffaf0'], T = [7, 16, 40];
+      ecran.innerHTML = `<p class="mot-d">Dessine : <b>${esc(d.mot)}</b></p><div class="papier"><canvas width="1000" height="1000"></canvas></div><div class="palette">${C.map((c, i) => `<button data-c="${i}" class="${i ? '' : 'on'}" style="--c:${c}" aria-label="${i === 5 ? 'Gomme' : 'Couleur ' + (i + 1)}">${i === 5 ? 'Gomme' : ''}</button>`).join('')}</div><div class="palette"><button data-t="0" aria-label="Fin"><i style="--s:7px"></i></button><button data-t="1" class="on" aria-label="Moyen"><i style="--s:14px"></i></button><button data-t="2" aria-label="Large"><i style="--s:26px"></i></button><button class="txt annule">Annuler</button><button class="txt vide">Tout effacer</button></div>`;
+      const cv = $('canvas'), x = cv.getContext('2d'); x.lineCap = x.lineJoin = 'round'; let c = 0, t = 1, n = 0, id = null, tampon = [], dernier = 0, der = null, traits = [...(d.traits || [])]; traits.forEach((q) => { n = Math.max(n, q.n); });
+      const ligne = (p, q, cc, tt) => { x.strokeStyle = C[cc]; x.lineWidth = T[tt]; x.beginPath(); x.moveTo(p[0], p[1]); x.lineTo(q[0] + 0.1, q[1]); x.stroke(); };
+      const refaire = () => { x.clearRect(0, 0, 1000, 1000); const b = {}; traits.forEach((q) => { let a = b[q.n]; for (let i = 0; i < q.p.length - 1; i += 2) { const p = [q.p[i], q.p[i + 1]]; ligne(a || p, p, q.c, q.e); a = p; } b[q.n] = a; }); };
+      refaire();
+      const pousser = (force) => { const m = performance.now(); if (!tampon.length || (!force && m - dernier < 45)) return; dernier = m; const q = { n, c, e: t, p: tampon.splice(0, 78) }; traits.push(q); env({ a: 'trait', ...q }); if (tampon.length) pousser(true); };
+      const pt = (e) => { const r = cv.getBoundingClientRect(); return [Math.round(((e.clientX - r.left) / r.width) * 1000), Math.round(((e.clientY - r.top) / r.height) * 1000)].map((v) => Math.max(0, Math.min(1000, v))); };
+      cv.onpointerdown = (e) => { e.preventDefault(); if (id != null) return; id = e.pointerId; try { cv.setPointerCapture(id); } catch {} n++; der = pt(e); tampon.push(...der); ligne(der, der, c, t); pousser(true); };
+      cv.onpointermove = (e) => { if (e.pointerId !== id) return; for (const k of e.getCoalescedEvents ? e.getCoalescedEvents() : [e]) { const p = pt(k); if (Math.hypot(p[0] - der[0], p[1] - der[1]) < 5) continue; ligne(der, p, c, t); der = p; tampon.push(...p); } pousser(); };
+      cv.onpointerup = cv.onpointercancel = (e) => { if (e.pointerId !== id) return; id = null; pousser(true); };
+      const relance = setInterval(() => pousser(true), 90);
+      $$('[data-c]').forEach((b) => { b.onclick = () => { c = +b.dataset.c; $$('[data-c]').forEach((y) => y.classList.toggle('on', y === b)); }; });
+      $$('[data-t]').forEach((b) => { b.onclick = () => { t = +b.dataset.t; $$('[data-t]').forEach((y) => y.classList.toggle('on', y === b)); }; });
+      $('.annule').onclick = () => { const z = traits.at(-1); if (!z) return; traits = traits.filter((q) => q.n !== z.n); refaire(); env({ a: 'gomme' }); };
+      $('.vide').onclick = () => { traits = []; refaire(); env({ a: 'gomme', tout: true }); };
+      return () => clearInterval(relance);
+    },
 
     // ───── Mini-jeux ─────
     maintenir() {

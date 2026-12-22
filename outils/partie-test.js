@@ -30,6 +30,6 @@ async function epreuve(type, nb) {
 (async () => {
   await Promise.all(Object.keys(EPREUVES).flatMap((t) => [epreuve(t, 2), epreuve(t, 8)]));
   await Promise.all([partie(2, 'courte'), partie(5, 'normale'), partie(8, 'grande'),
-    ...['geo', 'logos', 'arcade', 'huit', 'douze'].flatMap((m) => [partie(2, 'courte', m), partie(8, 'normale', m)])]);
+    ...['geo', 'logos', 'arcade', 'huit', 'douze', 'plateau', 'ascension', 'defendu', 'atelier', 'blind'].flatMap((m) => [partie(2, 'courte', m), partie(8, 'normale', m)])]);
   process.exit(0);
 })().catch((e) => { console.error('✗', e); process.exit(1); });

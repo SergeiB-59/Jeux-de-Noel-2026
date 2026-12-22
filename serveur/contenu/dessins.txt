@@ -1,0 +1,104 @@
+sapin
+bonhomme de neige
+traîneau
+renne
+cheminée
+bougie
+cadeau
+igloo
+flocon
+luge
+pingouin
+bonnet
+bûche
+étoile filante
+chat
+chien
+escargot
+girafe
+éléphant
+serpent
+araignée
+papillon
+requin
+baleine
+tortue
+hérisson
+lapin
+crocodile
+pieuvre
+mouton
+pizza
+glace
+hamburger
+banane
+carotte
+champignon
+gâteau
+croissant
+œuf au plat
+sushi
+maison
+château
+pont
+phare
+moulin
+pyramide
+tour Eiffel
+église
+tente
+île déserte
+voiture
+vélo
+avion
+fusée
+bateau
+train
+hélicoptère
+montgolfière
+sous-marin
+camion de pompier
+parapluie
+lunettes
+chapeau
+chaussette
+botte
+couronne
+montre
+clé
+ampoule
+ciseaux
+marteau
+brosse à dents
+télévision
+téléphone
+guitare
+piano
+trompette
+tambour
+micro
+ballon de foot
+raquette
+volcan
+montagne
+arc-en-ciel
+nuage
+éclair
+soleil
+lune
+cactus
+palmier
+rose
+robot
+fantôme
+sorcière
+pirate
+dragon
+licorne
+vampire
+squelette
+père Noël
+roi
+clown
+ninja
+sirène

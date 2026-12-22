@@ -1,11 +1,11 @@
-const { ESTIMATIONS } = require('../contenu/estimations');
+const { estimations } = require('../contenu/reserve');
 module.exports = {
   nom: 'À vue de nez', famille: 'savoir', theme: '*',
   accroche: 'Le nombre le plus proche gagne',
   regle: 'La réponse est un nombre et personne ne la connaît vraiment. Le plus proche empoche le gros lot.',
   consigne: 'Tape ton estimation et valide.',
   async jouer(jeu, { theme }) {
-    const qs = jeu.registre.piocher('est-' + theme, ESTIMATIONS[theme], 3, (q) => q[0]);
+    const qs = jeu.registre.piocher('est-' + theme, estimations(theme), 3, (q) => q[0]);
     for (let n = 0; n < qs.length; n++) {
       const [q, reponse, unite, info] = qs[n];
       const rep = {};

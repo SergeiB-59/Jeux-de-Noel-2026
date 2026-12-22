@@ -1,4 +1,4 @@
-const { BLUFFS } = require('../contenu/bluffs');
+const { BLUFFS } = require('../contenu/reserve');
 const { melanger } = require('./commun');
 const net = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\b(le|la|les|un|une|des|du|de|d|l)\b/g, ' ').replace(/\s+/g, ' ').trim();
 module.exports = {

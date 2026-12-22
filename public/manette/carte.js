@@ -2,8 +2,9 @@
 window.CarteTactile = (hote, surPose) => {
   const c = document.createElement('canvas'); hote.appendChild(c);
   const x = c.getContext('2d'), dpr = Math.min(2, devicePixelRatio || 1);
-  let l = 0, h = 0, k = 1, ox = 0, oy = 0, drapeau = null, terres, front, demande = 0, kMin = 0.1;
+  let l = 0, h = 0, k = 1, ox = 0, oy = 0, drapeau = null, terres, front, relief = null, demande = 0, kMin = 0.1;
   const charger = () => { terres = new Path2D(CARTE.terres); front = new Path2D(CARTE.frontieres); cadrer(); };
+  const im = new Image(); im.onload = () => { relief = im; dessiner(); }; im.src = '/commun/monde.jpg';
   if (window.CARTE) charger(); else { const s = document.createElement('script'); s.src = '/commun/carte.js'; s.onload = charger; document.head.appendChild(s); }
   function cadrer() {
     l = hote.clientWidth; h = hote.clientHeight; if (!l || !window.CARTE) return;
@@ -20,7 +21,8 @@ window.CarteTactile = (hote, surPose) => {
       demande = 0; if (!terres) return;
       x.setTransform(dpr, 0, 0, dpr, 0, 0); x.fillStyle = '#1c456e'; x.fillRect(0, 0, l, h);
       x.setTransform(dpr * k, 0, 0, dpr * k, dpr * ox, dpr * oy);
-      x.fillStyle = '#e9dcbd'; x.fill(terres, 'evenodd'); x.strokeStyle = '#a8926a'; x.lineWidth = 0.9 / k; x.stroke(front);
+      if (relief) x.drawImage(relief, 0, 0, 3600, CARTE.h); else { x.fillStyle = '#c9b88f'; x.fill(terres, 'evenodd'); }
+      x.strokeStyle = 'rgba(255,243,210,.6)'; x.lineWidth = 1.1 / k; x.stroke(terres); x.strokeStyle = 'rgba(255,243,210,.5)'; x.lineWidth = 0.8 / k; x.stroke(front);
       if (drapeau) {
         x.setTransform(dpr, 0, 0, dpr, dpr * (ox + drapeau.x * k), dpr * (oy + drapeau.y * k));
         x.fillStyle = 'rgba(0,0,0,.3)'; x.beginPath(); x.ellipse(0, 0, 9, 4, 0, 0, 7); x.fill();

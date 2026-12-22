@@ -22,7 +22,13 @@ function reagir(jeu, j, nom, data) {
     }
     case 'nombre': faire(alea(4000, 14000), { a: 'nombre', v: Math.round(s * alea(0.55, 1.5)) }); break;
     case 'texte': faire(alea(5000, 12000), { a: 'texte', v: s[Math.floor(Math.random() * s.length)] }); break;
-    case 'vote': { const c = data.options.filter((o) => !o.moi); const i = Math.random() < 0.4 ? s : c[Math.floor(Math.random() * c.length)].i; faire(alea(3000, 10000), { a: 'rep', i }); break; }
+    case 'vote': { const c = data.options.filter((o) => !o.moi); const i = Math.random() < 0.4 && c.some((o) => o.i === s) ? s : c[Math.floor(Math.random() * c.length)].i; faire(alea(3000, 10000), { a: 'rep', i }); break; }
+    case 'rafale': if (Math.random() < 0.25 && data.serie > 1) faire(alea(900, 1800), { a: 'abri' }); else faire(alea(2600, 6500), { a: 'rep', i: Math.random() < 0.62 ? s : Math.floor(Math.random() * 4) }); break;
+    case 'blocs': { const l = Math.random() < 0.72 && s.solides.length ? s.solides : s.libres; faire(alea(2500, 9000), { a: 'bloc', i: l[Math.floor(Math.random() * l.length)] }); break; }
+    case 'devine': faire(alea(9000, 32000), { a: 'texte', v: Math.random() < 0.5 ? s : ['un nuage', 'une patate', 'un chameau', 'mon oncle'][Math.floor(Math.random() * 4)] }); break;
+    // Ces deux écrans ne servent aux lutins que pendant les essais automatiques.
+    case 'orateur': if (data.phase === 'pret') faire(1500, { a: 'pret' }); else faire(alea(5000, 12000), Math.random() < 0.7 ? { a: 'trouve', id: data.joueurs[Math.floor(Math.random() * data.joueurs.length)].id } : { a: 'mot-passe' }); break;
+    case 'dessin': for (let k = 0; k < 8; k++) faire(1500 + k * 900, { a: 'trait', n: k, c: k % 5, e: 1, p: Array.from({ length: 40 }, (_, i) => (i % 2 ? 500 + 300 * Math.sin(i / 7 + k) : 100 + i * 20)) }); break;
     case 'mise': faire(alea(1500, 6000), { a: 'mise', id: ['prudent', 'hardi', 'hardi', 'fou'][Math.floor(Math.random() * 4)] }); break;
     case 'pile': faire(s + alea(-1200, 1200), { a: 'stop' }); break;
     case 'simon': s.forEach((b, i) => faire(900 + i * alea(450, 650), { a: 'boule', i: Math.random() < 0.95 ? b : (b + 1) % 4 })); break;

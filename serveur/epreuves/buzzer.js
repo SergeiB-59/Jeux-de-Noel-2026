@@ -1,4 +1,4 @@
-const { QUESTIONS } = require('../contenu/questions');
+const { tirer, echelle } = require('../contenu/reserve');
 const { preparer, barrer } = require('./commun');
 
 // Une manche de buzzer. `manches` : [{ qp, scene }]. Sert au buzzer classique et au blind test.
@@ -7,21 +7,21 @@ async function partieBuzzer(jeu, manches, { entete, dureeEcoute, msReponse = 900
     const { qp, scene } = manches[n];
     const elimines = new Set();
     let gagnant = null, ecoule = 0, buzzeur = null, points = 0;
-    jeu.solution = qp.bonne;
+    jeu.solution = qp.bonne; jeu.extraitKo = false;
     jeu.surEntree = null;
     jeu.attente('Doigt au-dessus du buzzer…', 'Ça arrive');
     jeu.tele('buzzer', { ...entete, ...scene, num: n + 1, sur: manches.length, phase: 'pret', elimines: [], ecoute: dureeEcoute(qp) });
     await jeu.attendre(2200);
     const total = dureeEcoute(qp) + 7000;
     const restants = () => jeu.actifs().filter((j) => !elimines.has(j.id));
-    while (gagnant == null && ecoule < total && restants().length) {
+    while (gagnant == null && ecoule < total && restants().length && !jeu.extraitKo) {
       buzzeur = null;
       jeu.surEntree = (j, m) => { if (m.a === 'buzz' && !buzzeur && !elimines.has(j.id)) buzzeur = j; };
       const valeur = () => Math.round(300 - 180 * Math.min(1, ecoule / total));
       jeu.majTele({ phase: 'ecoute', buzzeur: null, ecoule, elimines: [...elimines], valeur: valeur() }, total - ecoule);
       jeu.ecrans('buzzer', (j) => ({ actif: !elimines.has(j.id), n, reprise: ecoule > 0 }), total - ecoule);
       const t0 = jeu.t;
-      await jeu.attendre(total - ecoule, { cond: () => buzzeur || !restants().length });
+      await jeu.attendre(total - ecoule, { cond: () => buzzeur || !restants().length || jeu.extraitKo });
       ecoule += jeu.t - t0;
       if (!buzzeur) break;
       const b = buzzeur;
@@ -44,6 +44,7 @@ async function partieBuzzer(jeu, manches, { entete, dureeEcoute, msReponse = 900
       await jeu.attendre(1900);
     }
     jeu.surEntree = null;
+    if (jeu.extraitKo && gagnant == null) { continue; } // extrait introuvable : on passe au titre suivant
     const gains = {};
     if (gagnant) { gains[gagnant.id] = jeu.gagner(gagnant, points); gagnant.stats.buzz++; gagnant.stats.bonnes++; }
     jeu.diffuserJoueurs();
@@ -63,8 +64,8 @@ module.exports = {
   regle: 'La question s’écrit petit à petit. Buzze dès que tu sais : plus c’est tôt, plus ça rapporte. Une erreur coûte 75 points et t’élimine de la question.',
   consigne: 'Ton téléphone devient un buzzer géant.',
   async jouer(jeu, { theme }) {
-    const qs = jeu.registre.piocher('q-' + theme, QUESTIONS[theme], 4, (q) => q[0]);
-    await partieBuzzer(jeu, qs.map((q) => { const qp = preparer(q); return { qp, scene: { q: qp.q } }; }), {
+    const qs = tirer(jeu.registre, theme, 4, echelle(jeu.config.difficulte, 4));
+    await partieBuzzer(jeu, qs.map((q) => { const qp = preparer(q); return { qp, scene: { q: qp.q, niv: q.niv } }; }), {
       entete: { titre: 'Le grand buzzer', theme, mode: 'texte' },
       dureeEcoute: (qp) => 1500 + qp.q.length * 75,
     });

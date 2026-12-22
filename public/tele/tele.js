@@ -27,15 +27,15 @@
     else if (m.t === 'pause') { $('#pause').hidden = !m.pause; Son.pause(m.pause); enPause = m.pause; plateau.classList.toggle('en-pause', m.pause); }
   }
   // Scènes où le bandeau des joueurs reste masqué
-  const SANS_BARRE = new Set(['salon', 'intro', 'bilan', 'podium', 'etoiles']);
-  const CADRE = { salon: 'salon', carrefour: 'tour', intro: 'recit', podium: 'fete', etoiles: 'ciel', bilan: 'ciel', annonce: 'ciel' };
+  const SANS_BARRE = new Set(['salon', 'rafale', 'ascension', 'tribunal', 'intro', 'bilan', 'podium', 'etoiles']);
+  const CADRE = { salon: 'salon', carrefour: 'tour', intro: 'recit', podium: 'fete', etoiles: 'ciel', bilan: 'ciel', annonce: 'ciel', ascension: 'ciel', tribunal: 'ciel' };
   function changer(nom, d, t) {
     const memeSalon = nom === 'salon' && nomScene === 'salon';
     data = d;
     if (memeSalon) { courante.maj(d, d); return; }
     if (courante && courante.fin) courante.fin();
     Son.arreterMelodie(); Son.taire();
-    nomScene = nom; scene.innerHTML = ''; scene.className = 'sc-' + nom;
+    nomScene = nom; scene.innerHTML = ''; delete scene.dataset.phase; delete scene.dataset.mode; scene.className = 'sc-' + nom;
     plateau.dataset.scene = nom;
     Decor.cadrer(CADRE[nom] || 'jeu'); Decor.vent(nom === 'traineau' ? 3 : nom === 'annonce' && d.doree ? 4 : 1);
     if (d.heure) Decor.heure(d.heure);
@@ -58,7 +58,7 @@
     const reste = Math.max(0, fin - n), k = Math.ceil((reste / total) * 24);
     if (k === allumees) { return; }
     const s = Math.ceil(reste / 1000);
-    if (allumees !== -1 && s <= 5 && !['intro', 'annonce', 'bilan', 'etoiles', 'podium', 'soleil', 'hotte'].includes(nomScene)) Son.joue(s <= 3 ? 'alerte' : 'tic');
+    if (allumees !== -1 && s <= 5 && !['intro', 'annonce', 'bilan', 'etoiles', 'podium', 'soleil', 'hotte', 'salon'].includes(nomScene)) Son.joue(s <= 3 ? 'alerte' : 'tic');
     allumees = k; amp.forEach((a, i) => a.classList.toggle('off', i >= k)); guirlande.classList.toggle('urgent', reste < 5200);
   }, 60);
 

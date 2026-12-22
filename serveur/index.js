@@ -38,6 +38,7 @@ const serveur = http.createServer((req, res) => {
   try { chemin = decodeURIComponent(new URL(req.url, 'http://x').pathname); } catch { res.writeHead(400).end(); return; }
   if (chemin === '/') chemin = '/manette/index.html';
   if (chemin === '/tele' || chemin === '/tele/') chemin = '/tele/index.html';
+  if (chemin === '/editeur' || chemin === '/editeur/') chemin = '/editeur/index.html';
   const fichier = path.normalize(path.join(PUBLIC, chemin));
   if (!fichier.startsWith(PUBLIC + path.sep)) { res.writeHead(403).end(); return; }
   fs.readFile(fichier, (err, contenu) => {
@@ -51,7 +52,7 @@ const jeu = new Jeu({
   dossier: process.env.DONNEES || preparerDossier(path.join(__dirname, '..')),
   vitesse: Number(process.env.VITESSE) || 1,
 });
-const wss = new WebSocketServer({ server: serveur, maxPayload: 8192 });
+const wss = new WebSocketServer({ server: serveur, maxPayload: 262144 });
 wss.on('error', () => {}); // les erreurs d'écoute sont traitées sur le serveur HTTP
 wss.on('connection', (ws) => {
   ws.vivant = true;

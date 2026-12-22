@@ -1,4 +1,4 @@
-const { QUESTIONS } = require('../contenu/questions');
+const { tirer, echelle } = require('../contenu/reserve');
 const { preparer, qcm, reveler } = require('./commun');
 module.exports = {
   nom: 'Quiz éclair', famille: 'savoir', theme: '*',
@@ -6,12 +6,12 @@ module.exports = {
   regle: 'Quatre questions. Tout le monde répond en même temps sur son téléphone : plus tu es rapide, plus tu gagnes.',
   consigne: 'Quatre réponses, une seule bonne. Vite !',
   async jouer(jeu, { theme }) {
-    const qs = jeu.registre.piocher('q-' + theme, QUESTIONS[theme], 4, (q) => q[0]);
+    const qs = tirer(jeu.registre, theme, 4, echelle(jeu.config.difficulte, 4));
     const serie = {};
     for (let n = 0; n < qs.length; n++) {
       const qp = preparer(qs[n]);
       const duree = 15000;
-      const rep = await qcm(jeu, qp, { duree, entete: { titre: 'Quiz éclair', theme, num: n + 1, sur: qs.length } });
+      const rep = await qcm(jeu, qp, { duree, entete: { titre: 'Quiz éclair', theme, num: n + 1, sur: qs.length, niv: qs[n].niv } });
       const gains = {};
       for (const j of jeu.joueurs) {
         const r = rep[j.id];
