@@ -1,0 +1,124 @@
+# niveau|titre|interprète|groupe (fr/in)|année
+1|Bohemian Rhapsody|Queen|in|1975
+1|We Will Rock You|Queen|in|1977
+1|Dancing Queen|ABBA|in|1976
+1|Thriller|Michael Jackson|in|1982
+1|Beat It|Michael Jackson|in|1982
+1|Shape of You|Ed Sheeran|in|2017
+2|Perfect|Ed Sheeran|in|2017
+1|Bad Guy|Billie Eilish|in|2019
+1|Blinding Lights|The Weeknd|in|2019
+2|Levitating|Dua Lipa|in|2020
+2|As It Was|Harry Styles|in|2022
+1|Flowers|Miley Cyrus|in|2023
+2|Happy|Pharrell Williams|in|2013
+1|Umbrella|Rihanna|in|2007
+2|Diamonds|Rihanna|in|2012
+1|Single Ladies|Beyoncé|in|2008
+2|Firework|Katy Perry|in|2010
+1|Poker Face|Lady Gaga|in|2008
+2|Bad Romance|Lady Gaga|in|2009
+2|Someone Like You|Adele|in|2011
+2|Rehab|Amy Winehouse|in|2006
+1|Hips Don’t Lie|Shakira|in|2006
+1|Waka Waka|Shakira|in|2010
+2|Uptown Funk|Mark Ronson et Bruno Mars|in|2014
+2|Viva la Vida|Coldplay|in|2008
+2|Yellow|Coldplay|in|2000
+2|Seven Nation Army|The White Stripes|in|2003
+2|Wonderwall|Oasis|in|1995
+2|Zombie|The Cranberries|in|1994
+3|Losing My Religion|R.E.M.|in|1991
+2|Billie Jean|Michael Jackson|in|1982
+2|Purple Rain|Prince|in|1984
+1|Like a Virgin|Madonna|in|1984
+2|Girls Just Want to Have Fun|Cyndi Lauper|in|1983
+2|Sweet Dreams (Are Made of This)|Eurythmics|in|1983
+2|Every Breath You Take|The Police|in|1983
+2|Eye of the Tiger|Survivor|in|1982
+2|Africa|Toto|in|1982
+2|Highway to Hell|AC/DC|in|1979
+2|I Will Survive|Gloria Gaynor|in|1978
+2|Stayin’ Alive|Bee Gees|in|1977
+2|Hotel California|Eagles|in|1976
+2|Imagine|John Lennon|in|1971
+2|Hey Jude|The Beatles|in|1968
+1|Let It Be|The Beatles|in|1970
+2|(I Can’t Get No) Satisfaction|The Rolling Stones|in|1965
+3|Paint It Black|The Rolling Stones|in|1966
+2|Respect|Aretha Franklin|in|1967
+2|What a Wonderful World|Louis Armstrong|in|1967
+2|Heroes|David Bowie|in|1977
+2|Rocket Man|Elton John|in|1972
+2|No Woman, No Cry|Bob Marley|in|1974
+2|Wake Me Up Before You Go-Go|Wham!|in|1984
+2|Livin’ on a Prayer|Bon Jovi|in|1986
+2|Sweet Child o’ Mine|Guns N’ Roses|in|1987
+2|I Will Always Love You (« Bodyguard »)|Whitney Houston|in|1992
+1|Baby One More Time|Britney Spears|in|1998
+2|Believe|Cher|in|1998
+2|I Want It That Way|Backstreet Boys|in|1999
+2|Lose Yourself|Eminem|in|2002
+2|Hey Ya!|OutKast|in|2003
+2|Crazy in Love|Beyoncé|in|2003
+2|I Gotta Feeling|The Black Eyed Peas|in|2009
+1|Gangnam Style|Psy|in|2012
+2|One More Time|Daft Punk|in|2000
+2|Around the World|Daft Punk|in|1997
+2|Titanium|David Guetta et Sia|in|2011
+2|Chandelier|Sia|in|2014
+1|Despacito|Luis Fonsi|in|2017
+2|Take Me to Church|Hozier|in|2013
+2|Espresso|Sabrina Carpenter|in|2024
+2|Papaoutai|Stromae|fr|2013
+2|Formidable|Stromae|fr|2013
+2|Djadja|Aya Nakamura|fr|2018
+2|Balance ton quoi|Angèle|fr|2019
+2|Tout oublier|Angèle et Roméo Elvis|fr|2018
+2|Je veux|Zaz|fr|2010
+2|Dernière danse|Indila|fr|2013
+2|Bella|Maître Gims|fr|2013
+2|Sur ma route|Black M|fr|2014
+2|Avant toi|Vitaa et Slimane|fr|2019
+2|La Grenade|Clara Luciani|fr|2018
+2|Christine|Christine and the Queens|fr|2014
+2|Je m’en vais|Vianney|fr|2016
+2|On écrit sur les murs|Kids United|fr|2015
+2|Désenchantée|Mylène Farmer|fr|1991
+2|J’ai demandé à la lune|Indochine|fr|2002
+2|Envole-moi|Jean-Jacques Goldman|fr|1984
+2|Là-bas|Jean-Jacques Goldman et Sirima|fr|1987
+3|Marcia Baïla|Les Rita Mitsouko|fr|1984
+2|Les Démons de minuit|Images|fr|1986
+2|Nuit de folie|Début de soirée|fr|1988
+3|Ella, elle l’a|France Gall|fr|1987
+2|Résiste|France Gall|fr|1981
+2|La Groupie du pianiste|Michel Berger|fr|1980
+2|Le Paradis blanc|Michel Berger|fr|1990
+2|L’Aziza|Daniel Balavoine|fr|1985
+2|Mistral gagnant|Renaud|fr|1985
+2|Comme d’habitude|Claude François|fr|1967
+2|Magnolias for Ever|Claude François|fr|1977
+2|Non, je ne regrette rien|Édith Piaf|fr|1960
+2|Emmenez-moi|Charles Aznavour|fr|1967
+2|La Mer|Charles Trenet|fr|1946
+3|Amsterdam|Jacques Brel|fr|1964
+3|Les Copains d’abord|Georges Brassens|fr|1964
+3|Avec le temps|Léo Ferré|fr|1970
+2|L’Été indien|Joe Dassin|fr|1975
+2|Laissez-moi danser|Dalida|fr|1979
+2|Gigi l’amoroso|Dalida|fr|1974
+2|Les Lacs du Connemara|Michel Sardou|fr|1981
+2|La Maladie d’amour|Michel Sardou|fr|1973
+2|Allumer le feu|Johnny Hallyday|fr|1998
+2|San Francisco|Maxime Le Forestier|fr|1972
+3|Et moi, et moi, et moi|Jacques Dutronc|fr|1966
+2|Tous les garçons et les filles|Françoise Hardy|fr|1962
+2|Le Temps de l’amour|Françoise Hardy|fr|1962
+3|Je t’aime… moi non plus|Serge Gainsbourg et Jane Birkin|fr|1969
+2|Femme libérée|Cookie Dingler|fr|1984
+2|Bouge de là|MC Solaar|fr|1991
+2|Je danse le Mia|IAM|fr|1993
+2|Ma philosophie|Amel Bent|fr|2004
+2|Basique|Orelsan|fr|2017
+2|Femme Like U|K. Maro|fr|2004

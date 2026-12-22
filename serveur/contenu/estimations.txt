@@ -1,0 +1,179 @@
+# thème|question|nombre|unité|explication
+noel|En quelle année est sortie la chanson « All I Want for Christmas Is You » ?|1994||Elle revient au sommet des classements chaque hiver.
+noel|En quelle année Tino Rossi a-t-il enregistré « Petit Papa Noël » ?|1946||Pour le film « Destins ».
+noel|Combien de jours séparent Noël de la fête nationale du 14 juillet suivant ?|201|jours|Un jour de plus les années bissextiles.
+noel|Combien de fenêtres un calendrier de l’Avent aurait-il s’il durait tout novembre et jusqu’au 24 décembre ?|54|fenêtres|30 plus 24.
+noel|En quelle année est sorti « L’Étrange Noël de monsieur Jack » ?|1993||Aux États-Unis, en octobre.
+noel|En quelle année est sorti le film « Le Père Noël est une ordure » ?|1982||La pièce date de 1979.
+noel|Combien de secondes y a-t-il dans la journée du 25 décembre ?|86400|secondes|24 × 60 × 60.
+ecrans|En quelle année est sorti « Intouchables » ?|2011||Près de 19,5 millions d’entrées en France.
+ecrans|En quelle année est sorti le tout premier « Star Wars » ?|1977||C’était l’épisode IV.
+ecrans|Combien d’Oscars a remportés « Titanic » ?|11|Oscars|Autant que « Ben-Hur » et « Le Retour du roi ».
+ecrans|Combien de films compte la saga « Harry Potter », hors Animaux fantastiques ?|8|films|Le dernier livre a été coupé en deux.
+ecrans|En quelle année est diffusé le premier épisode des « Simpson » ?|1989||C’était un épisode de Noël, un 17 décembre.
+ecrans|En quelle année est sorti « E.T., l’extra-terrestre » ?|1982||Le vélo volant est devenu le logo d’Amblin.
+ecrans|En quelle année est sorti « Jurassic Park » ?|1993||Les dinosaures n’y apparaissent qu’un quart d’heure environ.
+ecrans|Combien de minutes dure « Autant en emporte le vent », environ ?|238|minutes|Presque quatre heures.
+musique|En quelle année est sortie « Bohemian Rhapsody » ?|1975||Elle dure près de six minutes.
+musique|En quelle année est né Elvis Presley ?|1935||À Tupelo, dans le Mississippi.
+musique|Combien de symphonies Beethoven a-t-il achevées ?|9|symphonies|La neuvième contient « L’Hymne à la joie ».
+musique|En quelle année les Beatles se sont-ils séparés ?|1970||Leur dernier album paru est « Let It Be ».
+musique|En quelle année est né Johnny Hallyday ?|1943||Le 15 juin, à Paris.
+musique|En quelle année ABBA a-t-il gagné l’Eurovision ?|1974||Avec « Waterloo ».
+musique|Combien de musiciens faut-il pour deux quatuors et trois trios ?|17|musiciens|Huit plus neuf.
+musique|En quelle année la première Fête de la musique a-t-elle eu lieu en France ?|1982||Un 21 juin.
+voyages|Combien de kilomètres mesure la Loire, environ ?|1006|km|C’est le plus long fleuve de France.
+voyages|Combien de kilomètres mesure le canal de Suez, environ ?|193|km|Il a été inauguré en 1869.
+voyages|Quelle est l’altitude officielle du mont Blanc mesurée en 2023 ?|4806|mètres|4 805,59 m : la calotte de neige varie.
+voyages|Combien de pays compte l’Union européenne ?|27|pays|Depuis le départ du Royaume-Uni en 2020.
+voyages|Combien d’États comptent les États-Unis ?|50|États|Le dernier est Hawaï, en 1959.
+voyages|En quelle année la statue de la Liberté a-t-elle été inaugurée ?|1886||Le 28 octobre.
+voyages|Quelle est la hauteur du Burj Khalifa ?|828|mètres|Plus de deux fois et demie la tour Eiffel.
+voyages|Combien de cantons compte la Suisse ?|26|cantons|Le Jura est le plus récent, en 1979.
+savoirs|Quelle est la vitesse de la lumière, arrondie en kilomètres par seconde ?|300000|km/s|Exactement 299 792,458 km/s.
+savoirs|Combien d’os compte une main humaine ?|27|os|Poignet compris.
+savoirs|Combien de lunes possède Mars ?|2|lunes|Phobos et Déimos.
+savoirs|Quel est le numéro atomique de l’or ?|79||Son symbole est Au.
+savoirs|Combien d’éléments compte le tableau périodique ?|118|éléments|Le dernier est l’oganesson.
+savoirs|En quelle année est né Albert Einstein ?|1879||À Ulm, en Allemagne.
+savoirs|Quelle est la température à la surface du Soleil, environ ?|5500|°C|Son cœur atteint 15 millions de degrés.
+savoirs|En combien de minutes la Station spatiale fait-elle le tour de la Terre, environ ?|90|minutes|Soit une quinzaine de levers de soleil par jour.
+gourmandises|Combien de grammes pèse un œuf de poule moyen, environ ?|60|grammes|Coquille comprise.
+gourmandises|Combien de centilitres contient un magnum de champagne ?|150|cl|Deux bouteilles classiques.
+gourmandises|En quelle année le premier restaurant McDonald’s français officiel a-t-il ouvert à Strasbourg ?|1979||D’autres restaurants parisiens avaient ouvert avant, puis changé de nom.
+gourmandises|Combien de litres de lait faut-il pour une meule de comté, environ ?|400|litres|Pour une meule d’une quarantaine de kilos.
+gourmandises|En quelle année la baguette française a-t-elle été inscrite au patrimoine de l’UNESCO ?|2022||Ses savoir-faire et sa culture, pour être précis.
+gourmandises|À quelle température, en degrés Celsius, les pâtes cuisent-elles dans l’eau bouillante au niveau de la mer ?|100|°C|En haut du mont Blanc, l’eau bout vers 85 °C.
+gourmandises|Combien de bouteilles classiques contient un jéroboam de champagne ?|4|bouteilles|Soit 3 litres.
+gourmandises|Combien de fleurs de crocus faut-il pour un gramme de safran, environ ?|150|fleurs|D’où son prix.
+sport|Combien de mètres mesure un bassin olympique ?|50|mètres|Et au moins deux mètres de profondeur.
+sport|À quelle hauteur est placé un panier de basket ?|305|cm|Dix pieds.
+sport|Combien pèse un ballon de football adulte, au maximum ?|450|grammes|Entre 410 et 450 grammes.
+sport|En quelle année a eu lieu la première Coupe du monde de football ?|1930||En Uruguay, qui l’a gagnée.
+sport|Combien de dominos compte un jeu classique, du double-blanc au double-six ?|28|dominos|Sept valeurs combinées deux à deux.
+sport|Quel est le record du monde du 100 mètres d’Usain Bolt, en centièmes de seconde ?|958|centièmes|9 secondes 58, à Berlin en 2009.
+sport|Combien de numéros compte une cible de fléchettes, hors centre ?|20|numéros|Le 20 est tout en haut.
+sport|Combien de balles, blanche comprise, compte-t-on au billard américain à 8 ?|16|billes|Quinze numérotées, plus la blanche.
+enfance|En quelle année est paru le premier album d’Astérix, « Astérix le Gaulois » ?|1961||Le personnage est né dans « Pilote » en 1959.
+enfance|En quelle année est né Tintin ?|1929||Dans « Le Petit Vingtième ».
+enfance|En quelle année est sorti « Le Roi Lion » au cinéma ?|1994||Il s’inspire en partie de « Hamlet ».
+enfance|En quelle année est sorti « Blanche-Neige et les Sept Nains » ?|1937||Premier long métrage de Disney.
+enfance|En quelle année est sorti « Toy Story » ?|1995||Premier long métrage entièrement en images de synthèse.
+enfance|Combien d’albums d’Astérix ont été signés par Goscinny seul au scénario, de 1961 à 1979 ?|24|albums|Le 24e est « Astérix chez les Belges ».
+enfance|En quelle année « Le Petit Prince » est-il paru à New York ?|1943||Saint-Exupéry y vivait en exil.
+enfance|Quel est le numéro de la case d’arrivée au jeu de l’oie ?|63||Il faut tomber pile dessus.
+histoire|En quelle année Louis XIV est-il devenu roi ?|1643||Il n’avait pas encore cinq ans.
+histoire|Combien d’années Louis XIV a-t-il régné, environ ?|72|ans|Un record en Europe.
+histoire|En quelle année Jeanne d’Arc est-elle morte ?|1431||À Rouen, à 19 ans environ.
+histoire|En quelle année a eu lieu la bataille de Waterloo ?|1815||Un 18 juin.
+histoire|En quelle année les Français ont-ils élu François Mitterrand pour la première fois ?|1981||Le 10 mai.
+histoire|En quelle année la guerre de Cent Ans a-t-elle commencé ?|1337||Elle a duré 116 ans.
+histoire|En quelle année le mur de Berlin a-t-il été construit ?|1961||Dans la nuit du 12 au 13 août.
+histoire|À quel âge Napoléon est-il mort ?|51|ans|Le 5 mai 1821.
+histoire|En quelle année Gutenberg a-t-il fini d’imprimer sa Bible, environ ?|1455||Environ 180 exemplaires.
+histoire|En quelle année l’esclavage a-t-il été définitivement aboli en France ?|1848||Grâce au décret porté par Victor Schœlcher.
+histoire|En quelle année la tour Eiffel a-t-elle été inaugurée ?|1889||Pour le centenaire de la Révolution.
+histoire|En quelle année la Ve République est-elle née ?|1958||Avec de Gaulle pour premier président.
+animaux|Quelle vitesse de pointe atteint un guépard, environ ?|110|km/h|Sur quelques centaines de mètres seulement.
+animaux|Combien de temps dure la gestation d’une chienne, environ ?|63|jours|Neuf semaines.
+animaux|Combien de dents possède un chat adulte ?|30|dents|Dont quatre crocs.
+animaux|Combien de mètres peut mesurer une baleine bleue, au maximum ?|30|mètres|Un peu plus pour les records.
+animaux|Combien de vertèbres cervicales possède une girafe ?|7|vertèbres|Autant que nous !
+animaux|Combien de grammes pèse un rouge-gorge, environ ?|18|grammes|Le poids de trois feuilles A4 et demie.
+animaux|Combien d’heures par jour un koala dort-il, environ ?|20|heures|L’eucalyptus nourrit peu.
+animaux|Combien de bras possèdent, à elles trois, trois pieuvres ?|24|bras|Huit chacune.
+animaux|Combien de pattes ont, au total, quatre araignées et trois fourmis ?|50|pattes|32 plus 18.
+mots|Combien de points vaut la lettre K au Scrabble français ?|10|points|Comme W, X, Y et Z.
+mots|Combien de lettres compte « anticonstitutionnellement » ?|25|lettres|Longtemps présenté comme le plus long mot du dictionnaire.
+mots|Combien de « e » compte le mot « développement », accents compris ?|4|e|D-é-v-e-l-o-p-p-e-m-e-n-t.
+mots|En quelle année l’Académie française a-t-elle été fondée ?|1635||Par Richelieu.
+mots|Combien de membres compte l’Académie française ?|40|membres|On les appelle les Immortels.
+mots|Combien de lettres compte l’alphabet grec ?|24|lettres|D’alpha à oméga.
+mots|Combien de jetons compte un Scrabble français ?|102|jetons|Dont deux jokers.
+mots|En quelle année est paru le premier Petit Larousse illustré ?|1905||Millésime 1906.
+livres|En quelle année « Les Misérables » sont-ils parus ?|1862||Victor Hugo était en exil à Guernesey.
+livres|En quelle année est né Victor Hugo ?|1802||« Ce siècle avait deux ans », écrit-il.
+livres|En quelle année est mort Molière ?|1673||Quelques heures après une représentation du « Malade imaginaire ».
+livres|Combien de tomes compte la saga « Harry Potter » ?|7|tomes|Un par année à Poudlard.
+livres|Combien de fables La Fontaine a-t-il publiées, environ ?|243|fables|Réparties en douze livres.
+livres|En combien de jours Phileas Fogg doit-il faire le tour du monde ?|80|jours|Il gagne grâce au décalage horaire.
+livres|En quelle année est paru « Le Seigneur des anneaux », premier volume ?|1954||En juillet, au Royaume-Uni.
+livres|À quel âge, environ, Arthur Rimbaud a-t-il écrit « Le Dormeur du val » ?|16|ans|En octobre 1870.
+livres|Combien d’albums compte la série Tintin, avec « Tintin et l’Alph-Art » ?|24|albums|Le dernier est inachevé.
+france|Combien de départements compte la France, outre-mer compris ?|101|départements|Mayotte est le dernier, en 2011.
+france|Combien de marches faut-il monter jusqu’au deuxième étage de la tour Eiffel ?|674|marches|Ensuite, l’ascenseur est obligatoire.
+france|Quelle est la hauteur de la dune du Pilat, environ ?|100|mètres|Elle change chaque année.
+france|Combien d’arrondissements compte Paris ?|20|arrondissements|Ils s’enroulent comme un escargot.
+france|En quelle année le viaduc de Millau a-t-il ouvert ?|2004||En décembre.
+france|Quelle est la hauteur totale du viaduc de Millau ?|343|mètres|Plus haut que la tour Eiffel.
+france|En quelle année le château de Versailles est-il devenu la résidence de la cour ?|1682||Le 6 mai.
+france|En quelle année Notre-Dame de Paris a-t-elle rouvert après son incendie ?|2024||Les 7 et 8 décembre.
+france|Combien de kilomètres mesure le tunnel sous la Manche, environ ?|50|km|Dont 38 sous la mer.
+jeuxvideo|En quelle année est sorti « Super Mario Bros. » au Japon ?|1985||Un 13 septembre.
+jeuxvideo|En quelle année la Game Boy est-elle sortie au Japon ?|1989||« Tetris » a fait son succès en Occident.
+jeuxvideo|En quelle année est sorti « Minecraft » dans sa version complète ?|2011||Après deux ans de versions d’essai.
+jeuxvideo|En quelle année est sorti « Pac-Man » ?|1980||Son créateur est Toru Iwatani.
+jeuxvideo|Combien de fantômes poursuivent Pac-Man ?|4|fantômes|Blinky, Pinky, Inky et Clyde.
+jeuxvideo|En quelle année est sortie la Wii ?|2006||Et tout le monde s’est mis au bowling.
+jeuxvideo|En quelle année est sorti « Tetris » ?|1984||À Moscou, sur un ordinateur soviétique.
+jeuxvideo|En quelle année est sortie la Nintendo Switch ?|2017||Le 3 mars.
+jeuxvideo|Combien de joueurs s’affrontent dans une partie classique de « Fortnite Battle Royale » ?|100|joueurs|Un seul gagnant, ou une seule équipe.
+mythes|Combien de travaux Hercule accomplit-il ?|12|travaux|Le dernier est la capture de Cerbère.
+mythes|Combien d’années dure la guerre de Troie, selon la légende ?|10|ans|Et Ulysse en met dix de plus à rentrer.
+mythes|Combien d’yeux a le géant Argos dans la mythologie grecque, selon la version la plus connue ?|100|yeux|Héra les a placés sur la queue du paon.
+mythes|Combien de têtes au départ a l’hydre de Lerne, dans la version la plus répandue ?|9|têtes|Il en repousse deux quand on en coupe une.
+mythes|Combien d’Argonautes accompagnaient Jason, environ ?|50|Argonautes|Leur navire s’appelait l’Argo.
+mythes|En quelle année a été prise la célèbre « photo du chirurgien » du monstre du Loch Ness ?|1934||C’était un canular avec un sous-marin jouet.
+mythes|Combien de signes compte le zodiaque ?|12|signes|Et autant d’animaux dans l’astrologie chinoise.
+mythes|Combien de nuits durent les récits de Shéhérazade ?|1001|nuits|C’est dans le titre.
+nostalgie|En quelle année le « Club Dorothée » s’est-il arrêté ?|1997||Après dix ans d’antenne.
+nostalgie|En quelle année est sortie la première « Star Academy » en France ?|2001||Gagnée par Jenifer.
+nostalgie|En quelle année le Walkman est-il sorti ?|1979||En juillet, au Japon.
+nostalgie|En quelle année le Rubik’s Cube a-t-il été inventé ?|1974||Par Ernő Rubik, à Budapest.
+nostalgie|En quelle année est sortie la chanson « Macarena » de Los del Río, dans sa version d’origine ?|1993||Son remix a conquis le monde en 1996.
+nostalgie|Combien de caractères pouvait contenir un SMS classique ?|160|caractères|D’où le langage abrégé.
+nostalgie|En quelle année la chaîne M6 est-elle née ?|1987||Le 1er mars.
+nostalgie|En quelle année Fort Boyard a-t-il été diffusé pour la première fois ?|1990||Sous le titre « Les Clés de Fort Boyard ».
+nostalgie|En quelle année est sorti Windows 95 ?|1995||Avec son célèbre bouton Démarrer.
+arts|En quelle année Vincent van Gogh est-il mort ?|1890||À Auvers-sur-Oise.
+arts|Quelle est la hauteur de la Joconde ?|77|cm|Elle est plus petite qu’on ne le croit.
+arts|En quelle année Picasso a-t-il peint « Guernica » ?|1937||En réaction au bombardement de la ville basque.
+arts|Quelle est la hauteur du « David » de Michel-Ange, en centimètres ?|517|cm|Pour plus de cinq tonnes.
+arts|En quelle année la Joconde a-t-elle été volée au Louvre ?|1911||On l’a retrouvée deux ans plus tard, en Italie.
+arts|En quelle année la pyramide du Louvre a-t-elle été inaugurée ?|1989||Au printemps.
+arts|En quelle année le Centre Pompidou a-t-il ouvert ?|1977||Paris l’a longtemps surnommé « la raffinerie ».
+arts|Combien de tableaux Van Gogh a-t-il peints, environ ?|900|tableaux|En à peine dix ans.
+techno|En quelle année a eu lieu le premier vol commercial du Concorde ?|1976||Le 21 janvier.
+techno|En quelle année le TGV a-t-il été mis en service entre Paris et Lyon ?|1981||En septembre.
+techno|Quel est le record de vitesse du TGV, en km/h ?|575|km/h|574,8 km/h exactement, en 2007.
+techno|En quelle année YouTube a-t-il été créé ?|2005||La première vidéo a été filmée dans un zoo.
+techno|En quelle année a été envoyé le tout premier SMS ?|1992||Il disait « Merry Christmas » !
+techno|Combien de mètres le premier vol des frères Wright a-t-il parcourus, environ ?|37|mètres|En douze secondes.
+techno|En quelle année Tim Berners-Lee a-t-il proposé le Web au CERN ?|1989||En mars.
+techno|En quelle année Google a-t-il été fondé ?|1998||Dans un garage, en Californie.
+techno|Combien de passagers le Concorde pouvait-il emporter, environ ?|100|passagers|En moins de quatre heures vers New York.
+insolite|Combien de fois le cœur bat-il en une journée, environ ?|100000|battements|À 70 battements par minute.
+insolite|Combien d’heures y a-t-il dans une semaine ?|168|heures|7 × 24.
+insolite|En quelle année le permis à points a-t-il été instauré en France ?|1992||Avec six points au départ.
+insolite|Combien de faces a un ballon de foot classique, pentagones et hexagones réunis ?|32|faces|12 pentagones et 20 hexagones.
+insolite|Combien de façons différentes y a-t-il de rendre 10 centimes avec des pièces de 1, 2 et 5 centimes ?|10|façons|Prends ton temps pour vérifier.
+insolite|Combien de zéros compte un milliard ?|9|zéros|Un billion en compte douze.
+insolite|Combien de jours compte une année sur Mercure, en jours terrestres ?|88|jours|Pratique pour les anniversaires.
+insolite|Combien de points y a-t-il au total sur un dé ?|21|points|Et les faces opposées font toujours sept.
+corps|Combien de muscles compte le corps humain, environ ?|600|muscles|Selon la façon de compter, on dépasse 640.
+corps|Combien d’os possède un nouveau-né, environ ?|300|os|Beaucoup se soudent ensuite.
+corps|Combien de vertèbres un humain a-t-il à la naissance ?|33|vertèbres|Certaines se soudent en sacrum et en coccyx.
+corps|Combien de fois cligne-t-on des yeux par minute, environ ?|15|fois|Moins devant un écran.
+corps|Combien de grammes pèse un cerveau adulte, environ ?|1400|grammes|Il consomme pourtant 20 % de notre énergie.
+corps|Combien de mètres mesure l’intestin grêle, environ ?|6|mètres|Replié dans le ventre.
+corps|De combien de centimètres les cheveux poussent-ils en un an, environ ?|12|cm|Un centimètre par mois.
+corps|Jusqu’à quel âge a vécu Jeanne Calment, la doyenne de l’humanité ?|122|ans|Elle est morte à Arles en 1997.
+celebrites|En quelle année est né Charles de Gaulle ?|1890||À Lille.
+celebrites|À quel âge Marilyn Monroe est-elle morte ?|36|ans|En août 1962.
+celebrites|Combien d’années Elizabeth II a-t-elle régné ?|70|ans|Et 214 jours.
+celebrites|En quelle année est né Zinédine Zidane ?|1972||À Marseille.
+celebrites|En quelle année Coluche a-t-il lancé les Restos du Cœur ?|1985||Avec un appel à la radio en septembre.
+celebrites|En quelle année est morte Édith Piaf ?|1963||Un jour avant son ami Jean Cocteau.
+celebrites|En quelle année est né Léonard de Vinci ?|1452||Près de Vinci, en Toscane.
+celebrites|En quelle année est né Kylian Mbappé ?|1998||En décembre, l’année du premier titre mondial des Bleus.
+celebrites|Combien de jours Thomas Pesquet est-il resté dans l’espace lors de sa première mission, environ ?|196|jours|De novembre 2016 à juin 2017.

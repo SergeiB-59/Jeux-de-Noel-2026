@@ -1,0 +1,68 @@
+# niveau|œuvre|auteur|groupe
+1|Notre-Dame de Paris|Victor Hugo|cl
+2|Le Comte de Monte-Cristo|Alexandre Dumas|cl
+2|Le Tour du monde en quatre-vingts jours|Jules Verne|cl
+2|Voyage au centre de la Terre|Jules Verne|cl
+3|L’Île mystérieuse|Jules Verne|cl
+2|Le Malade imaginaire|Molière|cl
+2|Le Bourgeois gentilhomme|Molière|cl
+2|Tartuffe|Molière|cl
+2|Les Fourberies de Scapin|Molière|cl
+2|Le Cid|Pierre Corneille|cl
+2|Phèdre|Jean Racine|cl
+3|Andromaque|Jean Racine|cl
+3|Le Mariage de Figaro|Beaumarchais|cl
+3|Le Jeu de l’amour et du hasard|Marivaux|cl
+2|Candide|Voltaire|cl
+3|Émile ou De l’éducation|Jean-Jacques Rousseau|cl
+3|L’Assommoir|Émile Zola|cl
+2|Au Bonheur des Dames|Émile Zola|cl
+2|Bel-Ami|Guy de Maupassant|cl
+3|Le Horla|Guy de Maupassant|cl
+3|La Mare au diable|George Sand|cl
+2|Cyrano de Bergerac|Edmond Rostand|cl
+2|Le Chat botté|Charles Perrault|cl
+2|La Petite Sirène|Hans Christian Andersen|cl
+2|Le Vilain Petit Canard|Hans Christian Andersen|cl
+2|La Peste|Albert Camus|mo
+3|La Nausée|Jean-Paul Sartre|mo
+3|Le Deuxième Sexe|Simone de Beauvoir|mo
+2|La Gloire de mon père|Marcel Pagnol|mo
+2|Le Château de ma mère|Marcel Pagnol|mo
+3|Zazie dans le métro|Raymond Queneau|mo
+2|Paroles|Jacques Prévert|mo
+3|L’Amant|Marguerite Duras|mo
+2|Bonjour tristesse|Françoise Sagan|mo
+3|La Promesse de l’aube|Romain Gary|mo
+3|Voyage au bout de la nuit|Louis-Ferdinand Céline|mo
+3|La Condition humaine|André Malraux|mo
+3|Stupeur et Tremblements|Amélie Nothomb|mo
+3|Les Fourmis|Bernard Werber|mo
+3|Vol de nuit|Antoine de Saint-Exupéry|mo
+2|Hamlet|William Shakespeare|et
+2|Macbeth|William Shakespeare|et
+2|Oliver Twist|Charles Dickens|et
+2|Alice au pays des merveilles|Lewis Carroll|et
+2|Le Crime de l’Orient-Express|Agatha Christie|et
+2|Ils étaient dix|Agatha Christie|et
+2|Le Chien des Baskerville|Arthur Conan Doyle|et
+2|Orgueil et Préjugés|Jane Austen|et
+3|Les Hauts de Hurlevent|Emily Brontë|et
+3|Jane Eyre|Charlotte Brontë|et
+2|L’Île au trésor|Robert Louis Stevenson|et
+2|Croc-Blanc|Jack London|et
+2|Les Aventures de Tom Sawyer|Mark Twain|et
+3|Le Portrait de Dorian Gray|Oscar Wilde|et
+3|La Métamorphose|Franz Kafka|et
+2|Le Hobbit|J. R. R. Tolkien|et
+2|La Ferme des animaux|George Orwell|et
+3|Le Meilleur des mondes|Aldous Huxley|et
+3|Fahrenheit 451|Ray Bradbury|et
+2|Misery|Stephen King|et
+2|Matilda|Roald Dahl|et
+3|Le Nom de la rose|Umberto Eco|et
+3|L’Alchimiste|Paulo Coelho|et
+3|Dune|Frank Herbert|et
+3|Sa Majesté des mouches|William Golding|et
+3|Des souris et des hommes|John Steinbeck|et
+3|Gatsby le Magnifique|F. Scott Fitzgerald|et

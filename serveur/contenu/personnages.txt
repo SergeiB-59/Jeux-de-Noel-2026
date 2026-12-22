@@ -1,0 +1,54 @@
+# niveau|réponse|genre (h = homme, f = femme, p = personnage, l = lieu, o = chose, a = animal)|indice 1 (difficile)|2|3|4 (évident)
+2|Napoléon Bonaparte|h|Je suis né à Ajaccio un 15 août.|J’ai fait rédiger le Code civil.|J’ai été exilé sur l’île d’Elbe, puis bien plus loin.|J’ai été sacré empereur en 1804 et battu à Waterloo.
+2|Marie Curie|f|Je suis née à Varsovie en 1867.|Mes carnets sont encore radioactifs.|J’ai découvert le polonium et le radium.|J’ai reçu deux prix Nobel et je repose au Panthéon.
+2|Le Père Noël|p|Une loi canadienne m’a attribué le code postal H0H 0H0.|Je consomme beaucoup de lait et de biscuits.|Mon écurie compte des animaux à bois.|Je travaille surtout la nuit du 24 décembre.
+2|Charlie Chaplin|h|Je suis né à Londres en 1889 et mort un jour de Noël.|J’ai été anobli par la reine en 1975.|J’ai parodié Hitler dans « Le Dictateur ».|Charlot, c’est moi.
+2|La tour Eiffel|l|Je devais disparaître au bout de vingt ans.|On me repeint à peu près tous les sept ans.|Je suis née pour l’Exposition universelle de 1889.|On me surnomme la Dame de fer.
+2|Cléopâtre|f|Je parlais plusieurs langues, dont le grec, ma langue maternelle.|Je suis la dernière souveraine d’une dynastie grecque.|J’ai aimé César, puis Marc Antoine.|J’étais reine d’Égypte, et mon nez est resté célèbre.
+2|Harry Potter|p|Je suis né un 31 juillet, comme ma créatrice.|J’ai dormi des années dans un placard sous l’escalier.|Je suis un excellent attrapeur.|J’ai une cicatrice en forme d’éclair.
+2|Victor Hugo|h|J’ai fait tourner les tables à Jersey.|J’ai vécu dix-neuf ans en exil.|J’ai eu une fille nommée Léopoldine.|J’ai écrit « Les Misérables ».
+2|Pikachu|p|Mon cri a été doublé par Ikue Ōtani dans presque toutes les langues.|Je range mes provisions électriques dans mes joues.|Je déteste rester dans ma Poké Ball.|Je suis un Pokémon jaune, ami de Sacha.
+2|Jeanne d’Arc|f|Je suis née à Domrémy.|J’ai été canonisée en 1920.|Je disais entendre des voix.|J’ai délivré Orléans et suis morte sur un bûcher.
+2|Léonard de Vinci|h|J’étais gaucher et j’écrivais à l’envers.|Je suis mort près d’Amboise en 1519.|J’ai dessiné des machines volantes.|J’ai peint la Joconde.
+2|Zinédine Zidane|h|Je suis né à Marseille, dans le quartier de la Castellane.|J’ai joué à Cannes, Bordeaux, Turin et Madrid.|J’ai gagné trois Ligues des champions comme entraîneur.|J’ai marqué deux buts de la tête en finale en 1998.
+2|Obélix|p|J’exerce le métier de livreur de menhirs.|Je suis secrètement amoureux de Falbala.|Je ne suis pas gros, juste un peu enveloppé.|Je suis tombé dans la marmite étant petit.
+2|Sherlock Holmes|p|Je joue du violon et je pratique la boxe.|Mon ennemi juré est professeur de mathématiques.|Mon créateur m’a tué, puis ressuscité.|J’habite au 221B Baker Street avec Watson.
+2|Louis XIV|h|J’adorais danser et jouer dans des ballets.|Colbert et Louvois m’ont servi.|J’ai régné 72 ans.|On m’appelle le Roi-Soleil.
+2|La statue de la Liberté|l|J’ai été offerte par un pays ami et montée sur place.|Ma structure intérieure est signée Gustave Eiffel.|Ma tablette porte la date du 4 juillet 1776.|Je tiens une torche dans le port de New York.
+2|Le Mont-Saint-Michel|l|On me raconte bâti après le rêve d’un évêque nommé Aubert.|J’ai servi de prison.|La mer m’entoure lors des grandes marées.|Je suis une abbaye normande que les Bretons aimeraient récupérer.
+2|Walt Disney|h|Je détiens le record d’Oscars : vingt-deux en compétition.|J’ai prêté ma voix à ma souris.|J’ai ouvert un parc à Anaheim en 1955.|J’ai créé Mickey.
+2|Dark Vador|p|J’ai grandi sur une planète désertique.|Je construisais des robots et je pilotais des modules.|J’ai épousé Padmé.|Je respire fort, et je suis ton père.
+2|Édith Piaf|f|Un gérant de cabaret m’a donné mon nom de scène.|J’ai aimé le boxeur Marcel Cerdan.|On me surnommait « la Môme ».|J’ai chanté « La Vie en rose ».
+2|Albert Einstein|h|On m’a proposé la présidence d’Israël en 1952.|J’ai travaillé au bureau des brevets de Berne.|J’ai reçu le Nobel de physique 1921.|E = mc², c’est moi.
+2|Le chocolat|o|Les Mayas me buvaient amer et épicé.|Je suis toxique pour les chiens.|Je viens de cabosses.|On me croque au lait, noir ou blanc.
+2|Le renne|a|Chez moi, les femelles aussi portent des bois.|Mes yeux changent de couleur en hiver.|En Amérique du Nord, on m’appelle caribou.|Je tire un certain traîneau.
+2|Le manchot empereur|a|Je peux plonger à plus de 500 mètres.|Chez nous, c’est le père qui couve l’œuf.|Je tiens l’œuf sur mes pattes, en plein hiver.|Je suis un oiseau d’Antarctique qui ne vole pas.
+2|La girafe|a|Mon cœur pèse une dizaine de kilos.|Je ne dors que très peu, souvent debout.|Ma langue est bleu-noir.|J’ai un très long cou.
+2|Mozart|h|J’ai été décoré par le pape à quatorze ans.|Ma sœur s’appelait Nannerl.|Je suis né à Salzbourg.|J’ai composé « La Flûte enchantée ».
+2|Marie-Antoinette|f|Je suis née à Vienne, quinzième enfant de l’impératrice.|J’avais un hameau à Versailles.|On m’appelait « l’Autrichienne ».|J’étais l’épouse de Louis XVI.
+2|Vincent van Gogh|h|J’ai voulu être pasteur.|Mon frère Théo m’a soutenu toute ma vie.|J’ai habité la Maison jaune à Arles.|J’ai peint des tournesols et une nuit étoilée.
+2|Lionel Messi|h|J’ai reçu des hormones de croissance enfant.|Mon premier contrat aurait été signé sur une serviette en papier.|J’ai joué au PSG de 2021 à 2023.|J’ai soulevé la Coupe du monde 2022 avec l’Argentine.
+2|Super Mario|p|On m’appelait d’abord « Jumpman ».|J’ai été charpentier avant d’être plombier.|Je grandis en mangeant des champignons.|J’ai une casquette rouge et un frère nommé Luigi.
+2|Titanic|o|Mon grand frère s’appelait l’Olympic.|J’ai été construit à Belfast.|Mon épave fut retrouvée en 1985.|J’ai heurté un iceberg en avril 1912.
+2|La Joconde|o|François Ier m’aurait acquise.|J’ai été volée en 1911 par un vitrier italien.|Je suis peinte sur du bois de peuplier.|On vient au Louvre pour mon sourire.
+2|Molière|h|J’ai fait de la prison pour dettes.|J’ai dirigé l’Illustre Théâtre.|Je suis presque mort sur scène.|J’ai écrit « L’Avare ».
+2|Neil Armstrong|h|J’étais pilote d’essai et j’ai volé en Corée.|J’avais mon brevet de pilote avant mon permis.|Ma phrase la plus connue parle d’un petit pas.|J’ai marché sur la Lune le premier.
+2|Gandhi|h|J’ai été avocat en Afrique du Sud.|J’ai mené une marche du sel en 1930.|On m’appelait « Mahatma ».|J’ai conduit l’Inde à l’indépendance par la non-violence.
+2|Nelson Mandela|h|Mon prénom de naissance signifie « fauteur de troubles ».|J’ai été avocat, boxeur amateur et prisonnier.|J’ai été détenu à Robben Island.|J’ai été le premier président noir d’Afrique du Sud.
+2|Le champagne|o|On me conserve couché et on me remue.|Une légende me doit à Dom Pérignon.|Ma bouteille peut s’appeler jéroboam ou mathusalem.|Je fais « pop » au Nouvel An.
+2|La Grande Muraille|l|Contrairement à la légende, on ne me voit pas de la Lune à l’œil nu.|Mon mortier contenait parfois du riz gluant.|Mes parties les plus connues datent des Ming.|Je serpente dans le nord de la Chine.
+2|Le Colisée|l|Mon vrai nom est l’amphithéâtre Flavien.|Je pouvais accueillir environ 50 000 personnes.|J’ai longtemps servi de carrière de pierres.|Des gladiateurs m’ont rendu célèbre à Rome.
+2|Dracula|p|Un prince de Valachie aurait inspiré mon nom.|Mon auteur était irlandais.|Je n’ai pas de reflet.|Je suis un comte de Transylvanie qui aime le sang.
+2|Cendrillon|p|On trouve une version de mon histoire en Chine, vieille de plus de mille ans.|Mon surnom vient de la cheminée.|J’ai deux demi-sœurs peu aimables.|Je dois rentrer avant minuit.
+2|Le loup|a|Je suis revenu en France par l’Italie au début des années 1990.|Je peux parcourir des dizaines de kilomètres en une nuit.|Je vis en meute.|Je suis l’ancêtre du chien et le méchant des contes.
+2|Michael Jackson|h|J’étais le huitième enfant d’une famille de l’Indiana.|J’ai chanté enfant avec mes frères.|J’ai vécu à Neverland.|J’ai popularisé le moonwalk.
+2|Marilyn Monroe|f|J’ai été mariée à un champion de base-ball et à un dramaturge.|J’ai travaillé dans une usine pendant la guerre.|J’ai chanté « Happy Birthday » à un président.|Ma robe blanche s’est envolée sur une grille de métro.
+2|Charles de Gaulle|h|Je mesurais plus de 1,90 mètre.|Je suis né à Lille.|J’ai échappé à l’attentat du Petit-Clamart.|J’ai lancé l’appel du 18 juin.
+2|Le Vatican|l|J’émets mes propres timbres et mes propres euros.|Mes gardes viennent de Suisse.|Je mesure moins d’un demi-kilomètre carré.|Je suis le plus petit État du monde et la maison du pape.
+2|Venise|l|Je suis bâtie sur plus de cent îles.|Mon carnaval est célèbre pour ses masques.|Mon chef portait le titre de doge.|On me visite en gondole.
+2|Le Sahara|l|J’étais verdoyant il y a quelques milliers d’années.|Il m’arrive de recevoir un peu de neige.|Mon sable traverse parfois la mer jusqu’en France.|Je suis le plus grand désert chaud du monde.
+2|Tintin|p|Je suis né le 10 janvier 1929.|Je suis reporter, mais on me voit rarement écrire.|J’ai marché sur la Lune avant Armstrong.|Mon chien s’appelle Milou.
+2|Le Petit Prince|p|Je viens de l’astéroïde B 612.|Je ramone soigneusement mes volcans.|J’aime une rose un peu orgueilleuse.|Je demande qu’on me dessine un mouton.
+2|Astérix|p|Mon village résiste au bord de la Manche, en Armorique.|Mon père vit à Condate.|Je porte un casque ailé et une petite épée.|Je bois de la potion magique et mon ami est livreur de menhirs.
+2|Usain Bolt|h|J’ai dû adapter ma foulée à une scoliose.|Je rêvais aussi d’être footballeur.|Je suis le plus célèbre habitant de Sherwood Content.|J’ai couru le 100 mètres en 9 secondes 58.
+2|Agatha Christie|f|J’ai disparu pendant onze jours en 1926.|J’en connaissais long sur les poisons, grâce à la pharmacie.|Une pièce de moi se joue à Londres depuis 1952.|J’ai créé Hercule Poirot.

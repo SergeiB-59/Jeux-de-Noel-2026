@@ -1,0 +1,86 @@
+# niveau|département (avec « de/du/des »)|préfecture|numéro
+2|de l’Ain|Bourg-en-Bresse|01
+3|de l’Aisne|Laon|02
+3|de l’Allier|Moulins|03
+3|des Alpes-de-Haute-Provence|Digne-les-Bains|04
+3|des Hautes-Alpes|Gap|05
+2|des Alpes-Maritimes|Nice|06
+3|de l’Ardèche|Privas|07
+3|des Ardennes|Charleville-Mézières|08
+3|de l’Ariège|Foix|09
+2|de l’Aube|Troyes|10
+2|de l’Aude|Carcassonne|11
+3|de l’Aveyron|Rodez|12
+2|du Calvados|Caen|14
+3|du Cantal|Aurillac|15
+2|de la Charente|Angoulême|16
+2|de la Charente-Maritime|La Rochelle|17
+2|du Cher|Bourges|18
+3|de la Corrèze|Tulle|19
+2|de la Côte-d’Or|Dijon|21
+3|des Côtes-d’Armor|Saint-Brieuc|22
+3|de la Creuse|Guéret|23
+3|de la Dordogne|Périgueux|24
+2|du Doubs|Besançon|25
+3|de la Drôme|Valence|26
+3|de l’Eure|Évreux|27
+2|d’Eure-et-Loir|Chartres|28
+2|du Finistère|Quimper|29
+2|du Gard|Nîmes|30
+2|de la Haute-Garonne|Toulouse|31
+2|de la Gironde|Bordeaux|33
+2|de l’Hérault|Montpellier|34
+2|d’Ille-et-Vilaine|Rennes|35
+3|de l’Indre|Châteauroux|36
+2|d’Indre-et-Loire|Tours|37
+2|de l’Isère|Grenoble|38
+3|du Jura|Lons-le-Saunier|39
+3|des Landes|Mont-de-Marsan|40
+3|du Loir-et-Cher|Blois|41
+2|de la Loire|Saint-Étienne|42
+3|de la Haute-Loire|Le Puy-en-Velay|43
+2|de Loire-Atlantique|Nantes|44
+2|du Loiret|Orléans|45
+3|du Lot|Cahors|46
+3|du Lot-et-Garonne|Agen|47
+2|de Maine-et-Loire|Angers|49
+3|de la Manche|Saint-Lô|50
+3|de la Marne|Châlons-en-Champagne|51
+3|de la Haute-Marne|Chaumont|52
+3|de la Mayenne|Laval|53
+2|de Meurthe-et-Moselle|Nancy|54
+3|de la Meuse|Bar-le-Duc|55
+2|de la Moselle|Metz|57
+1|du Nord|Lille|59
+3|de l’Oise|Beauvais|60
+3|de l’Orne|Alençon|61
+2|du Pas-de-Calais|Arras|62
+2|du Puy-de-Dôme|Clermont-Ferrand|63
+3|des Pyrénées-Atlantiques|Pau|64
+3|des Hautes-Pyrénées|Tarbes|65
+2|des Pyrénées-Orientales|Perpignan|66
+1|du Bas-Rhin|Strasbourg|67
+2|du Haut-Rhin|Colmar|68
+3|de la Haute-Saône|Vesoul|70
+3|de Saône-et-Loire|Mâcon|71
+2|de la Sarthe|Le Mans|72
+2|de la Savoie|Chambéry|73
+2|de la Haute-Savoie|Annecy|74
+2|de la Seine-Maritime|Rouen|76
+3|de Seine-et-Marne|Melun|77
+2|des Yvelines|Versailles|78
+3|des Deux-Sèvres|Niort|79
+2|de la Somme|Amiens|80
+2|du Tarn|Albi|81
+3|du Tarn-et-Garonne|Montauban|82
+2|du Var|Toulon|83
+2|du Vaucluse|Avignon|84
+3|de la Vendée|La Roche-sur-Yon|85
+2|de la Vienne|Poitiers|86
+2|de la Haute-Vienne|Limoges|87
+3|des Vosges|Épinal|88
+3|de l’Yonne|Auxerre|89
+3|de l’Essonne|Évry-Courcouronnes|91
+3|des Hauts-de-Seine|Nanterre|92
+3|de Seine-Saint-Denis|Bobigny|93
+3|du Val-de-Marne|Créteil|94

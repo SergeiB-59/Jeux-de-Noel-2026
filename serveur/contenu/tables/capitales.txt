@@ -1,0 +1,123 @@
+# niveau|pays (avec article)|capitale|zone
+1|la France|Paris|eu
+1|l’Italie|Rome|eu
+1|l’Allemagne|Berlin|eu
+1|le Portugal|Lisbonne|eu
+1|la Belgique|Bruxelles|eu
+1|la Grèce|Athènes|eu
+1|la Russie|Moscou|eu
+1|le Japon|Tokyo|as
+1|la Chine|Pékin|as
+1|l’Égypte|Le Caire|af
+1|l’Irlande|Dublin|eu
+1|les Pays-Bas|Amsterdam|eu
+1|l’Autriche|Vienne|eu
+2|la Suisse|Berne|eu
+2|la Suède|Stockholm|eu
+2|la Norvège|Oslo|eu
+2|le Danemark|Copenhague|eu
+2|la Finlande|Helsinki|eu
+2|l’Islande|Reykjavik|eu
+2|la Pologne|Varsovie|eu
+2|la Hongrie|Budapest|eu
+2|la République tchèque|Prague|eu
+2|la Roumanie|Bucarest|eu
+2|la Bulgarie|Sofia|eu
+2|la Croatie|Zagreb|eu
+2|la Serbie|Belgrade|eu
+2|l’Ukraine|Kiev|eu
+2|la Turquie|Ankara|as
+2|les États-Unis|Washington|am
+2|le Mexique|Mexico|am
+2|Cuba|La Havane|am
+2|le Brésil|Brasilia|am
+2|l’Argentine|Buenos Aires|am
+2|le Chili|Santiago|am
+2|le Pérou|Lima|am
+2|la Colombie|Bogota|am
+2|le Venezuela|Caracas|am
+2|le Maroc|Rabat|af
+2|l’Algérie|Alger|af
+2|la Tunisie|Tunis|af
+2|le Sénégal|Dakar|af
+2|l’Inde|New Delhi|as
+2|la Thaïlande|Bangkok|as
+2|la Corée du Sud|Séoul|as
+2|l’Iran|Téhéran|as
+2|l’Irak|Bagdad|as
+2|le Liban|Beyrouth|as
+2|la Nouvelle-Zélande|Wellington|oc
+3|la Slovaquie|Bratislava|eu
+3|la Slovénie|Ljubljana|eu
+3|l’Albanie|Tirana|eu
+3|la Macédoine du Nord|Skopje|eu
+3|le Monténégro|Podgorica|eu
+3|la Bosnie-Herzégovine|Sarajevo|eu
+3|la Moldavie|Chisinau|eu
+3|l’Estonie|Tallinn|eu
+3|la Lettonie|Riga|eu
+3|la Lituanie|Vilnius|eu
+3|la Biélorussie|Minsk|eu
+3|Malte|La Valette|eu
+3|Chypre|Nicosie|eu
+3|la Géorgie|Tbilissi|as
+3|l’Arménie|Erevan|as
+3|l’Azerbaïdjan|Bakou|as
+3|l’Ouzbékistan|Tachkent|as
+3|la Mongolie|Oulan-Bator|as
+3|le Népal|Katmandou|as
+3|le Bangladesh|Dacca|as
+3|le Pakistan|Islamabad|as
+3|l’Afghanistan|Kaboul|as
+3|le Viêt Nam|Hanoï|as
+3|le Cambodge|Phnom Penh|as
+3|le Laos|Vientiane|as
+3|les Philippines|Manille|as
+3|la Malaisie|Kuala Lumpur|as
+3|la Jordanie|Amman|as
+3|la Syrie|Damas|as
+3|l’Arabie saoudite|Riyad|as
+3|le Qatar|Doha|as
+3|les Émirats arabes unis|Abou Dabi|as
+3|Oman|Mascate|as
+3|le Yémen|Sanaa|as
+3|le Bhoutan|Thimphou|as
+3|le Mali|Bamako|af
+3|le Niger|Niamey|af
+3|le Tchad|N’Djamena|af
+3|le Burkina Faso|Ouagadougou|af
+3|la Guinée|Conakry|af
+3|la Mauritanie|Nouakchott|af
+3|le Togo|Lomé|af
+3|le Bénin|Porto-Novo|af
+3|le Ghana|Accra|af
+3|le Nigeria|Abuja|af
+3|le Cameroun|Yaoundé|af
+3|le Gabon|Libreville|af
+3|la République du Congo|Brazzaville|af
+3|la République démocratique du Congo|Kinshasa|af
+3|l’Angola|Luanda|af
+3|la Zambie|Lusaka|af
+3|le Zimbabwe|Harare|af
+3|le Mozambique|Maputo|af
+3|Madagascar|Antananarivo|af
+3|l’Éthiopie|Addis-Abeba|af
+3|la Somalie|Mogadiscio|af
+3|le Soudan|Khartoum|af
+3|l’Ouganda|Kampala|af
+3|le Rwanda|Kigali|af
+3|la Namibie|Windhoek|af
+3|le Botswana|Gaborone|af
+3|la Libye|Tripoli|af
+3|l’Équateur|Quito|am
+3|le Paraguay|Asuncion|am
+3|l’Uruguay|Montevideo|am
+3|le Costa Rica|San José|am
+3|le Nicaragua|Managua|am
+3|le Honduras|Tegucigalpa|am
+3|la Jamaïque|Kingston|am
+3|Haïti|Port-au-Prince|am
+3|la République dominicaine|Saint-Domingue|am
+3|le Suriname|Paramaribo|am
+3|les Fidji|Suva|oc
+3|la Papouasie-Nouvelle-Guinée|Port Moresby|oc

@@ -1,0 +1,60 @@
+# niveau|film|réalisateur|groupe
+1|E.T., l’extra-terrestre|Steven Spielberg|us
+2|Jurassic Park|Steven Spielberg|us
+2|La Liste de Schindler|Steven Spielberg|us
+1|Avatar|James Cameron|us
+2|Terminator|James Cameron|us
+2|Psychose|Alfred Hitchcock|us
+2|Les Oiseaux|Alfred Hitchcock|us
+2|Inception|Christopher Nolan|us
+2|Interstellar|Christopher Nolan|us
+2|Oppenheimer|Christopher Nolan|us
+2|Kill Bill|Quentin Tarantino|us
+2|Django Unchained|Quentin Tarantino|us
+2|Le Parrain|Francis Ford Coppola|us
+2|Apocalypse Now|Francis Ford Coppola|us
+2|Taxi Driver|Martin Scorsese|us
+3|Les Affranchis|Martin Scorsese|us
+2|Le Loup de Wall Street|Martin Scorsese|us
+2|Alien, le huitième passager|Ridley Scott|us
+2|Gladiator|Ridley Scott|us
+3|Blade Runner|Ridley Scott|us
+2|Edward aux mains d’argent|Tim Burton|us
+2|Beetlejuice|Tim Burton|us
+3|Orange mécanique|Stanley Kubrick|us
+2|Shining|Stanley Kubrick|us
+3|Fight Club|David Fincher|us
+3|Seven|David Fincher|us
+2|Forrest Gump|Robert Zemeckis|us
+2|Retour vers le futur|Robert Zemeckis|us
+3|Mulholland Drive|David Lynch|us
+3|La La Land|Damien Chazelle|us
+3|The Grand Budapest Hotel|Wes Anderson|us
+2|Gran Torino|Clint Eastwood|us
+2|Barbie|Greta Gerwig|us
+3|Dune (2021)|Denis Villeneuve|us
+2|Le Cinquième Élément|Luc Besson|fr
+2|Le Grand Bleu|Luc Besson|fr
+2|Léon|Luc Besson|fr
+2|La Grande Vadrouille|Gérard Oury|fr
+2|Les Aventures de Rabbi Jacob|Gérard Oury|fr
+2|Le Dîner de cons|Francis Veber|fr
+3|La Chèvre|Francis Veber|fr
+2|Le Fabuleux Destin d’Amélie Poulain|Jean-Pierre Jeunet|fr
+2|Les Visiteurs|Jean-Marie Poiré|fr
+3|Le Père Noël est une ordure|Jean-Marie Poiré|fr
+2|Les Bronzés|Patrice Leconte|fr
+3|Playtime|Jacques Tati|fr
+3|Mon oncle|Jacques Tati|fr
+3|À bout de souffle|Jean-Luc Godard|fr
+3|Le Mépris|Jean-Luc Godard|fr
+3|Peau d’âne|Jacques Demy|fr
+2|Bienvenue chez les Ch’tis|Dany Boon|fr
+2|Au revoir là-haut|Albert Dupontel|fr
+3|Le Cercle des poètes disparus|Peter Weir|us
+3|Anatomie d’une chute|Justine Triet|fr
+3|La Haine|Mathieu Kassovitz|fr
+3|Un prophète|Jacques Audiard|fr
+3|Les Choristes|Christophe Barratier|fr
+2|Astérix et Obélix : Mission Cléopâtre|Alain Chabat|fr
+3|Le Voyage dans la Lune|Georges Méliès|fr

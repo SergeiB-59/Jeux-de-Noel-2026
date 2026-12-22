@@ -1,0 +1,41 @@
+# Épreuve de l'intrus : consigne|bonnes réponses séparées par des points-virgules|pièges
+Des rennes du Père Noël|Tornade;Danseur;Furie;Fringant;Comète;Cupidon;Tonnerre;Éclair;Rodolphe|Blizzard;Flocon;Grelot
+Des nains de Blanche-Neige|Prof;Grincheux;Joyeux;Atchoum;Dormeur;Timide;Simplet|Râleur;Farceur;Distrait
+Des planètes du système solaire|Mercure;Vénus;Mars;Jupiter;Saturne;Uranus;Neptune|Pluton;Titan;Apollon
+Des fromages français|Comté;Reblochon;Saint-nectaire;Munster;Livarot;Époisses;Cantal|Gouda;Manchego;Pecorino
+Des villes d’Italie|Turin;Bologne;Vérone;Palerme;Gênes;Bari;Padoue|Split;Lugano;Porto
+Des capitales|Canberra;Ottawa;Ankara;Berne;Rabat;Wellington;Brasilia|Sydney;Zurich;Casablanca
+Des rois de France nommés Louis ont porté ces surnoms|Le Pieux;Le Bègue;Le Gros;Le Hutin;Le Bien-Aimé;Le Juste|Le Bel;Le Hardi;Le Chauve
+Des pays traversés ou bordés par le Danube|Allemagne;Autriche;Slovaquie;Hongrie;Croatie;Serbie;Roumanie|Pologne;Italie;Suisse
+Des instruments à vent|Flûte;Hautbois;Clarinette;Basson;Tuba;Saxophone;Cor|Alto;Luth;Timbales
+Des instruments à cordes|Violon;Harpe;Contrebasse;Luth;Mandoline;Banjo;Alto|Ocarina;Célesta;Triangle
+Des mammifères|Dauphin;Chauve-souris;Baleine;Ornithorynque;Loutre;Phoque;Hérisson|Manchot;Requin;Tortue
+Des oiseaux qui ne volent pas|Autruche;Émeu;Kiwi;Manchot;Nandou;Casoar|Pélican;Albatros;Flamant rose
+Des romans de Jules Verne|Michel Strogoff;Voyage au centre de la Terre;De la Terre à la Lune;L’Île mystérieuse;Cinq semaines en ballon;Le Tour du monde en quatre-vingts jours|La Machine à explorer le temps;L’Île au trésor;Le Monde perdu
+Des pièces de Molière|Le Misanthrope;L’École des femmes;Dom Juan;Les Précieuses ridicules;George Dandin;Le Médecin malgré lui|Le Cid;Le Barbier de Séville;Phèdre
+Des départements français|Ardèche;Creuse;Jura;Meuse;Orne;Landes;Cantal|Alsace;Champagne;Périgord
+Des îles françaises|Oléron;Ouessant;Porquerolles;Noirmoutier;Groix;Marie-Galante;Ré|Jersey;Minorque;Sercq
+Des chansons des Beatles|Yesterday;Help!;Yellow Submarine;Come Together;Hey Jude;Penny Lane|Angie;Waterloo Sunset;My Generation
+Des chansons de Johnny Hallyday|Gabrielle;L’Envie;Marie;Que je t’aime;Le Pénitencier;Quelque chose de Tennessee|Le Sud;Résiste;Les Lacs du Connemara
+Des chansons de Jean-Jacques Goldman|Envole-moi;Encore un matin;Comme toi;Je te donne;Il suffira d’un signe;Au bout de mes rêves|L’Aziza;Mistral gagnant;Foule sentimentale
+Des films de Steven Spielberg|E.T.;Les Dents de la mer;Jurassic Park;Minority Report;Il faut sauver le soldat Ryan;Arrête-moi si tu peux|Titanic;Gladiator;Alien
+Des films de Louis de Funès|La Grande Vadrouille;Le Corniaud;Oscar;Hibernatus;La Folie des grandeurs;L’Aile ou la Cuisse|Les Tontons flingueurs;La Cuisine au beurre;Les Bronzés
+Des acteurs ayant joué James Bond|Sean Connery;Roger Moore;Timothy Dalton;Pierce Brosnan;Daniel Craig;George Lazenby|Hugh Grant;Colin Firth;Jude Law
+Des sports olympiques d’hiver|Curling;Biathlon;Skeleton;Luge;Bobsleigh;Patinage artistique|Aviron;Pentathlon moderne;Escrime
+Des vainqueurs de la Coupe du monde de football|Brésil;Allemagne;Italie;Argentine;Uruguay;Espagne;Angleterre;France|Pays-Bas;Portugal;Croatie
+Des pièces du jeu Cluedo|Cuisine;Véranda;Bibliothèque;Salle de bal;Salle de billard;Bureau|Grenier;Garage;Cave à vin
+Des super-héros Marvel|Iron Man;Thor;Black Panther;Spider-Man;Hulk;Doctor Strange|Aquaman;Flash;Cyborg
+Des Pokémon de la première génération|Bulbizarre;Miaouss;Ronflex;Évoli;Psykokwak;Magicarpe|Lucario;Pichu;Grenousse
+Des maisons, personnages ou lieux de Poudlard|Serpentard;Hagrid;La Grande Salle;Rogue;Poufsouffle;La salle sur demande|Gandalf;Fondcombe;Saroumane
+Des pierres précieuses ou fines|Rubis;Saphir;Émeraude;Topaze;Améthyste;Opale|Ambre;Nacre;Corail
+Des métaux|Cuivre;Zinc;Titane;Nickel;Étain;Aluminium|Silice;Soufre;Carbone
+Des céréales|Avoine;Seigle;Orge;Millet;Riz;Maïs|Lentille;Sarrasin;Pois chiche
+Des herbes et plantes aromatiques|Thym;Basilic;Estragon;Origan;Sauge;Romarin|Gingembre;Poivre;Cannelle
+Des pâtes italiennes|Penne;Farfalle;Orecchiette;Linguine;Rigatoni;Tagliatelle|Focaccia;Bresaola;Burrata
+Des dieux grecs|Hermès;Apollon;Arès;Dionysos;Héphaïstos;Poséidon|Mercure;Bacchus;Vulcain
+Des États américains|Ohio;Oregon;Utah;Nevada;Kansas;Vermont|Ontario;Yukon;Chicago
+Des présidents de la Ve République|Georges Pompidou;Valéry Giscard d’Estaing;Jacques Chirac;François Hollande;François Mitterrand;Nicolas Sarkozy|René Coty;Vincent Auriol;Lionel Jospin
+Des peintres|Cézanne;Renoir;Gauguin;Matisse;Chagall;Seurat|Rodin;Baudelaire;Debussy
+Des arbres à feuilles caduques|Chêne;Hêtre;Bouleau;Mélèze;Frêne;Tilleul|Pin;If;Cèdre
+Des petits d’animaux|Faon;Marcassin;Ourson;Girafon;Lionceau;Chiot|Belette;Mulot;Fouine
+Des personnages des « Misérables »|Javert;Fantine;Cosette;Marius;Gavroche;Éponine|Quasimodo;Rastignac;Nana

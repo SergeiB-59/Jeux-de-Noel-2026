@@ -1,0 +1,23 @@
+# niveau|élément (avec article)|symbole
+2|l’argent|Ag
+2|le cuivre|Cu
+2|l’hydrogène|H
+1|l’oxygène|O
+2|le carbone|C
+2|l’azote|N
+2|l’hélium|He
+3|le plomb|Pb
+3|l’étain|Sn
+3|le mercure|Hg
+2|le calcium|Ca
+2|l’aluminium|Al
+3|le tungstène|W
+2|l’uranium|U
+2|le zinc|Zn
+3|le magnésium|Mg
+3|le manganèse|Mn
+2|le chlore|Cl
+3|le soufre|S
+3|le platine|Pt
+2|le néon|Ne
+3|l’antimoine|Sb
