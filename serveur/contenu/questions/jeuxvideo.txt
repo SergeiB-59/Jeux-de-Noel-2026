@@ -1,0 +1,48 @@
+1|Quel plombier porte une casquette rouge marquée d’un M ?|Mario|Luigi|Wario|Sonic
+1|Quel hérisson bleu court très vite ?|Sonic|Tails|Crash|Rayman
+1|Dans quel jeu construit-on avec des blocs cubiques et fuit-on les Creepers ?|Minecraft|Fortnite|Roblox|Terraria
+1|Quel jeu a rendu célèbres les danses et le bus de combat ?|Fortnite|Call of Duty|FIFA|Minecraft
+1|Quelle créature jaune mange des pastilles dans un labyrinthe ?|Pac-Man|Kirby|Yoshi|Bomberman
+1|Quel est le nom de la princesse que Mario sauve souvent ?|Peach|Zelda|Daisy|Harmonie
+1|Quelle console a des manettes appelées « Joy-Con » ?|La Nintendo Switch|La PlayStation 5|La Xbox One|La Wii
+1|Quelle entreprise fabrique la PlayStation ?|Sony|Microsoft|Nintendo|Sega
+1|Quelle entreprise fabrique la Xbox ?|Microsoft|Sony|Apple|Sega
+1|Quel jeu consiste à attraper des créatures dans la rue avec son téléphone ?|Pokémon GO|Candy Crush|Ingress Prime|Angry Birds
+2|Comment s’appelle le héros de « The Legend of Zelda » ?|Link|Zelda|Ganon|Epona
+2|Qui est le frère de Mario ?|Luigi|Wario|Toad|Yoshi
+2|Quel est le grand ennemi de Mario ?|Bowser|Ganon|Robotnik|Donkey Kong
+2|Quelle héroïne archéologue explore des tombeaux ?|Lara Croft|Samus Aran|Chun-Li|Ellie
+2|Quel jeu de construction de vie a été créé par Will Wright en 2000 ?|Les Sims|Animal Crossing|Second Life|RollerCoaster Tycoon
+2|Dans « Les Sims », quel symbole vert flotte au-dessus des têtes ?|Un losange|Une étoile|Un cœur|Une flèche
+2|Dans « Animal Crossing », quel raton laveur vous prête de l’argent ?|Tom Nook|Kéké|Marie|Thibou
+2|Dans « Mario Kart », quelle carapace vise le premier ?|La bleue|La rouge|La verte|La jaune
+2|Quel jeu mobile oppose des oiseaux à des cochons verts ?|Angry Birds|Flappy Bird|Crossy Road|Fruit Ninja
+2|Quel jeu consiste à démasquer un imposteur dans un vaisseau spatial ?|Among Us|Fall Guys|Dead by Daylight|Portal
+2|Quelle série met en scène un assassin dans différentes époques historiques ?|Assassin’s Creed|Far Cry|Hitman|Dishonored
+2|Quelle entreprise française édite « Assassin’s Creed » et « Les Lapins crétins » ?|Ubisoft|Ankama|Arkane|Dontnod
+2|Quel personnage sans bras ni jambes a été créé par Michel Ancel ?|Rayman|Crash|Spyro|Croc
+2|Dans quel pays Nintendo a-t-il été fondé ?|Le Japon|Les États-Unis|La Corée du Sud|La Chine
+2|Quel animal est Crash, le héros de PlayStation ?|Un bandicoot|Un renard|Un hérisson|Un kangourou
+2|Dans « Pokémon », quel est le type de Salamèche ?|Feu|Eau|Plante|Électrik
+2|Dans « Pokémon », quel est le type de Carapuce ?|Eau|Feu|Plante|Sol
+2|Quel jeu de Blizzard se passe dans le monde d’Azeroth ?|World of Warcraft|Diablo|Overwatch|StarCraft
+2|Dans « GTA V », dans quelle ville se déroule l’histoire ?|Los Santos|Liberty City|Vice City|San Fierro
+2|Quel jeu de sport d’EA a changé de nom pour devenir « EA Sports FC » ?|FIFA|PES|NBA 2K|Madden
+2|Quelle est la profession de Geralt de Riv ?|Sorceleur|Forgeron|Voleur|Paladin
+2|Quel instrument accompagne le titre d’un « Zelda » sorti en 1998 ?|Un ocarina|Une harpe|Un tambour|Une lyre
+3|Qui a créé Mario et Zelda ?|Shigeru Miyamoto|Hideo Kojima|Satoru Iwata|Gunpei Yokoi
+3|Qui a créé « Tetris » ?|Alekseï Pajitnov|Nolan Bushnell|John Carmack|Sid Meier
+3|En quelle année est sorti « Pong », d’Atari ?|1972|1965|1980|1985
+3|En quelle année la première PlayStation est-elle sortie au Japon ?|1994|1991|1998|2000
+3|Que fabriquait Nintendo à ses débuts, en 1889 ?|Des cartes à jouer|Des poupées|Des montres|Des radios
+3|Dans quel jeu Mario apparaît-il pour la première fois, en 1981 ?|Donkey Kong|Super Mario Bros.|Mario Bros.|Wrecking Crew
+3|Quelle héroïne se cache sous l’armure de « Metroid » ?|Samus Aran|Lara Croft|Jill Valentine|Bayonetta
+3|Quel personnage est le héros de « Metal Gear Solid » ?|Solid Snake|Sam Fisher|Leon Kennedy|Marcus Fenix
+3|Qui a créé la série « Metal Gear » ?|Hideo Kojima|Shinji Mikami|Yu Suzuki|Hironobu Sakaguchi
+3|Dans « Final Fantasy VII », qui est l’ennemi aux longs cheveux argentés ?|Sephiroth|Kefka|Cloud|Vincent
+3|Dans « Portal », quelle récompense promet l’intelligence artificielle GLaDOS ?|Un gâteau|De l’argent|La liberté|Une voiture
+3|Dans quelle ville sous-marine se déroule « BioShock » ?|Rapture|Columbia|Atlantis|Dunwall
+3|Dans « The Last of Us », quel organisme est à l’origine de la pandémie ?|Un champignon|Un virus|Une bactérie|Un parasite de l’eau
+3|Dans « Half-Life », comment s’appelle le héros scientifique ?|Gordon Freeman|Adam Jensen|Isaac Clarke|Alex Mercer
+3|Quel studio polonais a créé la série « The Witcher » ?|CD Projekt|Techland|11 bit studios|Bloober Team
+3|Quel jeu belge de Larian a été élu jeu de l’année 2023 ?|Baldur’s Gate 3|Divinity: Original Sin II|Elden Ring|Alan Wake II

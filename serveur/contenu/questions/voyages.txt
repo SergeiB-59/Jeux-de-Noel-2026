@@ -1,0 +1,50 @@
+1|Dans quelle ville se trouve le Colisée ?|Rome|Athènes|Naples|Milan
+1|Sur quel continent se trouve l’essentiel de l’Égypte ?|L’Afrique|L’Asie|L’Europe|L’Océanie
+1|Quelle est la capitale de l’Espagne ?|Madrid|Barcelone|Séville|Valence
+1|Quelle est la capitale du Royaume-Uni ?|Londres|Manchester|Édimbourg|Cardiff
+1|Quel est le plus grand océan du monde ?|Le Pacifique|L’Atlantique|L’Indien|L’Arctique
+1|Quelle langue parle-t-on au Brésil ?|Le portugais|L’espagnol|L’italien|L’anglais
+1|Dans quelle ville américaine se trouve la statue de la Liberté ?|New York|Boston|Washington|Chicago
+1|Quel fleuve traverse Paris ?|La Seine|La Loire|Le Rhône|La Garonne
+1|Dans quel pays peut-on voir des kangourous sauvages ?|L’Australie|L’Afrique du Sud|Le Brésil|L’Inde
+1|Quelles montagnes séparent la France de l’Espagne ?|Les Pyrénées|Les Alpes|Le Jura|Les Vosges
+2|Quel est le plus long fleuve d’Europe ?|La Volga|Le Danube|Le Rhin|Le Dniepr
+2|Quelle est la plus grande île du monde ?|Le Groenland|Madagascar|Bornéo|La Nouvelle-Guinée
+2|Quel est le plus grand pays du monde par la superficie ?|La Russie|Le Canada|La Chine|Les États-Unis
+2|Dans quelle ville se trouve la place Rouge ?|Moscou|Pékin|Marrakech|Prague
+2|Dans quelle ville peut-on se promener sur le pont Charles ?|Prague|Budapest|Vienne|Varsovie
+2|Quel pays a pour capitale Nairobi ?|Le Kenya|La Tanzanie|L’Ouganda|L’Éthiopie
+2|Dans quel pays se trouvent les temples d’Angkor ?|Le Cambodge|La Thaïlande|Le Viêt Nam|Le Laos
+2|Quelle ville est traversée par le Grand Canal et ses gondoles ?|Venise|Amsterdam|Bruges|Gênes
+2|Quel est le plus haut sommet des Alpes ?|Le mont Blanc|Le Cervin|Le mont Rose|L’Eiger
+2|Dans quel pays se trouve la ville de Marrakech ?|Le Maroc|L’Algérie|La Tunisie|L’Égypte
+2|Quelle mer borde Marseille ?|La Méditerranée|La Manche|L’Adriatique|La mer du Nord
+2|Dans quel État américain se trouve Los Angeles ?|La Californie|Le Nevada|Le Texas|L’Arizona
+2|Dans quel État américain se trouve Miami ?|La Floride|La Géorgie|La Louisiane|Le Texas
+2|Quelle capitale est née de la réunion de Buda et de Pest ?|Budapest|Bucarest|Belgrade|Bratislava
+2|À quel pays appartiennent les îles Galápagos ?|L’Équateur|Le Pérou|Le Chili|La Colombie
+2|À quel pays appartiennent les Açores ?|Le Portugal|L’Espagne|Le Maroc|L’Italie
+2|Dans quel pays se trouve le Vésuve ?|L’Italie|La Grèce|L’Islande|La Turquie
+2|Quel détroit relie la Manche à la mer du Nord ?|Le pas de Calais|Gibraltar|Le Bosphore|Le détroit de Béring
+2|Dans quel pays se trouve la baie d’Along ?|Le Viêt Nam|La Thaïlande|Les Philippines|L’Indonésie
+2|Dans quelle ville suisse un grand jet d’eau jaillit-il du lac ?|Genève|Zurich|Lucerne|Lausanne
+2|Quelle est la plus grande ville du Canada ?|Toronto|Montréal|Vancouver|Ottawa
+2|Quelle est la plus grande ville de Turquie ?|Istanbul|Ankara|Izmir|Antalya
+3|Quel est le lac le plus profond du monde ?|Le lac Baïkal|Le lac Victoria|Le lac Supérieur|Le lac Titicaca
+3|Quel est le plus petit État d’Afrique continentale par la superficie ?|La Gambie|Le Lesotho|Le Rwanda|Djibouti
+3|Dans quelle ville siège le gouvernement bolivien ?|La Paz|Sucre|Santa Cruz|Cochabamba
+3|Quel pays est entièrement entouré par l’Afrique du Sud ?|Le Lesotho|L’Eswatini|Le Botswana|La Namibie
+3|Dans quel pays se trouve l’Aconcagua ?|L’Argentine|Le Chili|Le Pérou|La Bolivie
+3|Quel détroit sépare l’Asie de l’Amérique ?|Le détroit de Béring|Le détroit de Cook|Le détroit d’Ormuz|Le détroit de Magellan
+3|Quelle mer intérieure a presque disparu entre le Kazakhstan et l’Ouzbékistan ?|La mer d’Aral|La mer Caspienne|La mer Morte|La mer Noire
+3|Quel canal relie la mer Rouge à la Méditerranée ?|Le canal de Suez|Le canal de Corinthe|Le canal de Panama|Le canal de Kiel
+3|Quelle est la capitale du Kazakhstan ?|Astana|Almaty|Tachkent|Bichkek
+3|Quelle capitale européenne est la plus au nord ?|Reykjavik|Helsinki|Oslo|Tallinn
+3|Quel pays compte le plus de fuseaux horaires, outre-mer compris ?|La France|La Russie|Les États-Unis|Le Royaume-Uni|Douze, contre onze pour la Russie.
+3|Dans quelle ville se trouve l’Alhambra ?|Grenade|Séville|Cordoue|Tolède
+3|Dans quel pays se trouve le temple de Borobudur ?|L’Indonésie|La Birmanie|Le Népal|Le Sri Lanka
+3|Quelle est la plus haute chute d’eau du monde ?|Le Salto Ángel|Les chutes Victoria|Les chutes du Niagara|Les chutes d’Iguaçu
+3|Entre quels pays se trouvent les chutes Victoria ?|Zambie et Zimbabwe|Kenya et Tanzanie|Angola et Namibie|Rwanda et Ouganda
+3|Quelle ville argentine se trouve en Terre de Feu ?|Ushuaïa|Mendoza|Rosario|Bariloche
+3|Quel pays s’appelait autrefois Ceylan ?|Le Sri Lanka|La Birmanie|Les Maldives|Le Bangladesh
+3|Quel pays s’appelait autrefois la Haute-Volta ?|Le Burkina Faso|Le Mali|Le Bénin|Le Niger

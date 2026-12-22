@@ -1,0 +1,50 @@
+1|Quelles sont les couleurs du drapeau français ?|Bleu, blanc, rouge|Vert, blanc, rouge|Bleu, jaune, rouge|Noir, jaune, rouge
+1|Quelle est la devise de la France ?|Liberté, Égalité, Fraternité|Honneur et Patrie|L’union fait la force|Un pour tous, tous pour un
+1|Comment s’appelle l’hymne national français ?|La Marseillaise|La Parisienne|Le Chant du départ|La Lyonnaise
+1|Dans quelle ville se trouve la tour Eiffel ?|Paris|Lyon|Lille|Marseille
+1|Quel animal est un emblème de la France ?|Le coq|Le lion|L’aigle|Le cheval
+1|Dans quel palais réside le président de la République ?|L’Élysée|Matignon|Le Louvre|Versailles
+1|Quelle île française est surnommée « l’île de Beauté » ?|La Corse|La Réunion|Oléron|Belle-Île
+1|Dans quel musée se trouve la Joconde ?|Le Louvre|Le musée d’Orsay|Le Centre Pompidou|Le musée Rodin
+1|Quelle plage célèbre de Normandie porte un nom de code américain du Débarquement ?|Omaha Beach|Miami Beach|Palm Beach|Long Beach
+2|Quelle ville est surnommée « la Ville rose » ?|Toulouse|Montpellier|Nice|Albi
+2|Quelle ville abrite le vieux quartier de la Petite France ?|Strasbourg|Colmar|Nancy|Lille
+2|Dans quelle ville se trouve le Parlement européen ?|Strasbourg|Paris|Lyon|Nice
+2|Dans quelle ville peut-on voir la grande braderie de septembre ?|Lille|Lens|Rouen|Amiens
+2|Dans quelle ville a lieu la fête des Lumières, le 8 décembre ?|Lyon|Grenoble|Dijon|Saint-Étienne
+2|Dans quelle ville se trouve le palais des Papes ?|Avignon|Arles|Aix-en-Provence|Nîmes
+2|Dans quelle ville peut-on voir la Promenade des Anglais ?|Nice|Cannes|Menton|Antibes
+2|Quel fleuve se jette dans la mer près de Marseille, en Camargue ?|Le Rhône|La Garonne|La Loire|La Seine
+2|Quel fleuve traverse Bordeaux ?|La Garonne|La Dordogne|La Loire|L’Adour
+2|Quel fleuve traverse Nantes ?|La Loire|La Vilaine|La Seine|La Garonne
+2|Dans quelle région se trouve Rennes ?|La Bretagne|La Normandie|Les Pays de la Loire|Les Hauts-de-France
+2|Dans quel massif se trouve le puy de Dôme ?|Le Massif central|Les Alpes|Les Vosges|Le Jura
+2|Quelle dune est la plus haute d’Europe ?|La dune du Pilat|La dune de l’Espiguette|La dune de Biville|La dune de Bray
+2|Quel viaduc de l’Aveyron est l’un des plus hauts du monde ?|Le viaduc de Millau|Le viaduc de Garabit|Le pont du Gard|Le pont de Normandie
+2|Quel aqueduc romain enjambe le Gardon ?|Le pont du Gard|Le pont d’Avignon|Le pont Valentré|Le pont Neuf
+2|Quel département porte le numéro 13 ?|Les Bouches-du-Rhône|Le Var|Le Gard|L’Hérault
+2|Quel département porte le numéro 59 ?|Le Nord|Le Pas-de-Calais|L’Oise|L’Aisne
+2|Quel département porte le numéro 33 ?|La Gironde|Les Landes|La Dordogne|La Charente
+2|Quel département porte le numéro 69 ?|Le Rhône|L’Isère|La Loire|L’Ain
+2|Quel château de la Loire est célèbre pour son escalier à double révolution ?|Chambord|Chenonceau|Amboise|Blois
+2|Quel château enjambe le Cher ?|Chenonceau|Azay-le-Rideau|Chambord|Villandry
+2|Comment appelle-t-on les habitants de Saint-Étienne ?|Les Stéphanois|Les Étiennois|Les Ligériens|Les Foréziens
+2|Quel parc à thème célèbre les Gaulois, au nord de Paris ?|Le parc Astérix|Le Puy du Fou|Le Futuroscope|Nigloland
+2|Près de quelle ville se trouve le Futuroscope ?|Poitiers|Tours|Angers|Limoges
+3|Comment appelle-t-on les habitants de Besançon ?|Les Bisontins|Les Besançonnais|Les Bizontois|Les Francs-Comtois
+3|Comment appelle-t-on les habitants de Cahors ?|Les Cadurciens|Les Cahorsins du Lot|Les Lotois|Les Quercynois
+3|Comment appelle-t-on les habitants de Charleville-Mézières ?|Les Carolomacériens|Les Charlevillois|Les Ardennais|Les Mézièriens
+3|Comment appelle-t-on les habitants de Pau ?|Les Palois|Les Paussiens|Les Béarnais|Les Paulois
+3|Comment appelle-t-on les habitants de Fontainebleau ?|Les Bellifontains|Les Fontainiers|Les Bleausards|Les Fontenaisiens
+3|Quelle est la préfecture de la Lozère ?|Mende|Rodez|Millau|Le Puy-en-Velay
+3|Quelle est la préfecture du Gers ?|Auch|Tarbes|Agen|Condom
+3|Quelle est la préfecture de la Nièvre ?|Nevers|Auxerre|Moulins|Bourges
+3|Quelle est la préfecture du Morbihan ?|Vannes|Lorient|Quimper|Pontivy
+3|Combien de régions compte la France métropolitaine, Corse comprise, depuis 2016 ?|13|18|22|10
+3|Où siège l’Assemblée nationale ?|Au Palais-Bourbon|Au palais du Luxembourg|À l’hôtel de Matignon|Au palais d’Iéna
+3|Quel palais abrite le Sénat ?|Le palais du Luxembourg|Le Palais-Bourbon|Le Palais-Royal|Le palais de Chaillot
+3|Quel architecte a conçu la pyramide du Louvre ?|Ieoh Ming Pei|Jean Nouvel|Renzo Piano|Le Corbusier
+3|Quel architecte a restauré Notre-Dame au XIXe siècle et dessiné sa flèche ?|Viollet-le-Duc|Haussmann|Garnier|Mansart
+3|Quelle grotte ornée de Dordogne fut découverte en 1940 par des adolescents ?|Lascaux|Chauvet|Cosquer|Niaux
+3|Quel est le point culminant du Massif central ?|Le puy de Sancy|Le puy de Dôme|Le Plomb du Cantal|Le mont Mézenc
+3|Quelle rivière traverse Metz ?|La Moselle|La Meuse|La Marne|La Sarre

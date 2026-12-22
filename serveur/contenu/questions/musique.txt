@@ -1,0 +1,48 @@
+1|Quel instrument a des touches noires et blanches ?|Le piano|La flûte|Le tambour|La harpe
+1|Combien y a-t-il de notes différentes de do à si ?|7|5|8|10
+1|Qui chante « Billie Jean » ?|Michael Jackson|Prince|Stevie Wonder|Lionel Richie
+1|Quel groupe a chanté « Waterloo » et « Mamma Mia » ?|ABBA|Queen|Boney M.|Les Bee Gees
+1|Quel chanteur belge interprète « Alors on danse » ?|Stromae|Damso|Arno|Pierre Rapsat
+1|Avec quoi frotte-t-on les cordes du violon ?|Un archet|Des baguettes|Un médiator|Un soufflet
+1|Quelle chanteuse a sorti « Hello » et « Rolling in the Deep » ?|Adele|Rihanna|Dua Lipa|Amy Winehouse
+1|Qui chante « Shake It Off » ?|Taylor Swift|Katy Perry|Selena Gomez|Miley Cyrus
+1|Qui chante « Je te promets » et « Que je t’aime » ?|Johnny Hallyday|Eddy Mitchell|Michel Sardou|Claude François
+1|Quel instrument est emblématique de l’Écosse ?|La cornemuse|Le banjo|L’accordéon|La balalaïka
+2|Qui chante « La Bohème » ?|Charles Aznavour|Jacques Brel|Léo Ferré|Georges Brassens
+2|Qui a écrit et chanté « Ne me quitte pas » ?|Jacques Brel|Édith Piaf|Barbara|Charles Trenet
+2|Quel groupe français a chanté « L’Aventurier » ?|Indochine|Téléphone|Noir Désir|Trust
+2|Quel groupe a chanté « Un autre monde » ?|Téléphone|Indochine|Niagara|Les Rita Mitsouko
+2|Qui a chanté « Alexandrie Alexandra » ?|Claude François|Dalida|Mike Brant|Joe Dassin
+2|Qui a chanté « Les Champs-Élysées » ?|Joe Dassin|Yves Montand|Charles Trenet|Jacques Dutronc
+2|Quel groupe a pour chanteur Bono ?|U2|Coldplay|Simple Minds|The Cure
+2|Qui est le chanteur de Coldplay ?|Chris Martin|Thom Yorke|Matt Bellamy|Liam Gallagher
+2|Quel chanteur de Queen est mort en 1991 ?|Freddie Mercury|Brian May|Roger Taylor|John Deacon
+2|Quel groupe a sorti « Smells Like Teen Spirit » ?|Nirvana|Pearl Jam|Metallica|Radiohead
+2|De quel pays vient Björk ?|L’Islande|La Norvège|La Finlande|Le Danemark
+2|De quel pays vient Shakira ?|La Colombie|Le Mexique|L’Espagne|Porto Rico
+2|De quel pays venait Bob Marley ?|La Jamaïque|Trinité-et-Tobago|Cuba|Haïti
+2|Quelle chanteuse a écrit « L’Aigle noir » ?|Barbara|Françoise Hardy|Juliette Gréco|Véronique Sanson
+2|Qui a chanté « Foule sentimentale » ?|Alain Souchon|Laurent Voulzy|Francis Cabrel|Julien Clerc
+2|Qui chante « Je l’aime à mourir » ?|Francis Cabrel|Alain Souchon|Jean-Jacques Goldman|Patrick Bruel
+2|Qui chante « Quand la musique est bonne » ?|Jean-Jacques Goldman|Michel Berger|Daniel Balavoine|Renaud
+2|Quel rappeur marseillais a réuni un collectif pour « Bande organisée » ?|Jul|Booba|Orelsan|Nekfeu
+2|Quel rappeur normand a sorti « La Terre est ronde » ?|Orelsan|Bigflo|Soprano|MC Solaar
+2|De quelle ville viennent Bigflo et Oli ?|Toulouse|Marseille|Lyon|Bordeaux
+2|Qui a chanté depuis la tour Eiffel à l’ouverture des JO de Paris 2024 ?|Céline Dion|Mylène Farmer|Mireille Mathieu|Patricia Kaas|Elle y a interprété « L’Hymne à l’amour ».
+2|De quel instrument jouait Django Reinhardt ?|La guitare|Le piano|La contrebasse|La trompette
+2|Combien de cordes a un violon ?|4|5|6|3
+3|Qui a composé « Les Quatre Saisons » ?|Vivaldi|Bach|Haendel|Haydn
+3|Qui a composé le « Boléro » ?|Maurice Ravel|Claude Debussy|Érik Satie|Georges Bizet
+3|Qui a composé l’opéra « Carmen » ?|Georges Bizet|Giuseppe Verdi|Jules Massenet|Charles Gounod
+3|Qui a composé « La Traviata » ?|Giuseppe Verdi|Giacomo Puccini|Gioachino Rossini|Vincenzo Bellini
+3|Qui a composé « Le Messie », avec son célèbre « Hallelujah » ?|Haendel|Bach|Mozart|Purcell
+3|Qui a composé les « Gymnopédies » ?|Érik Satie|Claude Debussy|Gabriel Fauré|Frédéric Chopin
+3|Qui a composé le « Clair de lune » de la Suite bergamasque ?|Claude Debussy|Maurice Ravel|Beethoven|Franz Liszt
+3|Quel batteur des Beatles fut remplacé par Ringo Starr en 1962 ?|Pete Best|Stuart Sutcliffe|Charlie Watts|Keith Moon
+3|Quel album de Pink Floyd montre un prisme sur sa pochette ?|The Dark Side of the Moon|The Wall|Animals|Wish You Were Here
+3|Quel groupe a sorti l’album « OK Computer » ?|Radiohead|Oasis|Blur|Muse
+3|Qui a composé « Pierre et le Loup » ?|Prokofiev|Stravinsky|Rachmaninov|Moussorgski
+3|Quel animal le violoncelle incarne-t-il dans « Le Carnaval des animaux » ?|Le cygne|L’éléphant|La tortue|Le lion
+3|Quel mot italien indique un tempo rapide ?|Allegro|Adagio|Largo|Piano
+3|Quel pays a gagné l’Eurovision 2024 avec Nemo ?|La Suisse|La Croatie|La France|L’Irlande
+3|En quelle année la France a-t-elle gagné l’Eurovision avec « L’Oiseau et l’Enfant » ?|1977|1969|1983|1991

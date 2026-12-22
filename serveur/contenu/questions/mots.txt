@@ -1,0 +1,52 @@
+1|Quel est le contraire de « grand » ?|Petit|Gros|Haut|Large
+1|Quel est le pluriel de « cheval » ?|Chevaux|Chevals|Cheveaux|Chevales
+1|Combien de lettres compte l’alphabet français ?|26|24|25|28
+1|Laquelle de ces lettres est une voyelle ?|O|B|T|R
+1|Quel mot est un synonyme de « content » ?|Joyeux|Fâché|Fatigué|Timide
+1|Complète : « Qui vole un œuf vole un… »|Bœuf|Coq|Œuf|Mouton
+1|Complète : « Après la pluie, le beau… »|Temps|Ciel|Soleil|Jour
+1|Complète : « Les chiens ne font pas des… »|Chats|Loups|Os|Lapins
+1|Avoir « un chat dans la gorge », c’est…|Être enroué|Avoir faim|Être allergique|Mentir
+1|« Poser un lapin », c’est…|Ne pas venir à un rendez-vous|Offrir un cadeau|Tricher aux cartes|Préparer un repas
+2|Quel est le pluriel de « œil » ?|Yeux|Œils|Oeufs|Ieux
+2|Quel est le pluriel de « bijou » ?|Bijoux|Bijous|Bijoues|Bijou
+2|Quel est le pluriel de « festival » ?|Festivals|Festivaux|Festivales|Festivaus
+2|Comment appelle-t-on un mot qui se lit dans les deux sens, comme « kayak » ?|Un palindrome|Une anagramme|Un oxymore|Un pléonasme
+2|Quelle figure de style associe deux mots contraires, comme « un silence assourdissant » ?|L’oxymore|La métaphore|L’hyperbole|L’allitération
+2|« Descendre en bas » est un exemple de…|Pléonasme|Paronyme|Néologisme|Acronyme
+2|Que signifie « avoir le cafard » ?|Être triste|Avoir faim|Être malade|Avoir peur
+2|Que signifie « tomber dans les pommes » ?|S’évanouir|Être amoureux|Se tromper|Faire une bonne affaire
+2|Que signifie « avoir un poil dans la main » ?|Être paresseux|Être maladroit|Être avare|Être blessé
+2|Que signifie « raconter des salades » ?|Mentir|Cuisiner|Se plaindre|Chanter faux
+2|Que signifie « se mettre sur son trente et un » ?|Bien s’habiller|Fêter son anniversaire|Se coucher tard|Partir en voyage
+2|Que signifie « donner sa langue au chat » ?|Renoncer à deviner|Se taire par peur|Trahir un secret|Parler trop
+2|Que signifie « coûter les yeux de la tête » ?|Être très cher|Être très dangereux|Être très beau|Être inutile
+2|Complète : « Pierre qui roule n’amasse pas… »|Mousse|Rouille|Fortune|D’herbe
+2|Complète : « Il ne faut pas vendre la peau de l’ours avant de l’avoir… »|Tué|Vu|Acheté|Trouvé
+2|Complète : « L’habit ne fait pas le… »|Moine|Roi|Prêtre|Moineau
+2|Complète : « Tant va la cruche à l’eau qu’à la fin elle se… »|Casse|Vide|Lasse|Remplit
+2|Complète : « À cheval donné, on ne regarde pas les… »|Dents|Sabots|Yeux|Oreilles
+2|Quel est le féminin de « bouc » ?|Chèvre|Brebis|Bouque|Biche
+2|De quelle langue vient le mot « week-end » ?|L’anglais|L’allemand|Le néerlandais|Le danois
+2|De quelle langue vient le mot « tsunami » ?|Le japonais|Le chinois|Le malais|Le coréen
+2|Quel mot désigne la peur des espaces clos ?|La claustrophobie|L’agoraphobie|L’acrophobie|L’arachnophobie
+2|Quel mot désigne une personne qui collectionne les timbres ?|Un philatéliste|Un numismate|Un bibliophile|Un œnologue
+3|Que collectionne un numismate ?|Des monnaies|Des papillons|Des clés|Des cartes postales
+3|Lequel de ces mots est féminin ?|Oasis|Pétale|Tentacule|Haltère
+3|Lequel de ces mots est masculin ?|Pétale|Oasis|Azalée|Espèce
+3|Quel mot désigne la peur des araignées ?|L’arachnophobie|L’ornithophobie|L’ophiophobie|La cynophobie
+3|Quel mot désigne la peur du nombre 13 ?|La triskaïdékaphobie|La coulrophobie|L’hydrophobie|La nomophobie
+3|La coulrophobie est la peur…|Des clowns|Des serpents|Des couloirs|Du noir
+3|De quelle langue vient le mot « algèbre » ?|L’arabe|Le grec|Le latin|Le persan
+3|De quelle langue vient le mot « robot » ?|Le tchèque|L’anglais|Le russe|L’allemand|Il apparaît en 1920 dans une pièce de Karel Čapek.
+3|De quelle langue vient le mot « chocolat » ?|Le nahuatl|Le quechua|Le swahili|Le portugais
+3|De quelle langue vient le mot « yaourt » ?|Le turc|Le bulgare|Le grec|L’arménien
+3|Que signifie « procrastiner » ?|Remettre à plus tard|Critiquer sans cesse|Parler trop vite|Prévoir l’avenir
+3|Que signifie « sibyllin » ?|Énigmatique|Sifflant|Très ancien|Moqueur
+3|Que signifie « pusillanime » ?|Qui manque de courage|Très petit|Généreux|Colérique
+3|Quelle est l’orthographe correcte ?|Dilemme|Dilemne|Dilème|Dillemme
+3|Quelle est l’orthographe correcte ?|Parmi|Parmis|Parmie|Parmit
+3|Quelle est l’orthographe correcte ?|Hiéroglyphe|Hyéroglyphe|Hiérogliphe|Yéroglyphe
+3|Quel roman de Georges Perec n’utilise jamais la lettre E ?|La Disparition|Les Choses|La Vie mode d’emploi|W
+2|Comment appelle-t-on la répétition d’un même son à la fin de deux vers ?|La rime|La strophe|La césure|Le refrain
+3|Combien de syllabes compte un alexandrin ?|12|10|8|14

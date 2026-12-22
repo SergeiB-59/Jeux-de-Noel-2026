@@ -1,0 +1,50 @@
+1|Qui a écrit « Harry Potter » ?|J. K. Rowling|Roald Dahl|J. R. R. Tolkien|Stephen King
+1|Quel détective vit au 221B Baker Street ?|Sherlock Holmes|Hercule Poirot|Arsène Lupin|Maigret
+1|Quel fabuliste a écrit « Le Corbeau et le Renard » ?|Jean de La Fontaine|Charles Perrault|Molière|Victor Hugo
+1|Dans la fable, qui gagne la course contre le lièvre ?|La tortue|L’escargot|Le renard|Le chien
+1|Dans la fable, que tient le corbeau dans son bec ?|Un fromage|Un fruit|Un ver|Une bague
+1|Dans la fable, qui a chanté tout l’été ?|La cigale|La fourmi|Le grillon|Le rossignol
+1|Combien étaient les trois mousquetaires, avec d’Artagnan ?|4|3|5|6
+1|Qui a écrit « Le Petit Prince » ?|Antoine de Saint-Exupéry|Marcel Pagnol|Jules Verne|Jacques Prévert
+1|Qui est l’amoureuse de Roméo ?|Juliette|Ophélie|Desdémone|Cosette
+2|Qui a écrit « Les Misérables » ?|Victor Hugo|Émile Zola|Honoré de Balzac|Alexandre Dumas
+2|Comment s’appelle la petite fille recueillie par Jean Valjean ?|Cosette|Éponine|Fantine|Esmeralda
+2|Comment s’appelle le gamin de Paris dans « Les Misérables » ?|Gavroche|Marius|Oliver|Rémi
+2|Qui a écrit « Les Trois Mousquetaires » ?|Alexandre Dumas|Théophile Gautier|Victor Hugo|Jules Verne
+2|Lequel de ces personnages est un mousquetaire ?|Aramis|Rochefort|Buckingham|Planchet
+2|Qui a écrit « Vingt Mille Lieues sous les mers » ?|Jules Verne|H. G. Wells|Herman Melville|Robert Louis Stevenson
+2|Qui commande le Nautilus ?|Le capitaine Nemo|Le capitaine Achab|Le capitaine Flint|Le capitaine Haddock
+2|Qui a écrit « Roméo et Juliette » ?|William Shakespeare|Molière|Racine|Goethe
+2|Qui a écrit « L’Avare » ?|Molière|Corneille|Beaumarchais|Marivaux
+2|Quel est le vrai nom de Molière ?|Jean-Baptiste Poquelin|François-Marie Arouet|Henri Beyle|Jean Racine
+2|Qui a écrit « Germinal » ?|Émile Zola|Gustave Flaubert|Guy de Maupassant|Honoré de Balzac
+2|Dans quel univers se passe « Germinal » ?|Les mines|Les chemins de fer|Les grands magasins|Les halles
+2|Qui a créé le personnage d’Hercule Poirot ?|Agatha Christie|Arthur Conan Doyle|Georges Simenon|Maurice Leblanc
+2|Qui a créé le commissaire Maigret ?|Georges Simenon|Fred Vargas|San-Antonio|Léo Malet
+2|Qui a créé Arsène Lupin ?|Maurice Leblanc|Gaston Leroux|Georges Simenon|Eugène Sue
+2|Qui a écrit « Le Seigneur des anneaux » ?|J. R. R. Tolkien|C. S. Lewis|George R. R. Martin|Terry Pratchett
+2|Qui a écrit « 1984 » ?|George Orwell|Aldous Huxley|Ray Bradbury|Philip K. Dick
+2|Qui surveille tout le monde dans « 1984 » ?|Big Brother|Le Grand Maître|Le Président Snow|Le Magicien
+2|Quel monstre a été créé par Mary Shelley ?|La créature de Frankenstein|Dracula|Mister Hyde|La Momie
+2|Qui a écrit « Dracula » ?|Bram Stoker|Edgar Allan Poe|Oscar Wilde|Mary Shelley
+2|Qui a écrit « Ça » et « Shining » ?|Stephen King|Dean Koontz|Dan Brown|John Grisham
+2|Qui a écrit « Da Vinci Code » ?|Dan Brown|Ken Follett|Harlan Coben|Umberto Eco
+2|Qui a écrit la saga « Hunger Games » ?|Suzanne Collins|Stephenie Meyer|Veronica Roth|J. K. Rowling
+2|Qui a écrit « Le Père Goriot » ?|Honoré de Balzac|Stendhal|Victor Hugo|Gustave Flaubert
+3|Qui a écrit « Madame Bovary » ?|Gustave Flaubert|Stendhal|George Sand|Émile Zola
+3|Qui a écrit « Le Rouge et le Noir » ?|Stendhal|Balzac|Flaubert|Chateaubriand
+3|Qui a écrit « L’Étranger » ?|Albert Camus|Jean-Paul Sartre|André Malraux|Boris Vian
+3|Qui a écrit « Les Fleurs du mal » ?|Charles Baudelaire|Arthur Rimbaud|Paul Verlaine|Stéphane Mallarmé
+3|Qui a écrit « À la recherche du temps perdu » ?|Marcel Proust|André Gide|Paul Valéry|Colette
+3|Quelle pâtisserie réveille les souvenirs du narrateur chez Proust ?|Une madeleine|Un croissant|Un macaron|Un financier
+3|Quel était le vrai nom de Voltaire ?|François-Marie Arouet|Jean-Baptiste Poquelin|Henri Beyle|Romain Kacew
+3|Quel écrivain a reçu deux fois le prix Goncourt, sous deux noms ?|Romain Gary|Marguerite Duras|Michel Tournier|Patrick Modiano|La seconde fois sous le nom d’Émile Ajar.
+3|Qui a écrit « Don Quichotte » ?|Miguel de Cervantès|Lope de Vega|Dante|Federico García Lorca
+3|Qui a écrit « La Divine Comédie » ?|Dante|Pétrarque|Boccace|Machiavel
+3|Qui a écrit « Moby Dick » ?|Herman Melville|Ernest Hemingway|Mark Twain|Jack London
+3|Qui a écrit « Le Vieil Homme et la mer » ?|Ernest Hemingway|John Steinbeck|William Faulkner|Herman Melville
+3|Qui a écrit « Guerre et Paix » ?|Léon Tolstoï|Fiodor Dostoïevski|Anton Tchekhov|Nicolas Gogol
+3|Qui a écrit « Crime et Châtiment » ?|Fiodor Dostoïevski|Léon Tolstoï|Ivan Tourgueniev|Alexandre Pouchkine
+3|Quelle écrivaine française a reçu le prix Nobel de littérature en 2022 ?|Annie Ernaux|Amélie Nothomb|Leïla Slimani|Virginie Despentes
+3|Qui a écrit « Cent ans de solitude » ?|Gabriel García Márquez|Jorge Luis Borges|Pablo Neruda|Isabel Allende
+3|Qui a écrit « L’Écume des jours » ?|Boris Vian|Raymond Queneau|Jacques Prévert|Georges Perec

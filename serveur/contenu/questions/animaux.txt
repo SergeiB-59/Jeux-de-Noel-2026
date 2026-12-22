@@ -1,0 +1,50 @@
+1|Quel animal a une très longue trompe ?|L’éléphant|Le tapir|Le lion|L’autruche
+1|Quel est le petit de la vache ?|Le veau|L’agneau|Le poulain|Le faon
+1|Quel est le petit du cheval ?|Le poulain|Le veau|Le chevreau|L’ânon
+1|Quel animal porte sa maison sur son dos ?|L’escargot|La souris|La grenouille|Le hérisson
+1|Quel animal fait « cocorico » ?|Le coq|Le canard|Le dindon|La pie
+1|Quel animal a des rayures noires et blanches ?|Le zèbre|Le tigre|Le léopard|La girafe
+1|Combien de pattes a une araignée ?|8|6|10|12
+1|Quel est l’animal terrestre le plus rapide ?|Le guépard|Le lion|L’antilope|Le lévrier
+1|Quel animal a le plus long cou ?|La girafe|L’autruche|Le chameau|Le cygne
+1|Que mange principalement le panda géant ?|Du bambou|Du poisson|Des fourmis|Des baies
+1|Quel oiseau est le symbole de la paix ?|La colombe|L’aigle|Le cygne|Le hibou
+1|Comment appelle-t-on la maison des abeilles ?|La ruche|Le terrier|Le nid|La tanière
+2|Quel est le plus grand oiseau du monde ?|L’autruche|L’albatros|Le condor|L’émeu
+2|Combien de bosses a un dromadaire ?|1|2|3|0
+2|Quel est le cri de l’éléphant ?|Il barrit|Il brame|Il mugit|Il glapit
+2|Quel est le cri du cerf ?|Il brame|Il barrit|Il hennit|Il grogne
+2|Que dit-on de la chouette quand elle crie ?|Elle hulule|Elle jacasse|Elle glougloute|Elle caquette
+2|Comment s’appelle la femelle du sanglier ?|La laie|La biche|La hase|La truie
+2|Comment s’appelle le petit du sanglier ?|Le marcassin|Le lionceau|Le louveteau|Le porcelet
+2|Comment s’appelle la femelle du lièvre ?|La hase|La laie|La lapine|La levrette
+2|Quel animal est le seul mammifère à pondre des œufs avec l’échidné ?|L’ornithorynque|Le tatou|Le pangolin|Le wombat
+2|Où vivent les manchots empereurs ?|En Antarctique|En Arctique|En Alaska|En Islande
+2|De quoi se nourrit surtout le koala ?|De feuilles d’eucalyptus|De bambou|D’insectes|De miel
+2|Quel poisson peut gonfler comme un ballon ?|Le poisson-globe|Le poisson-lune|Le mérou|La raie
+2|Quel animal change de couleur pour communiquer et se camoufler ?|Le caméléon|L’iguane|La salamandre|Le gecko
+2|Quel est le plus grand félin du monde ?|Le tigre|Le lion|Le jaguar|Le puma
+2|Quel animal dort suspendu la tête en bas ?|La chauve-souris|Le paresseux|Le hibou|L’écureuil
+2|En quel insecte se transforme la chenille ?|Un papillon|Une libellule|Un scarabée|Une abeille
+2|Quel animal construit des barrages ?|Le castor|La loutre|Le ragondin|La marmotte
+2|Quel est le plus gros des requins ?|Le requin-baleine|Le grand requin blanc|Le requin-tigre|Le requin-marteau
+2|Quel oiseau pond dans le nid des autres ?|Le coucou|La mésange|Le pic-vert|Le rouge-gorge
+2|Comment appelle-t-on un groupe de loups ?|Une meute|Un troupeau|Un essaim|Un banc
+2|Quel animal est le meilleur ami de l’homme ?|Le chien|Le cheval|Le chat|Le dauphin
+3|Chez quel poisson le mâle porte-t-il les petits ?|L’hippocampe|Le saumon|Le brochet|La truite
+3|Combien d’estomacs, ou compartiments, compte celui de la vache ?|4|2|3|1
+3|Quelle est la couleur de la langue de la girafe, à l’avant ?|Bleu-noir|Rose vif|Blanche|Orange
+3|Quelle est la durée de gestation d’une éléphante, environ ?|22 mois|9 mois|12 mois|36 mois
+3|Quel animal ne peut pas sauter une fois adulte, du fait de son poids ?|L’éléphant|Le rhinocéros laineux|Le guépard|Le lama
+3|Quel est le plus grand reptile actuel ?|Le crocodile marin|L’anaconda|Le dragon de Komodo|La tortue luth
+3|Quel est le plus grand lézard du monde ?|Le dragon de Komodo|L’iguane vert|Le varan du Nil|Le basilic
+3|De quelle île les lémuriens sont-ils originaires ?|Madagascar|Bornéo|Sumatra|La Tasmanie
+3|Combien d’yeux ont la plupart des araignées ?|8|2|4|6
+3|Comment appelle-t-on l’étude des oiseaux ?|L’ornithologie|L’entomologie|L’herpétologie|L’ichtyologie
+3|Comment appelle-t-on l’étude des insectes ?|L’entomologie|L’étymologie|L’ornithologie|La mycologie
+3|De quel oiseau disparu l’île Maurice était-elle le foyer ?|Le dodo|Le grand pingouin|Le moa|Le quetzal
+3|Quel oiseau peut voler en marche arrière ?|Le colibri|Le martinet|La mouette|Le faucon
+3|Quel oiseau est le plus rapide en piqué ?|Le faucon pèlerin|L’aigle royal|Le martinet noir|La buse
+3|De quelle famille l’hippopotame est-il le plus proche ?|Les baleines|Les éléphants|Les chevaux|Les rhinocéros
+3|Quel animal a des empreintes digitales très proches des nôtres ?|Le koala|Le raton laveur|Le lapin|Le castor
+3|Quel animal est « la vache de mer », à l’origine de la légende des sirènes ?|Le lamantin|Le phoque|Le morse|Le narval

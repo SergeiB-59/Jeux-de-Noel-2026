@@ -1,0 +1,45 @@
+1|De quelle couleur est l’habit du Père Noël ?|Rouge|Vert|Bleu|Doré
+1|Quel animal tire le traîneau du Père Noël ?|Le renne|Le husky|Le cheval|L’ours polaire
+1|Que met-on traditionnellement au sommet du sapin ?|Une étoile|Une cloche|Une bougie|Un nœud
+1|Qui aide le Père Noël à fabriquer les jouets ?|Les lutins|Les nains|Les fées|Les trolls
+1|Quel jour fête-t-on Noël ?|Le 25 décembre|Le 24 décembre|Le 31 décembre|Le 1er janvier
+1|Avec quel légume fait-on le nez d’un bonhomme de neige ?|Une carotte|Un poireau|Un radis|Un navet
+1|Quel arbre décore-t-on à Noël ?|Le sapin|Le chêne|Le bouleau|Le peuplier
+1|Où l’enfant Jésus est-il couché dans la crèche ?|Dans une mangeoire|Dans un hamac|Dans un coffre|Dans un tonneau
+1|Quel est le cri du Père Noël ?|Ho ! Ho ! Ho !|Hi ! Hi ! Hi !|Youpi !|Hue !
+1|Quel gâteau mange-t-on à l’Épiphanie ?|La galette des rois|La bûche|Les crêpes|Le kouglof
+1|Que cache-t-on dans la galette des rois ?|Une fève|Une pièce d’or|Une noix|Un bouton
+2|Comment appelle-t-on la nuit du 24 décembre en espagnol ?|Nochebuena|Nochevieja|Navidad|Fiesta
+2|Dans quelle ville Jésus serait-il né ?|Bethléem|Nazareth|Jérusalem|Jéricho
+2|Quelle chanson commence par « C’est la belle nuit de Noël » ?|Petit Papa Noël|Douce nuit|Mon beau sapin|Vive le vent
+2|De quelle région d’Europe vient le sapin de Noël décoré ?|De l’espace rhénan|D’Andalousie|De Sicile|D’Irlande|Des sapins décorés y sont signalés dès le XVIe siècle, Alsace comprise.
+2|Dans « The Twelve Days of Christmas », quel oiseau est offert le premier jour ?|Une perdrix|Un cygne|Une oie|Un merle
+2|Comment dit-on « Joyeux Noël » en allemand ?|Frohe Weihnachten|Guten Rutsch|Buon Natale|God Jul
+2|Comment dit-on « Joyeux Noël » en italien ?|Buon Natale|Feliz Natal|Frohe Weihnachten|Glædelig Jul
+2|Comment dit-on « Joyeux Noël » en suédois ?|God Jul|Boas Festas|Vrolijk Kerstfeest|Hyvää joulua
+2|Que signifie le mot « Avent » à l’origine ?|La venue|L’attente|La lumière|Le froid|Il vient du latin « adventus ».
+2|Combien de dimanches compte l’Avent ?|4|3|5|6
+2|Quel fruit glissait-on autrefois dans les souliers des enfants ?|Une orange|Une banane|Un ananas|Une mangue
+2|Dans quel pays mange-t-on le « Christmas pudding » ?|Royaume-Uni|Suisse|Portugal|Pologne
+2|Qui apporte les cadeaux en Russie ?|Ded Moroz|La Befana|Olentzero|Le Krampus|C’est « Grand-père Gel », accompagné de sa petite-fille, Snégourotchka.
+2|Quelle créature cornue effraie les enfants pas sages en Autriche ?|Le Krampus|Le Golem|Le Yéti|Le Leprechaun
+2|Où accroche-t-on traditionnellement une couronne de Noël ?|Sur la porte|Sur le lit|Sur la cheminée du voisin|Sur le toit
+2|Dans quel film de Noël Will Ferrell joue-t-il un humain élevé par des lutins ?|Elfe|Fred Claus|Super Noël|Le Pôle Express
+2|Quel personnage vert déteste Noël ?|Le Grinch|Shrek|Hulk|Le Bouffon vert
+2|Dans « Casse-Noisette », contre qui se battent les soldats ?|Les souris|Les loups|Les pirates|Les corbeaux
+2|Quel jour les petits Espagnols reçoivent-ils les cadeaux des Rois mages ?|Le 6 janvier|Le 13 décembre|Le 24 décembre|Le 2 février
+2|Quelle sainte fête-t-on en Suède le 13 décembre, avec des couronnes de bougies ?|Sainte Lucie|Sainte Barbe|Sainte Cécile|Sainte Catherine
+2|Que jetait-on dans l’âtre à Noël, avant que cela devienne un gâteau ?|Une bûche|Une couronne|Une chaussure|Une lettre
+3|Dans quelle ville de Gironde se trouve le secrétariat du Père Noël de La Poste ?|Libourne|Arcachon|Langon|Blaye
+3|Quelle psychanalyste a écrit la première réponse du secrétariat du Père Noël, en 1962 ?|Françoise Dolto|Mélanie Klein|Anna Freud|Marie Bonaparte|Son frère, Jacques Marette, était ministre des Postes.
+3|Qui a créé « Le Grinch » ?|Dr. Seuss|Roald Dahl|Maurice Sendak|Lewis Carroll
+3|Dans quel pays la chanson « Douce nuit » a-t-elle été créée, en 1818 ?|L’Autriche|La Pologne|La Suisse|Le Danemark|À Oberndorf, près de Salzbourg.
+3|Quel dessinateur américain a popularisé au XIXe siècle l’image du Père Noël rond et barbu ?|Thomas Nast|Walt Disney|Norman Rockwell|Winsor McCay
+3|Qui a dessiné les publicités Coca-Cola avec le Père Noël à partir de 1931 ?|Haddon Sundblom|Norman Rockwell|Thomas Nast|Andy Warhol
+3|Quel jour les orthodoxes russes fêtent-ils Noël, selon notre calendrier ?|Le 7 janvier|Le 1er janvier|Le 19 décembre|Le 14 janvier
+3|À quel saint attribue-t-on la crèche vivante de Greccio, en 1223 ?|François d’Assise|Benoît|Dominique|Augustin
+3|Dans quelle langue dit-on « Mele Kalikimaka » pour Joyeux Noël ?|L’hawaïen|Le finnois|Le basque|Le maori
+3|Quel charbonnier apporte les cadeaux au Pays basque ?|Olentzero|Le Tió|Ded Moroz|Hans Trapp
+3|Quel gâteau de Noël aux fruits confits est la spécialité de Dresde ?|Le Stollen|Le Strudel|Le Bretzel|Le Baumkuchen
+3|À quel pays appartient l’île Christmas, dans l’océan Indien ?|L’Australie|Le Royaume-Uni|L’Indonésie|La Nouvelle-Zélande
+3|De quel mot latin vient probablement « Noël » ?|Natalis, « de la naissance »|Nox, « la nuit »|Novus, « nouveau »|Nix, « la neige »

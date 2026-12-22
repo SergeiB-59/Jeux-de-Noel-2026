@@ -1,0 +1,50 @@
+1|Quel peuple a construit les pyramides de Gizeh ?|Les Égyptiens|Les Romains|Les Grecs|Les Mayas
+1|Quel empereur français a perdu la bataille de Waterloo ?|Napoléon Ier|Charlemagne|Napoléon III|Louis XVIII
+1|Quelle jeune femme a délivré Orléans en 1429 ?|Jeanne d’Arc|Jeanne Hachette|Aliénor d’Aquitaine|Sainte Geneviève
+1|Quel chef gaulois a affronté Jules César à Alésia ?|Vercingétorix|Astérix|Brennus|Clovis
+1|Comment appelait-on les rois de l’Égypte antique ?|Les pharaons|Les empereurs|Les tsars|Les sultans
+1|Quel siècle a commencé en 2001 ?|Le XXIe|Le XXe|Le XIXe|Le XXIIe
+1|Comment s’appelait le navigateur qui atteignit l’Amérique en 1492 ?|Christophe Colomb|Magellan|Vasco de Gama|Marco Polo
+1|Quel jour célèbre-t-on la fête nationale française ?|Le 14 juillet|Le 8 mai|Le 11 novembre|Le 1er mai
+1|Quels guerriers nordiques naviguaient sur des drakkars ?|Les Vikings|Les Huns|Les Goths|Les Celtes
+1|Quel château Louis XIV a-t-il transformé en symbole de sa puissance ?|Versailles|Chambord|Fontainebleau|Vincennes
+2|Quel jour a été signé l’armistice de la Première Guerre mondiale ?|Le 11 novembre 1918|Le 8 mai 1945|Le 28 juin 1919|Le 6 juin 1944
+2|Quel jour a eu lieu le débarquement de Normandie ?|Le 6 juin 1944|Le 8 mai 1945|Le 18 juin 1940|Le 25 août 1944
+2|Qui a lancé l’appel du 18 juin 1940 ?|Charles de Gaulle|Jean Moulin|Philippe Leclerc|Winston Churchill
+2|En quelle année la Révolution française a-t-elle commencé ?|1789|1799|1776|1815
+2|Quelle reine de France a été guillotinée en 1793 ?|Marie-Antoinette|Catherine de Médicis|Anne d’Autriche|Marie Leszczynska
+2|Qui était le roi de France au début de la Révolution ?|Louis XVI|Louis XIV|Louis XV|Charles X
+2|Quel roi de France fut vainqueur à Marignan, en 1515 ?|François Ier|Henri IV|Charles VIII|Louis XII
+2|Quel roi a signé l’édit de Nantes en 1598 ?|Henri IV|Louis XIII|François Ier|Henri III
+2|Quel président français a succédé à François Mitterrand en 1995 ?|Jacques Chirac|Nicolas Sarkozy|Valéry Giscard d’Estaing|Édouard Balladur
+2|Sous quel président la peine de mort a-t-elle été abolie en France ?|François Mitterrand|Georges Pompidou|Jacques Chirac|Charles de Gaulle
+2|En quelle année les Françaises ont-elles obtenu le droit de vote ?|1944|1936|1919|1958
+2|Quel leader sud-africain a passé 27 ans en prison ?|Nelson Mandela|Desmond Tutu|Steve Biko|Frederik de Klerk
+2|Quel président américain fut assassiné à Dallas en 1963 ?|John F. Kennedy|Abraham Lincoln|Franklin Roosevelt|Harry Truman
+2|Qui fut le premier président des États-Unis ?|George Washington|Thomas Jefferson|Abraham Lincoln|John Adams
+2|Quelle ville fut ensevelie par le Vésuve en 79 ?|Pompéi|Syracuse|Carthage|Ostie
+2|Quelle reine d’Égypte fut l’alliée de Marc Antoine ?|Cléopâtre|Néfertiti|Hatchepsout|Isis
+2|Quel pharaon au tombeau presque intact fut découvert par Howard Carter en 1922 ?|Toutânkhamon|Ramsès II|Khéops|Akhenaton
+2|Quel paquebot « insubmersible » a sombré en avril 1912 ?|Le Titanic|Le Lusitania|Le Normandie|Le France
+2|Quel préfet a transformé Paris sous Napoléon III ?|Haussmann|Rambuteau|Poubelle|Lépine
+2|Comment s’appelait la monnaie française avant l’euro ?|Le franc|La livre|Le florin|Le mark
+2|Quel traité a mis fin à la Première Guerre mondiale avec l’Allemagne ?|Le traité de Versailles|Le traité de Rome|Le traité de Vienne|Le traité de Tordesillas
+2|Quel empire avait Constantinople pour capitale jusqu’en 1453 ?|L’Empire byzantin|L’Empire perse|L’Empire austro-hongrois|L’Empire carolingien
+3|Quel roi franc s’est fait baptiser à Reims ?|Clovis|Dagobert|Pépin le Bref|Childéric
+3|En quelle année Charles Martel arrêta-t-il une armée omeyyade près de Poitiers ?|732|800|1066|987
+3|Quelle bataille Guillaume le Conquérant a-t-il gagnée en 1066 ?|Hastings|Azincourt|Bouvines|Crécy
+3|Quel fut le premier roi capétien, couronné en 987 ?|Hugues Capet|Robert le Pieux|Philippe Auguste|Louis VI
+3|Quelle guerre a opposé la France et l’Angleterre de 1337 à 1453 ?|La guerre de Cent Ans|La guerre de Trente Ans|La guerre de Sept Ans|La guerre des Deux-Roses
+3|Quel cardinal fut le principal ministre de Louis XIII ?|Richelieu|Mazarin|Fleury|Dubois
+3|Quelle paix a mis fin à la guerre de Trente Ans, en 1648 ?|La paix de Westphalie|La paix d’Augsbourg|La paix d’Amiens|La paix de Nimègue
+3|Qui fut le premier président de la République française, élu en 1848 ?|Louis-Napoléon Bonaparte|Adolphe Thiers|Patrice de Mac Mahon|Jules Grévy
+3|Quel empereur romain aurait fait construire un mur au nord de l’Angleterre actuelle ?|Hadrien|Néron|Trajan|Auguste
+3|Quel général carthaginois a franchi les Alpes avec des éléphants ?|Hannibal|Hamilcar|Scipion|Spartacus
+3|Quelle dynastie régnait en Russie en 1917 ?|Les Romanov|Les Habsbourg|Les Hohenzollern|Les Windsor
+3|Quel archiduc fut assassiné à Sarajevo en 1914 ?|François-Ferdinand|François-Joseph|Maximilien|Rodolphe
+3|Quelle épidémie a ravagé l’Europe à partir de 1347 ?|La peste noire|Le choléra|La grippe espagnole|La variole
+3|Quel explorateur a dirigé l’expédition qui fit le premier tour du monde ?|Magellan|Drake|Cook|Bougainville|Il est mort en route : c’est Elcano qui ramena le dernier navire.
+3|Quel régime politique la France a-t-elle connu de 1804 à 1814 ?|Le Premier Empire|Le Consulat|La Restauration|Le Directoire
+3|Quelle loi de 1905 régit les cultes en France ?|La séparation des Églises et de l’État|L’école obligatoire|La liberté de la presse|Le Code civil
+3|En quelle année le Code civil fut-il promulgué par Napoléon ?|1804|1789|1815|1830
+3|Quelle inscription a permis à Champollion de déchiffrer les hiéroglyphes ?|La pierre de Rosette|L’obélisque de Louxor|Le code d’Hammurabi|La stèle de Mérenptah

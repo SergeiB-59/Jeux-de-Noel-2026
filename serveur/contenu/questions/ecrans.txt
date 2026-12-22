@@ -1,0 +1,47 @@
+1|Quel sorcier à lunettes est joué par Daniel Radcliffe ?|Harry Potter|Merlin|Gandalf|Percy Jackson
+1|Quel gorille géant grimpe sur l’Empire State Building ?|King Kong|Godzilla|Donkey Kong|Kerchak
+1|Dans « Jurassic Park », quels animaux reviennent à la vie ?|Les dinosaures|Les mammouths|Les dodos|Les tigres à dents de sabre
+1|Quel super-héros a été mordu par une araignée ?|Spider-Man|Batman|Superman|Ant-Man
+1|Dans quelle ville vit Batman ?|Gotham City|Metropolis|New York|Star City
+1|Quelle est l’arme d’un Jedi ?|Un sabre laser|Un fouet|Un arc|Un marteau
+1|Quelle famille jaune vit à Springfield ?|Les Simpson|Les Griffin|Les Jetson|Les Addams
+1|Quel archéologue porte un fouet et un chapeau ?|Indiana Jones|Robert Langdon|Benjamin Gates|Rick O’Connell
+1|Dans « Avatar », de quelle couleur sont les Na’vis ?|Bleus|Verts|Rouges|Violets
+1|Quel métier exerce Louis de Funès à Saint-Tropez au cinéma ?|Gendarme|Cuisinier|Chef d’orchestre|Facteur
+2|Dans « Bienvenue chez les Ch’tis », dans quelle ville est muté Philippe Abrams ?|Bergues|Lens|Douai|Maubeuge
+2|Quel duo d’acteurs partage l’affiche de « La Grande Vadrouille » ?|Bourvil et de Funès|Belmondo et Delon|Gabin et Ventura|Clavier et Reno
+2|Qui joue Neo dans « Matrix » ?|Keanu Reeves|Will Smith|Tom Cruise|Laurence Fishburne
+2|Quel acteur joue Forrest Gump ?|Tom Hanks|Robin Williams|Kevin Costner|Bill Murray
+2|Dans « Les Visiteurs », qui est l’écuyer de Godefroy ?|Jacquouille|Perceval|Passe-Partout|Sganarelle
+2|Qui a réalisé « Les Dents de la mer » ?|Steven Spielberg|George Lucas|Alfred Hitchcock|Francis Ford Coppola
+2|Dans « Breaking Bad », quelle matière enseigne Walter White ?|La chimie|Les maths|L’histoire|La biologie
+2|Quel film français muet a gagné l’Oscar du meilleur film en 2012 ?|The Artist|Hugo Cabret|La Môme|Un prophète
+2|Dans « Le Dîner de cons », avec quoi François Pignon fait-il ses maquettes ?|Des allumettes|Des bouchons|Des boîtes d’œufs|Des cure-dents
+2|Quelle actrice joue Hermione Granger ?|Emma Watson|Emma Stone|Keira Knightley|Emma Roberts
+2|Dans quelle ville se passe « Peaky Blinders » ?|Birmingham|Londres|Liverpool|Dublin
+2|Quel acteur joue Wolverine dans les films « X-Men » ?|Hugh Jackman|Russell Crowe|Ryan Reynolds|Christian Bale
+2|Dans quel film Bruce Willis aide-t-il un garçon qui voit des morts ?|Sixième Sens|Incassable|L’Armée des 12 singes|Le Cinquième Élément
+2|Dans « Inception », où Cobb va-t-il voler des secrets ?|Dans les rêves|Dans les banques|Dans les musées|Dans les ordinateurs
+2|Quelle série raconte le règne d’Elizabeth II ?|The Crown|Downton Abbey|Bridgerton|Les Tudors
+2|Dans « Squid Game », quel est le premier jeu, avec une poupée géante ?|1, 2, 3, soleil|La marelle|Les billes|Le tir à la corde
+2|Dans « Astérix et Obélix : Mission Cléopâtre », qui joue Numérobis ?|Jamel Debbouze|Gad Elmaleh|Édouard Baer|Alain Chabat
+2|Qui joue Obélix dans « Mission Cléopâtre » ?|Gérard Depardieu|Christian Clavier|Jean Reno|Gérard Jugnot
+2|Quel film a pour héros Maximus, général devenu esclave ?|Gladiator|Troie|300|Ben-Hur
+2|Dans le premier « Retour vers le futur », en quelle année Marty est-il envoyé ?|1955|1885|1965|2015
+2|Quel réalisateur a signé « Pulp Fiction » ?|Quentin Tarantino|Martin Scorsese|David Fincher|Guy Ritchie
+2|Quelle série suit les employés du papetier Dunder Mifflin ?|The Office|Parks and Recreation|Mad Men|Silicon Valley
+3|Quel film sud-coréen a remporté l’Oscar du meilleur film en 2020 ?|Parasite|Old Boy|The Host|Snowpiercer|Le premier film non anglophone à recevoir ce prix.
+3|Qui a réalisé « 2001, l’Odyssée de l’espace » ?|Stanley Kubrick|Ridley Scott|Andreï Tarkovski|Robert Wise
+3|Dans « Citizen Kane », quel mot prononce Kane en mourant ?|Rosebud|Xanadu|Susan|Liberty
+3|Quel film de Jacques Demy est entièrement chanté ?|Les Parapluies de Cherbourg|Les Demoiselles de Rochefort|Peau d’âne|Lola
+3|Quelle récompense suprême remet le Festival de Cannes ?|La Palme d’or|Le Lion d’or|L’Ours d’or|Le Léopard d’or
+3|Quel festival remet le Lion d’or ?|Venise|Berlin|Locarno|Saint-Sébastien
+3|Quel festival remet l’Ours d’or ?|Berlin|Venise|Toronto|Sundance
+3|Qui a composé la musique de « Star Wars » ?|John Williams|Hans Zimmer|Ennio Morricone|Danny Elfman
+3|Qui a composé la musique de « Le Bon, la Brute et le Truand » ?|Ennio Morricone|Nino Rota|Vladimir Cosma|Bernard Herrmann
+3|Quelle réalisatrice a remporté la Palme d’or 2021 avec « Titane » ?|Julia Ducournau|Justine Triet|Céline Sciamma|Claire Denis
+3|Quel est le premier long métrage de François Truffaut, sorti en 1959 ?|Les Quatre Cents Coups|Jules et Jim|À bout de souffle|Le Dernier Métro
+3|Qui jouait Emma Peel dans « Chapeau melon et bottes de cuir » ?|Diana Rigg|Joanna Lumley|Honor Blackman|Linda Thorson
+3|Dans « Shining », comment s’appelle l’hôtel ?|L’Overlook|Le Bates|Le Grand Budapest|Le Dolphin
+3|Quel acteur a reçu l’Oscar après sa mort pour son rôle du Joker ?|Heath Ledger|Joaquin Phoenix|Jack Nicholson|Jared Leto
+3|Qui a écrit les dialogues des « Tontons flingueurs » ?|Michel Audiard|Jacques Prévert|Bertrand Blier|Francis Veber

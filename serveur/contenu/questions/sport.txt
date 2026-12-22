@@ -1,0 +1,49 @@
+1|Avec quoi frappe-t-on la balle au tennis ?|Une raquette|Une batte|Une crosse|Un club
+1|Combien de joueurs une équipe de basket aligne-t-elle sur le terrain ?|5|6|7|11
+1|Dans quel sport peut-on gagner par K.-O. ?|La boxe|La natation|Le golf|L’escrime
+1|Quelle pièce doit-on mettre en échec et mat ?|Le roi|La dame|Le fou|La tour
+1|Quel sport pratique Kylian Mbappé ?|Le football|Le handball|Le rugby|Le tennis
+1|Combien de roues a un vélo de course ?|2|3|4|1
+1|De quelle couleur est la médaille du vainqueur aux Jeux olympiques ?|Or|Argent|Bronze|Platine
+1|Quel jeu de société oppose des pions noirs et blancs sur 64 cases, avec des tours et des fous ?|Les échecs|Les dames|Le go|Le backgammon
+1|Quel objet lance-t-on à la pétanque ?|Une boule|Un disque|Un javelot|Un palet
+1|Combien de faces a un dé classique ?|6|4|8|12
+2|Combien de joueurs compte une équipe de rugby à XV sur le terrain ?|15|13|11|7
+2|Combien de joueurs compte une équipe de handball sur le terrain, gardien compris ?|7|6|5|9
+2|Combien de joueurs compte une équipe de volley-ball sur le terrain ?|6|5|7|8
+2|Contre quel pays la France a-t-elle gagné la finale de la Coupe du monde 2018 ?|La Croatie|L’Argentine|La Belgique|L’Allemagne
+2|Quel pays a remporté la Coupe du monde de football 2022 ?|L’Argentine|La France|Le Brésil|La Croatie
+2|Quel pays a remporté le plus de Coupes du monde de football masculines ?|Le Brésil|L’Allemagne|L’Italie|L’Argentine
+2|Quel joueur a donné un coup de tête en finale de la Coupe du monde 2006 ?|Zinédine Zidane|Thierry Henry|Marco Materazzi|Franck Ribéry
+2|Quel nageur français a gagné quatre médailles d’or aux JO de Paris 2024 ?|Léon Marchand|Florent Manaudou|Yannick Agnel|Alain Bernard
+2|Quel frère est le partenaire de jeu de Félix Lebrun au tennis de table ?|Alexis|Antoine|Simon|Thomas
+2|Sur quelle surface se joue Roland-Garros ?|La terre battue|Le gazon|Le dur|Le synthétique
+2|Sur quelle surface se joue Wimbledon ?|Le gazon|La terre battue|Le dur|La moquette
+2|Combien vaut un panier réussi derrière la ligne, au basket ?|3 points|2 points|1 point|4 points
+2|Dans quel sport s’est illustré Michael Jordan ?|Le basket|Le football américain|La boxe|L’athlétisme
+2|Dans quel sport s’est illustré Tiger Woods ?|Le golf|Le base-ball|Le tennis|Le polo
+2|Quel pilote allemand a remporté sept titres mondiaux de Formule 1 ?|Michael Schumacher|Sebastian Vettel|Nico Rosberg|Mick Schumacher
+2|Quel maillot porte le meilleur grimpeur du Tour de France ?|Le maillot à pois|Le maillot vert|Le maillot blanc|Le maillot jaune
+2|Quel maillot récompense le classement par points du Tour de France ?|Le maillot vert|Le maillot à pois|Le maillot blanc|Le maillot rouge
+2|Sur quelle avenue arrive traditionnellement le Tour de France ?|Les Champs-Élysées|La Canebière|L’avenue Foch|La promenade des Anglais
+2|Dans quel sport fait-on une mêlée ?|Le rugby|Le hockey|Le water-polo|Le judo
+2|De quelle couleur est la ceinture au-dessus de la marron, au judo ?|Noire|Bleue|Rouge|Blanche
+2|Quel jeu de cartes se joue avec des atouts, un 21 et une excuse ?|Le tarot|La belote|Le bridge|Le poker
+2|Quelle est la meilleure main au poker ?|La quinte flush royale|Le carré d’as|Le full|La couleur
+2|Quel jeu consiste à retirer des blocs d’une tour sans la faire tomber ?|Jenga|Mikado|Puissance 4|Kapla
+3|Combien de points marque-t-on pour une transformation au rugby ?|2|3|5|1
+3|Quelle ville a accueilli les premiers Jeux olympiques d’hiver, en 1924 ?|Chamonix|Saint-Moritz|Grenoble|Innsbruck
+3|Quelle ville française a accueilli les Jeux d’hiver de 1968 ?|Grenoble|Chamonix|Albertville|Val-d’Isère
+3|Quel skieur français a gagné trois médailles d’or à Grenoble en 1968 ?|Jean-Claude Killy|Luc Alphand|Jean-Luc Crétier|Edgar Grospiron
+3|Quel cycliste belge était surnommé « le Cannibale » ?|Eddy Merckx|Bernard Hinault|Jacques Anquetil|Remco Evenepoel
+3|Qui est le dernier Français à avoir gagné le Tour de France masculin, en 1985 ?|Bernard Hinault|Laurent Fignon|Raymond Poulidor|Thomas Voeckler
+3|Quel Français a gagné Roland-Garros en 1983 ?|Yannick Noah|Henri Leconte|Guy Forget|Jo-Wilfried Tsonga
+3|Quelle joueuse française a gagné Wimbledon en 2013 ?|Marion Bartoli|Amélie Mauresmo|Mary Pierce|Caroline Garcia
+3|Quel boxeur s’appelait Cassius Clay à sa naissance ?|Mohamed Ali|Mike Tyson|Joe Frazier|George Foreman
+3|Quelle gymnaste a obtenu la première note de 10 aux JO, en 1976 ?|Nadia Comaneci|Simone Biles|Olga Korbut|Larissa Latynina
+3|Combien de trous compte un parcours de golf classique ?|18|9|12|24
+3|Comment appelle-t-on un coup sous le par au golf ?|Un birdie|Un bogey|Un eagle|Un albatros
+3|Combien de manches compte un match de base-ball classique ?|9|7|5|12
+3|Comment appelle-t-on trois buts marqués par le même joueur ?|Un coup du chapeau|Un grand chelem|Un doublé|Un brelan
+3|Dans quel pays le sumo est-il un sport national de tradition ?|Le Japon|La Corée du Sud|La Mongolie|La Chine
+3|Sur combien d’épreuves se dispute un décathlon ?|10|7|5|12

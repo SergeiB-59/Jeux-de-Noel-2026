@@ -1,0 +1,43 @@
+1|Quel roi du Royaume-Uni a été couronné en 2023 ?|Charles III|William V|George VI|Édouard VIII
+1|Quel comique a fondé les Restos du Cœur ?|Coluche|Thierry Le Luron|Pierre Desproges|Raymond Devos
+1|Quel chanteur était surnommé « le roi de la pop » ?|Michael Jackson|Elvis Presley|Prince|Elton John
+1|Quel footballeur portugais est surnommé CR7 ?|Cristiano Ronaldo|Luís Figo|Pepe|João Félix
+1|Quel physicien tire la langue sur une photo célèbre ?|Albert Einstein|Isaac Newton|Stephen Hawking|Nikola Tesla
+1|Quelle reine a régné sur le Royaume-Uni de 1952 à 2022 ?|Elizabeth II|Victoria|Margaret|Mary
+1|Quel acteur muet portait un chapeau melon et une canne ?|Charlie Chaplin|Buster Keaton|Harold Lloyd|Max Linder
+1|Quel créateur a imaginé Mickey ?|Walt Disney|Tex Avery|Steve Jobs|Stan Lee
+2|Quel commandant au bonnet rouge explorait les mers sur la Calypso ?|Jacques-Yves Cousteau|Éric Tabarly|Alain Bombard|Paul-Émile Victor
+2|Quel navigateur breton possédait les « Pen Duick » ?|Éric Tabarly|Olivier de Kersauson|Alain Colas|Loïck Peyron
+2|Qui a dit « I have a dream » ?|Martin Luther King|Malcolm X|Barack Obama|Nelson Mandela
+2|Quel dirigeant indien prônait la non-violence ?|Gandhi|Nehru|Indira Gandhi|Tagore
+2|Quelle religieuse de Calcutta a reçu le prix Nobel de la paix en 1979 ?|Mère Teresa|Sœur Emmanuelle|Bernadette Soubirous|Edith Stein
+2|Quel prêtre a lancé un appel célèbre pour les sans-abri à l’hiver 1954 ?|L’abbé Pierre|Le père Fouras|Don Camillo|Guy Gilbert
+2|Quelle ministre a porté la loi sur l’IVG en 1975 ?|Simone Veil|Simone de Beauvoir|Édith Cresson|Françoise Giroud
+2|Quel avocat a porté l’abolition de la peine de mort en France ?|Robert Badinter|Gisèle Halimi|Jacques Vergès|Éric Dupond-Moretti
+2|Qui était la première femme Premier ministre en France ?|Édith Cresson|Élisabeth Borne|Simone Veil|Ségolène Royal
+2|Qui fut surnommée « la Dame de fer » ?|Margaret Thatcher|Angela Merkel|Golda Meir|Indira Gandhi
+2|Quel mime français portait un costume rayé et une fleur au chapeau ?|Le mime Marceau|Jacques Tati|Bourvil|Fernandel
+2|Quelle actrice s’appelait Norma Jeane ?|Marilyn Monroe|Audrey Hepburn|Grace Kelly|Rita Hayworth
+2|Quelle actrice est devenue princesse de Monaco ?|Grace Kelly|Romy Schneider|Brigitte Bardot|Audrey Hepburn
+2|Quel acteur français, voix de « Paroles, paroles », est mort en août 2024 ?|Alain Delon|Jean-Paul Belmondo|Philippe Noiret|Yves Montand
+2|Quelle chanteuse chantait « Paroles, paroles » avec lui ?|Dalida|Mireille Mathieu|Nana Mouskouri|Sheila
+2|Quel spationaute français a tweeté depuis la Station spatiale en 2016-2017 ?|Thomas Pesquet|Jean-Loup Chrétien|Patrick Baudry|Michel Tognini
+2|Qui fut le premier Français dans l’espace ?|Jean-Loup Chrétien|Thomas Pesquet|Patrick Baudry|Claudie Haigneré
+2|Qui fut la première Française dans l’espace ?|Claudie Haigneré|Valentina Terechkova|Sophie Adenot|Catherine Destivelle
+2|Quel milliardaire dirige Tesla et SpaceX ?|Elon Musk|Jeff Bezos|Richard Branson|Bill Gates
+2|Quel pape argentin a été élu en 2013 ?|François|Benoît XVI|Jean-Paul II|Léon XIV
+2|De quel pays venait Jean-Paul II ?|La Pologne|L’Italie|L’Allemagne|L’Autriche
+3|Quel était le vrai nom de Coluche ?|Michel Colucci|Claude Colucci|Michel Galabru|Jean Coluccini
+3|Quel était le vrai nom de Johnny Hallyday ?|Jean-Philippe Smet|Claude Moine|Hervé Forneri|Jean-Philippe Dupont
+3|Quel était le vrai nom d’Eddy Mitchell ?|Claude Moine|Jean-Philippe Smet|Hervé Forneri|Richard Btesh
+3|Quel était le vrai nom d’Édith Piaf ?|Édith Gassion|Édith Dufour|Louise Gassion|Émilienne Piafat
+3|Quel était le prénom de naissance de Coco Chanel ?|Gabrielle|Colette|Corinne|Geneviève
+3|Quel nom de famille figurait sur l’acte de naissance de Marilyn Monroe ?|Mortenson|Hepburn|Crawford|Kelly
+3|Quelle danseuse américaine s’est illustrée à Paris avec une ceinture de bananes et repose au Panthéon ?|Joséphine Baker|Isadora Duncan|Mistinguett|Loïe Fuller
+3|Quelle aviatrice américaine a disparu dans le Pacifique en 1937 ?|Amelia Earhart|Bessie Coleman|Hélène Boucher|Amy Johnson
+3|Quelle exploratrice française a atteint Lhassa déguisée, en 1924 ?|Alexandra David-Néel|Ella Maillart|Isabelle Eberhardt|Jeanne Barret
+3|Quel alpiniste néo-zélandais a atteint l’Everest avec Tensing Norgay ?|Edmund Hillary|George Mallory|Reinhold Messner|Maurice Herzog
+3|Quel explorateur norvégien a atteint le pôle Sud le premier, en 1911 ?|Roald Amundsen|Robert Scott|Ernest Shackleton|Fridtjof Nansen
+3|Quel célèbre magicien s’appelait Erik Weisz ?|Houdini|Robert-Houdin|David Copperfield|Merlin
+3|Quelle espionne exotique fut fusillée à Vincennes en 1917 ?|Mata Hari|Joséphine Baker|Lola Montez|La Belle Otero
+3|Quel couple de gangsters fut abattu en Louisiane en 1934 ?|Bonnie et Clyde|Thelma et Louise|Bill et Hillary|John et Billie

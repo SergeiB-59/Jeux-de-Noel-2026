@@ -1,0 +1,48 @@
+1|Quel animal est Dumbo ?|Un éléphant|Une souris|Un ours|Un lion
+1|Que mange Popeye pour devenir fort ?|Des épinards|Des carottes|De la potion|Des bananes
+1|Quelle fée accompagne Peter Pan ?|Clochette|Carabosse|Mélusine|Morgane
+1|Que doit faire le prince pour réveiller la Belle au bois dormant ?|L’embrasser|Chanter|Lui offrir une rose|Sonner une cloche
+1|De quelle couleur est la cape du petit Chaperon de l’histoire ?|Rouge|Verte|Bleue|Jaune
+1|Combien y a-t-il de petits cochons dans le conte ?|3|2|4|7
+1|Quel animal est Simba ?|Un lion|Un tigre|Un singe|Un phacochère
+1|Quel est le métier de Sam dans « Sam le pompier » ?|Pompier|Policier|Docteur|Facteur
+1|Dans « La Pat’ Patrouille », quels animaux sont les héros ?|Des chiens|Des chats|Des lapins|Des ours
+1|Quel animal est Babar ?|Un éléphant|Un hippopotame|Un ours|Un rhinocéros
+1|Quel fruit empoisonné croque Blanche-Neige ?|Une pomme|Une poire|Une cerise|Une prune
+1|Qui est le meilleur ami de Bob l’éponge ?|Patrick|Carlo|Monsieur Krabs|Plankton
+2|Comment s’appelle le barde du village d’Astérix ?|Assurancetourix|Panoramix|Agecanonix|Cétautomatix
+2|Qui prépare la potion magique ?|Panoramix|Abraracourcix|Assurancetourix|Ordralfabétix
+2|Qui est le méchant sorcier ennemi des Schtroumpfs ?|Gargamel|Azraël|Jafar|Maléfique
+2|Comment s’appelle le chat de Gargamel ?|Azraël|Lucifer|Figaro|Grosminet
+2|Quel est le nom du chien de Tintin ?|Milou|Idéfix|Rantanplan|Bill
+2|Comment s’appelle le maître de Bill, dans la bande dessinée de Roba ?|Boule|Titeuf|Cédric|Spirou
+2|Quel est le nom du cheval de Lucky Luke ?|Jolly Jumper|Petit Tonnerre|Pégase|Silver
+2|Dans « Toy Story », à quel enfant appartiennent d’abord les jouets ?|Andy|Sid|Bonnie|Kevin
+2|Dans « Monstres et Cie », comment Sulli et Bob surnomment-ils la petite fille ?|Bouh|Coco|Lilo|Zoé
+2|Quel personnage de « La Reine des neiges » chante « Libérée, délivrée » ?|Elsa|Anna|Olaf|Kristoff
+2|Dans « Le Roi Lion », qui sont les amis de Simba ?|Timon et Pumbaa|Baloo et Bagheera|Lumière et Big Ben|Mushu et Cri-Kee
+2|Comment s’appelle l’ours du « Livre de la jungle » ?|Baloo|Winnie|Petit Ours Brun|Paddington
+2|Qui est la grande rivale de Blanche-Neige ?|La Reine|Ursula|Cruella|Lady Trémaine
+2|Quelle sorcière des mers prend la voix d’Ariel ?|Ursula|Maléfique|Mim|Yzma
+2|Dans « Là-haut », avec quoi la maison s’envole-t-elle ?|Des ballons|Une fusée|Des oiseaux|Un cerf-volant
+2|Dans « Coco », pendant quelle fête se déroule l’histoire ?|Le Jour des morts|Noël|Carnaval|Pâques
+2|Dans « Harry Potter », quel sport se joue sur un balai ?|Le Quidditch|Le Bavboules|Le Croquet|Le Ballon volant
+2|Comment s’appelle la chouette de Harry Potter ?|Hedwige|Errol|Coquecigrue|Croûtard
+2|De quel pays vient le personnage de Totoro ?|Le Japon|La Corée|La Chine|Le Viêt Nam
+2|Dans « Dragon Ball », combien faut-il de boules de cristal pour appeler le dragon ?|7|5|4|9
+2|Quel pirate veut devenir le roi des pirates avec un chapeau de paille ?|Luffy|Zoro|Sanji|Ace
+3|Quel est le premier long métrage d’animation de Disney, en 1937 ?|Blanche-Neige et les Sept Nains|Pinocchio|Fantasia|Bambi
+3|Quel est le premier long métrage de Pixar, sorti en 1995 ?|Toy Story|1001 pattes|Monstres et Cie|Le Monde de Nemo
+3|Qui a créé les Moomins ?|Tove Jansson|Astrid Lindgren|Selma Lagerlöf|Beatrix Potter
+3|Quelle romancière suédoise a créé Fifi Brindacier ?|Astrid Lindgren|Tove Jansson|Selma Lagerlöf|Enid Blyton
+3|Qui a dessiné Tintin ?|Hergé|Franquin|Morris|Peyo
+3|Qui a dessiné les Schtroumpfs ?|Peyo|Hergé|Franquin|Roba
+3|Qui a dessiné Gaston Lagaffe ?|Franquin|Uderzo|Morris|Peyo
+3|Qui a scénarisé les premiers albums d’Astérix ?|René Goscinny|Albert Uderzo|Jean-Michel Charlier|Greg
+3|Quel réalisateur a signé « Le Voyage de Chihiro » ?|Hayao Miyazaki|Isao Takahata|Mamoru Hosoda|Satoshi Kon
+2|Quel métier exerce Mary Poppins ?|Gouvernante|Institutrice|Magicienne de cirque|Couturière
+3|Dans « Le Petit Prince », quel animal demande à être apprivoisé ?|Le renard|Le mouton|Le serpent|L’éléphant
+3|Dans « Pinocchio », comment s’appelle le vieux sculpteur ?|Geppetto|Stromboli|Figaro|Mangefeu
+3|Qui a écrit « Charlie et la chocolaterie » ?|Roald Dahl|J. K. Rowling|Lewis Carroll|C. S. Lewis
+3|Dans quel pays est né le bonhomme Lego ?|Le Danemark|La Suède|L’Allemagne|Les Pays-Bas
+3|Qui a créé la série animée « Il était une fois… l’Homme » ?|Albert Barillé|Jean Chalopin|René Laloux|Paul Grimault

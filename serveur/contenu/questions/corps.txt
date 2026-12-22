@@ -1,0 +1,44 @@
+1|Combien de doigts avons-nous aux deux mains ?|10|8|12|20
+1|Avec quel organe sent-on les odeurs ?|Le nez|La langue|Les oreilles|La peau
+1|Quel organe nous permet de réfléchir ?|Le cerveau|Le foie|L’estomac|Le cœur
+1|Quel médecin soigne les dents ?|Le dentiste|Le cardiologue|L’ophtalmologue|Le pédiatre
+1|Quel médecin soigne les enfants ?|Le pédiatre|Le gériatre|Le vétérinaire|Le podologue
+1|Combien de dents de lait a un enfant ?|20|32|28|24
+1|Quelle partie du corps protège le casque de vélo ?|La tête|Les genoux|Le dos|Les mains
+1|Quel numéro appelle-t-on pour le SAMU en France ?|15|17|18|12
+2|Quel est le plus grand organe du corps humain ?|La peau|Le foie|Les poumons|L’intestin
+2|Combien de dents a en général un adulte, dents de sagesse comprises ?|32|28|30|36
+2|Quel os protège le cerveau ?|Le crâne|Le sternum|L’omoplate|Le bassin
+2|Comment s’appelle l’os plat du genou ?|La rotule|Le péroné|Le radius|La clavicule
+2|Quel organe filtre le sang et fabrique l’urine ?|Les reins|Le foie|Le pancréas|La vésicule
+2|Combien de litres de sang a environ un adulte ?|5 litres|2 litres|10 litres|15 litres
+2|Quelle est la température normale du corps, environ ?|37 °C|35 °C|39 °C|33 °C
+2|Quel nerf douloureux descend dans la jambe ?|Le nerf sciatique|Le nerf optique|Le nerf facial|Le nerf radial
+2|Quelles cellules transportent l’oxygène dans le sang ?|Les globules rouges|Les globules blancs|Les plaquettes|Les neurones
+2|Quelles cellules nous défendent contre les microbes ?|Les globules blancs|Les globules rouges|Les plaquettes|Les neurones
+2|Quelle vitamine trouve-t-on beaucoup dans les agrumes ?|La vitamine C|La vitamine D|La vitamine B12|La vitamine K
+2|Quelle maladie était fréquente chez les marins privés de fruits ?|Le scorbut|Le paludisme|La tuberculose|La goutte
+2|Quel insecte transmet le paludisme ?|Le moustique|La mouche tsé-tsé|La puce|La tique
+2|Quel médecin soigne la peau ?|Le dermatologue|Le neurologue|Le rhumatologue|L’urologue
+2|Quel médecin soigne le cœur ?|Le cardiologue|Le pneumologue|L’oncologue|L’ORL
+2|Quelle est la durée d’une grossesse humaine, environ ?|9 mois|7 mois|10 mois et demi|12 mois
+2|Quel muscle sépare le thorax de l’abdomen et provoque le hoquet ?|Le diaphragme|Le biceps|Le deltoïde|Le psoas
+2|Où se trouve le tympan ?|Dans l’oreille|Dans l’œil|Dans la gorge|Dans le nez
+2|Où se trouve la rétine ?|Dans l’œil|Dans l’oreille|Dans le cerveau|Dans la peau
+3|Quel est l’os de la mâchoire inférieure ?|La mandibule|Le maxillaire|L’ethmoïde|Le vomer
+3|Combien de vertèbres cervicales possède l’être humain ?|7|5|12|9
+3|Combien de paires de côtes possède en général l’être humain ?|12|10|14|8
+3|De quoi est faite la pomme d’Adam ?|De cartilage|D’os|De graisse|De muscle
+3|Quel est le muscle le plus volumineux du corps ?|Le grand fessier|Le biceps|Le quadriceps|Le grand dorsal
+3|Quelle glande en forme de papillon se trouve dans le cou ?|La thyroïde|L’hypophyse|Le thymus|La surrénale
+3|Quelle hormone est liée au sommeil ?|La mélatonine|L’adrénaline|L’insuline|La testostérone
+3|Quel pigment colore la peau ?|La mélanine|La kératine|La carotène|L’hémoglobine
+3|De quelle protéine sont faits les cheveux et les ongles ?|La kératine|Le collagène|L’élastine|La myosine
+3|Quel médecin grec est considéré comme le père de la médecine ?|Hippocrate|Galien|Aristote|Esculape
+3|Quel chirurgien a réalisé la première greffe du cœur, en 1967 ?|Christiaan Barnard|Alexis Carrel|Christian Cabrol|René Favaloro
+3|Qui a mis au point la vaccination contre la variole en 1796 ?|Edward Jenner|Louis Pasteur|Robert Koch|Joseph Lister
+3|Qui a découvert les rayons X ?|Wilhelm Röntgen|Marie Curie|Henri Becquerel|Ernest Rutherford
+3|Comment appelle-t-on l’incapacité à reconnaître les visages ?|La prosopagnosie|La dyslexie|L’aphasie|L’amnésie
+3|Quel trouble de la vision empêche de distinguer certaines couleurs ?|Le daltonisme|La myopie|L’astigmatisme|La presbytie
+3|Comment appelle-t-on la difficulté à voir de loin ?|La myopie|L’hypermétropie|La presbytie|Le strabisme
+3|Quel est le nom savant du gros orteil ?|L’hallux|Le pollex|Le calcanéus|L’astragale

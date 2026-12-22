@@ -1,0 +1,50 @@
+1|Combien de planètes compte le système solaire ?|8|7|9|10
+1|Quel astre éclaire la Terre le jour ?|Le Soleil|La Lune|Vénus|L’étoile Polaire
+1|En quoi l’eau se transforme-t-elle quand elle gèle ?|En glace|En vapeur|En sel|En brume
+1|Quel gaz respirons-nous pour vivre ?|L’oxygène|L’hélium|Le méthane|Le néon
+1|Combien de pattes a un insecte ?|6|4|8|10
+1|Quelle planète est surnommée « la planète rouge » ?|Mars|Vénus|Jupiter|Saturne
+1|Combien de côtés a un hexagone ?|6|5|7|8
+1|Quel instrument sert à observer les étoiles ?|Le télescope|Le microscope|Le périscope|Le stéthoscope
+1|Combien font 7 fois 8 ?|56|54|63|48
+1|Combien y a-t-il de centimètres dans un mètre ?|100|10|1 000|60
+2|Quelle est la plus grande planète du système solaire ?|Jupiter|Saturne|Neptune|La Terre
+2|Quel est le symbole chimique du fer ?|Fe|Fr|F|Ir
+2|Quelle est la formule chimique de l’eau ?|H₂O|CO₂|O₂|NaCl
+2|Quel scientifique aurait compris la gravité en voyant tomber une pomme ?|Isaac Newton|Galilée|Albert Einstein|Nicolas Copernic
+2|Qui a proposé la théorie de l’évolution par la sélection naturelle ?|Charles Darwin|Gregor Mendel|Louis Pasteur|Carl von Linné
+2|Quel savant français a mis au point le vaccin contre la rage ?|Louis Pasteur|Claude Bernard|Marie Curie|Antoine Lavoisier
+2|Quelle est l’unité de mesure de la tension électrique ?|Le volt|L’ampère|Le watt|L’ohm
+2|Quel métal est liquide à température ambiante ?|Le mercure|Le plomb|L’étain|Le zinc
+2|Quel gaz est le plus présent dans l’air ?|L’azote|L’oxygène|Le dioxyde de carbone|L’argon
+2|Quelle est la valeur approchée de pi ?|3,14|2,72|1,62|3,41
+2|Combien de chromosomes possède en général une cellule humaine ?|46|23|48|44
+2|Quel organe produit l’insuline ?|Le pancréas|Le foie|Les reins|La rate
+2|Quel est le plus long os du corps humain ?|Le fémur|Le tibia|L’humérus|La colonne vertébrale
+2|Où se trouve le plus petit os du corps humain ?|Dans l’oreille|Dans la main|Dans le nez|Dans le pied|C’est l’étrier, d’environ 3 millimètres.
+2|Comment appelle-t-on un angle de 90 degrés ?|Un angle droit|Un angle aigu|Un angle obtus|Un angle plat
+2|Qui fut le premier homme dans l’espace ?|Youri Gagarine|Neil Armstrong|Buzz Aldrin|Alan Shepard
+2|Qui fut le premier homme à marcher sur la Lune ?|Neil Armstrong|Buzz Aldrin|Michael Collins|John Glenn
+2|Quelle galaxie abrite notre système solaire ?|La Voie lactée|Andromède|Le Triangle|Le Sombrero
+2|Quel est le nom du premier satellite artificiel, lancé en 1957 ?|Spoutnik 1|Explorer 1|Apollo 1|Hubble
+2|Quel phénomène décompose la lumière du Soleil en couleurs dans le ciel ?|L’arc-en-ciel|L’éclipse|L’aurore boréale|Le mirage
+2|Quelle échelle évalue la force d’un séisme ?|L’échelle de Richter|L’échelle de Beaufort|L’échelle de Mohs|L’échelle de Kelvin
+2|Quelle matière forme la mine d’un crayon à papier ?|Du graphite|Du plomb|Du charbon de bois|De l’ardoise
+3|Quel est l’élément chimique le plus abondant de l’Univers ?|L’hydrogène|L’hélium|L’oxygène|Le carbone
+3|Quel est le numéro atomique du carbone ?|6|8|12|14
+3|Quel est le symbole chimique du potassium ?|K|P|Po|Pt
+3|Quel est le symbole chimique du sodium ?|Na|S|So|Sn
+3|Quelle est la température du zéro absolu, environ ?|−273 °C|−100 °C|−459 °C|−196 °C
+3|Quelle planète tourne presque couchée sur le côté ?|Uranus|Neptune|Mercure|Vénus
+3|Quelle est la plus grande lune de Saturne ?|Titan|Europe|Ganymède|Triton
+3|Quelle est la plus grande lune du système solaire ?|Ganymède|Titan|La Lune|Callisto
+3|Quel minéral est au sommet de l’échelle de dureté de Mohs ?|Le diamant|Le quartz|Le corindon|La topaze
+3|Qui a établi la classification périodique des éléments en 1869 ?|Mendeleïev|Lavoisier|Bohr|Rutherford
+3|Quel astronome a placé le Soleil au centre du système dans un ouvrage paru en 1543 ?|Copernic|Kepler|Ptolémée|Tycho Brahe
+3|Que mesure-t-on en becquerels ?|La radioactivité|La pression|La fréquence|La luminosité
+3|Quelle vitamine le corps fabrique-t-il grâce au soleil ?|La vitamine D|La vitamine C|La vitamine A|La vitamine K
+3|Quel est le groupe sanguin donneur universel de globules rouges ?|O négatif|AB positif|A positif|B négatif
+3|Quel est le plus petit nombre premier ?|2|1|3|0
+3|Comment appelle-t-on un polygone à douze côtés ?|Un dodécagone|Un décagone|Un hendécagone|Un icosagone
+3|Quelle particule porte une charge électrique négative ?|L’électron|Le proton|Le neutron|Le photon
+3|Dans quelle partie de la cellule se trouve l’essentiel de l’ADN ?|Le noyau|La membrane|Les ribosomes|Le cytoplasme

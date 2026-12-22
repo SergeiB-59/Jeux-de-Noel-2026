@@ -1,0 +1,48 @@
+1|Que signifie l’anglais « mouse », accessoire d’ordinateur ?|Souris|Clavier|Écran|Tapis
+1|Quel fruit figure sur le logo d’Apple ?|Une pomme|Une poire|Une cerise|Une orange
+1|Quel engin volant décolle à la verticale grâce à un rotor ?|L’hélicoptère|Le planeur|La montgolfière|L’avion de ligne
+1|Quel moteur de recherche est le plus utilisé au monde ?|Google|Bing|Yahoo|Qwant
+1|Avec quel réseau social partage-t-on surtout de courtes vidéos verticales, né en Chine ?|TikTok|LinkedIn|Pinterest|Reddit
+1|Quel train français roule à grande vitesse ?|Le TGV|Le RER|Le TER|Le tramway
+1|Que lit-on avec l’appareil photo pour rejoindre ce jeu ?|Un QR code|Un code Morse|Un code postal|Une empreinte
+1|Quel objet donne le nord ?|La boussole|Le baromètre|Le sablier|Le compas
+2|Qui a cofondé Microsoft ?|Bill Gates|Steve Jobs|Jeff Bezos|Larry Page
+2|Qui a cofondé Apple avec Steve Wozniak ?|Steve Jobs|Bill Gates|Tim Cook|Elon Musk
+2|Qui a fondé Amazon ?|Jeff Bezos|Elon Musk|Mark Zuckerberg|Larry Ellison
+2|Qui a créé Facebook ?|Mark Zuckerberg|Jack Dorsey|Evan Spiegel|Kevin Systrom
+2|Quels frères ont réalisé la première projection publique payante de cinéma ?|Les frères Lumière|Les frères Wright|Les frères Montgolfier|Les frères Pathé
+2|Quels frères ont réussi le premier vol motorisé contrôlé, en 1903 ?|Les frères Wright|Les frères Montgolfier|Les frères Lumière|Les frères Farman
+2|Quels frères ont inventé le ballon à air chaud ?|Les frères Montgolfier|Les frères Wright|Les frères Lumière|Les frères Michelin
+2|À qui attribue-t-on l’imprimerie à caractères mobiles en Europe ?|Gutenberg|Galilée|Érasme|Diderot
+2|Quel inventeur américain a commercialisé l’ampoule à incandescence ?|Thomas Edison|Nikola Tesla|Benjamin Franklin|Samuel Morse
+2|Qui a obtenu en 1876 le brevet du téléphone ?|Alexander Graham Bell|Guglielmo Marconi|Thomas Edison|Samuel Morse
+2|Que signifie le « K » de « 4K » ?|Mille|Kilo-octet|Qualité|Kelvin
+2|Quelle entreprise a créé le système Android d’aujourd’hui ?|Google|Apple|Samsung|Nokia
+2|Quel avion supersonique franco-britannique reliait Paris à New York ?|Le Concorde|L’Airbus A380|La Caravelle|Le Mirage
+2|Dans quelle ville était assemblé l’Airbus A380 ?|Toulouse|Hambourg|Nantes|Séville
+2|Quel tunnel ferroviaire relie la France et l’Angleterre ?|Le tunnel sous la Manche|Le tunnel du Fréjus|Le Gothard|Le tunnel du Mont-Blanc
+2|Combien de bits compte un octet ?|8|4|10|16
+2|Quel appareil enregistre les données d’un vol ?|La boîte noire|Le radar|Le transpondeur|L’altimètre|Elle est en réalité orange vif, pour être retrouvée facilement.
+2|Quelle énergie utilise une éolienne ?|Le vent|Le soleil|L’eau|La chaleur du sol
+2|Que mesure un baromètre ?|La pression|La température|L’humidité|La vitesse
+2|Quel code utilise des points et des traits ?|Le morse|Le braille|Le binaire|Le César
+2|Quel inventeur aveugle a créé une écriture en relief ?|Louis Braille|Valentin Haüy|Samuel Morse|Louis Daguerre
+2|Quel préfet a donné son nom à la poubelle ?|Eugène Poubelle|Jean Poubelle|Louis Lépine|Georges Haussmann
+2|Quel métal rend l’acier inoxydable ?|Le chrome|Le plomb|L’étain|Le cuivre
+3|Quel est le numéro de la norme technique du Wi-Fi ?|802.11|1080|5.0|3310
+3|Qui a inventé le World Wide Web, au CERN ?|Tim Berners-Lee|Vint Cerf|Robert Cailliau seul|Alan Turing
+3|Quel mathématicien a aidé à percer le code Enigma ?|Alan Turing|John von Neumann|Kurt Gödel|Claude Shannon
+3|Quelle comtesse est considérée comme la première programmeuse ?|Ada Lovelace|Grace Hopper|Marie Curie|Hedy Lamarr
+3|Quelle actrice a coinventé un système de transmission à étalement de spectre ?|Hedy Lamarr|Ingrid Bergman|Greta Garbo|Marlene Dietrich
+3|Que signifie le sigle « USB » ?|Universal Serial Bus|United System Board|Ultra Speed Base|User Storage Box
+3|Que signifie le sigle « PDF » ?|Portable Document Format|Printed Data File|Public Digital Form|Page Design File
+3|Que signifie « HTTP », début des adresses web ?|HyperText Transfer Protocol|High Text Transport Page|Home Tool Transfer Process|Hyperlink Total Path
+3|Quel Français a réalisé la plus ancienne photographie conservée ?|Nicéphore Niépce|Louis Daguerre|Nadar|Étienne-Jules Marey
+3|Quel ingénieur français a construit le « fardier à vapeur » en 1769 ?|Joseph Cugnot|Denis Papin|Clément Ader|Marc Seguin
+3|Quel Français a fait décoller l’« Éole » en 1890 ?|Clément Ader|Louis Blériot|Roland Garros|Henri Farman
+3|Qui a traversé la Manche en avion le premier, en 1909 ?|Louis Blériot|Clément Ader|Charles Lindbergh|Jean Mermoz
+3|Qui a réalisé la première traversée de l’Atlantique en solitaire et sans escale en avion ?|Charles Lindbergh|Amelia Earhart|Jean Mermoz|Antoine de Saint-Exupéry
+3|Quel était le nom de l’avion de Lindbergh ?|Spirit of St. Louis|Oiseau blanc|Flyer|Enola Gay
+3|Comment s’appelait la première brebis clonée, en 1996 ?|Dolly|Molly|Polly|Betsy
+3|Quel rover de la NASA s’est posé sur Mars en février 2021 ?|Perseverance|Curiosity|Opportunity|Spirit
+3|Comment s’appelle le télescope spatial lancé à Noël 2021 ?|James-Webb|Hubble|Euclid|Kepler|Il a décollé de Kourou le 25 décembre 2021.

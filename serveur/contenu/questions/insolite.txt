@@ -1,0 +1,42 @@
+1|Quel jour fait-on des farces avec des poissons en papier ?|Le 1er avril|Le 1er mai|Le 14 février|Le 31 octobre
+1|Quelle fête célèbre-t-on le 31 octobre avec des citrouilles ?|Halloween|La Saint-Valentin|Pâques|Mardi gras
+1|Que fait-on sauter à la Chandeleur ?|Des crêpes|Des moutons|Des bouchons|Des gaufres
+1|Combien de feuilles a un trèfle porte-bonheur ?|4|3|5|2
+1|Quel animal noir porte malheur, selon la superstition ?|Le chat|Le chien|Le cheval|La poule
+1|Quel objet, s’il se casse, apporterait sept ans de malheur ?|Un miroir|Une assiette|Une montre|Un verre
+1|Quel fruit tient-on à l’oreille comme un téléphone ?|Une banane|Un ananas|Une fraise|Un kiwi
+1|Combien de temps dure un tour complet de la grande aiguille d’une horloge ?|Une heure|Une minute|Douze heures|Une journée
+2|Quelle est la seule lettre qui n’apparaît dans aucun nom d’État américain ?|Q|X|Z|J
+2|Quel aliment, bien fermé, ne se périme presque jamais ?|Le miel|Le lait|Le beurre|Le pain
+2|Quel fruit flotte sur l’eau parce qu’il contient beaucoup d’air ?|La pomme|La mangue|Le raisin|La cerise
+2|Botaniquement, qu’est-ce que la tomate ?|Un fruit|Une racine|Une fleur|Un tubercule
+2|Botaniquement, laquelle est une baie ?|La banane|La fraise|La framboise|La mûre
+2|Combien de temps a duré la guerre anglo-zanzibarite de 1896, la plus courte de l’histoire ?|Moins d’une heure|Un jour|Une semaine|Un mois
+2|Quel pays a un drapeau qui n’est ni carré ni rectangulaire ?|Le Népal|La Suisse|Le Bhoutan|Le Qatar
+2|Quels pays ont un drapeau carré ?|La Suisse et le Vatican|Monaco et l’Indonésie|Le Népal et le Bhoutan|Malte et Chypre
+2|Quel animal a été élu maire honoraire de Talkeetna, en Alaska ?|Un chat|Un élan|Une chèvre|Un perroquet|Il s’appelait Stubbs.
+2|Quel doigt porte le plus souvent l’alliance en France ?|L’annulaire gauche|L’index gauche|L’annulaire droit|Le majeur gauche
+2|Que fait-on en Espagne aux douze coups de minuit, le 31 décembre ?|On mange douze raisins|On casse douze assiettes|On saute douze fois|On allume douze bougies
+2|Que lance-t-on à la Tomatina de Buñol ?|Des tomates|Des oranges|De la farine|Des œufs
+2|Que lance-t-on à la « bataille » du carnaval d’Ivrée, en Italie ?|Des oranges|Des tomates|Des citrons|Des confettis de sucre
+2|Quel réflexe ne peut-on pratiquement pas faire les yeux ouverts ?|Éternuer|Bâiller|Tousser|Rire
+2|Quel est le seul aliment que mange un bébé baleine ?|Du lait|Du plancton|Des poissons|Des algues
+2|Dans quel pays roule-t-on à gauche ?|Le Japon|L’Allemagne|La Corée du Sud|La Russie
+2|Qui a créé la poupée Barbie ?|Ruth Handler|Margarete Steiff|Coco Chanel|Mary Quant
+2|Quel est le nom de la peur de ne pas avoir son téléphone ?|La nomophobie|La téléphobie|La cybérophobie|La mobilophobie
+2|Combien de fois peut-on plier une feuille A4 ordinaire à la main, environ ?|7 fois|12 fois|15 fois|20 fois
+2|Quel jour de la semaine doit tomber le 13 pour inquiéter les superstitieux français ?|Un vendredi|Un mardi|Un lundi|Un dimanche
+2|En Espagne et en Grèce, quel jour est associé au 13 qui porte malheur ?|Le mardi|Le vendredi|Le lundi|Le samedi
+3|Quel est le point commun des prix Ig Nobel ?|Ils récompensent des recherches drôles|Ils sont en chocolat|Ils sont réservés aux enfants|Ils sont remis la nuit
+3|Quel fruit est interdit dans beaucoup d’hôtels d’Asie du Sud-Est à cause de son odeur ?|Le durian|Le litchi|La papaye|Le ramboutan
+2|Quel peintre a donné son nom à une Tortue Ninja, avec un bandeau rouge ?|Raphaël|Michel-Ange|Botticelli|Titien
+3|Dans quel pays Pâques est-elle associée aux romans policiers, le « Påskekrim » ?|La Norvège|Le Danemark|L’Islande|Les Pays-Bas
+3|Quel sport consiste à porter sa partenaire sur un parcours, né en Finlande ?|Le porter d’épouse|Le lancer de bottes|Le hockey sous-marin|Le chessboxing
+3|Que combine le chessboxing ?|Les échecs et la boxe|Le judo et la danse|La course et les dames|Le ski et le tir
+3|Quelle ville se trouve à la fois en Belgique et aux Pays-Bas, avec une frontière au milieu des maisons ?|Baerle|Maastricht|Gand|Breda
+3|Dans quel pays se trouve Llanfairpwllgwyngyll, au nom complet de 58 lettres ?|Le pays de Galles|L’Islande|La Finlande|L’Irlande
+3|Quelle île micronésienne utilisait de grosses pierres trouées comme monnaie ?|Yap|Guam|Nauru|Palau
+3|Sur des millions d’années, la rotation de la Terre…|Ralentit|Accélère fortement|S’inverse|Reste identique
+3|Quelle est la probabilité que deux personnes sur 23 partagent un anniversaire ?|Environ 50 %|Environ 6 %|Environ 25 %|Environ 90 %
+3|Quel objet a voyagé dans l’espace avec les astronautes de Gemini 3, caché dans une poche ?|Un sandwich|Une montre à coucou|Un harmonica|Un ballon|Un sandwich au corned-beef, glissé par John Young en 1965.
+3|Quelle est la particularité du sang de la limule ?|Il est bleu|Il est vert|Il est noir|Il est transparent

@@ -1,0 +1,49 @@
+1|Quel peintre a coupé une partie de son oreille ?|Vincent van Gogh|Pablo Picasso|Claude Monet|Paul Gauguin
+1|Quel tableau célèbre montre une femme au sourire mystérieux ?|La Joconde|La Liberté guidant le peuple|Guernica|Olympia
+1|Quelle couleur obtient-on en mélangeant du bleu et du jaune ?|Du vert|De l’orange|Du violet|Du marron
+1|Quelle couleur obtient-on en mélangeant du rouge et du jaune ?|De l’orange|Du vert|Du violet|Du rose
+1|Quelle couleur obtient-on en mélangeant du bleu et du rouge ?|Du violet|Du vert|De l’orange|Du gris
+1|Avec quoi un sculpteur sur marbre travaille-t-il ?|Un burin|Un pinceau|Un fusain|Une aiguille
+1|Quel peintre a réalisé une série de Nymphéas ?|Claude Monet|Edgar Degas|Auguste Renoir|Édouard Manet
+1|Comment appelle-t-on un tableau qu’un artiste fait de lui-même ?|Un autoportrait|Une nature morte|Une fresque|Une caricature
+2|Qui a peint « La Nuit étoilée » ?|Vincent van Gogh|Claude Monet|Edvard Munch|Paul Cézanne
+2|Qui a peint « Guernica » ?|Pablo Picasso|Salvador Dalí|Joan Miró|Georges Braque
+2|Qui a peint « Le Cri » ?|Edvard Munch|Gustav Klimt|Egon Schiele|Vincent van Gogh
+2|Qui a peint « Le Baiser », couvert d’or ?|Gustav Klimt|Alfons Mucha|Egon Schiele|Marc Chagall
+2|Qui a peint le plafond de la chapelle Sixtine ?|Michel-Ange|Raphaël|Léonard de Vinci|Botticelli
+2|Qui a sculpté « Le Penseur » ?|Auguste Rodin|Camille Claudel|Michel-Ange|Alberto Giacometti
+2|Qui a sculpté le « David » de Florence en marbre, haut de 5 mètres ?|Michel-Ange|Donatello|Le Bernin|Rodin
+2|Qui a peint des montres molles ?|Salvador Dalí|René Magritte|Joan Miró|Max Ernst
+2|Quel peintre belge a écrit « Ceci n’est pas une pipe » ?|René Magritte|Paul Delvaux|James Ensor|Pierre Alechinsky
+2|Qui a peint « La Naissance de Vénus » ?|Botticelli|Titien|Raphaël|Le Caravage
+2|Qui a peint « La Liberté guidant le peuple » ?|Eugène Delacroix|Théodore Géricault|Jacques-Louis David|Gustave Courbet
+2|Qui a peint « Le Radeau de la Méduse » ?|Théodore Géricault|Eugène Delacroix|Joseph Vernet|Camille Corot
+2|Qui a peint « La Jeune Fille à la perle » ?|Johannes Vermeer|Rembrandt|Frans Hals|Rubens
+2|Quel artiste a multiplié les boîtes de soupe Campbell ?|Andy Warhol|Roy Lichtenstein|Keith Haring|Jeff Koons
+2|Quel artiste de rue anonyme a peint « La Petite Fille au ballon » ?|Banksy|Invader|JR|Blek le Rat
+2|Quelle peintre mexicaine est célèbre pour ses autoportraits ?|Frida Kahlo|Tamara de Lempicka|Georgia O’Keeffe|Berthe Morisot
+2|Quel peintre est célèbre pour ses danseuses ?|Edgar Degas|Paul Cézanne|Georges Seurat|Camille Pissarro
+2|Dans quel musée parisien voit-on de nombreux impressionnistes, dans une ancienne gare ?|Le musée d’Orsay|Le Louvre|Le Grand Palais|Le musée Picasso
+2|Dans quelle ville se trouve le musée du Prado ?|Madrid|Barcelone|Lisbonne|Florence
+2|Dans quelle ville se trouve la galerie des Offices ?|Florence|Rome|Venise|Milan
+2|Quel créateur a imaginé la petite robe noire et le parfum N° 5 ?|Coco Chanel|Christian Dior|Yves Saint Laurent|Hubert de Givenchy
+2|Quel couturier a lancé le « New Look » en 1947 ?|Christian Dior|Coco Chanel|Pierre Cardin|Jean Paul Gaultier
+2|Quel architecte a imaginé la Sagrada Família ?|Antoni Gaudí|Le Corbusier|Santiago Calatrava|Oscar Niemeyer
+2|Quel architecte a signé l’opéra parisien qui porte son nom ?|Charles Garnier|Gustave Eiffel|Georges Haussmann|Hector Guimard
+3|Qui a peint « Impression, soleil levant » ?|Claude Monet|Alfred Sisley|Édouard Manet|William Turner
+3|Qui a peint « Un dimanche après-midi à l’île de la Grande Jatte » ?|Georges Seurat|Paul Signac|Auguste Renoir|Gustave Caillebotte
+3|Qui a peint « La Ronde de nuit » ?|Rembrandt|Vermeer|Rubens|Van Dyck
+3|Qui a peint « Les Ménines » ?|Diego Velázquez|Francisco de Goya|Le Greco|Murillo
+3|Qui a peint « L’École d’Athènes » ?|Raphaël|Michel-Ange|Le Pérugin|Léonard de Vinci
+3|Qui a peint « Le Sacre de Napoléon » ?|Jacques-Louis David|Ingres|Antoine-Jean Gros|François Gérard
+3|Quel maître de l’estampe a créé « La Grande Vague de Kanagawa » ?|Hokusai|Hiroshige|Utamaro|Kuniyoshi
+3|Qui a peint « L’Origine du monde » ?|Gustave Courbet|Édouard Manet|Jean-François Millet|Honoré Daumier
+3|Quelle technique consiste à peindre sur un enduit encore frais ?|La fresque|L’aquarelle|La gouache|Le pastel
+3|Quel mouvement regroupe Dalí, Magritte et Max Ernst ?|Le surréalisme|Le cubisme|Le fauvisme|L’impressionnisme
+3|Quel mouvement Picasso et Braque ont-ils lancé ?|Le cubisme|Le surréalisme|Le pointillisme|Le dadaïsme
+3|Quel artiste a exposé un urinoir intitulé « Fontaine » ?|Marcel Duchamp|Man Ray|Yves Klein|Piero Manzoni
+3|Quel artiste français a donné son nom à un bleu ?|Yves Klein|Pierre Soulages|Henri Matisse|Nicolas de Staël
+3|Quel peintre français est célèbre pour l’« outrenoir » ?|Pierre Soulages|Georges Rouault|Bernard Buffet|Jean Dubuffet
+3|Qui a emballé l’Arc de triomphe, à titre posthume, en 2021 ?|Christo et Jeanne-Claude|Daniel Buren|Ai Weiwei|Olafur Eliasson
+3|Quel architecte a dessiné la villa Savoye ?|Le Corbusier|Robert Mallet-Stevens|Auguste Perret|Jean Prouvé
+3|Dans quel pays se trouve le musée Guggenheim de Bilbao ?|L’Espagne|Le Portugal|L’Italie|La Suisse

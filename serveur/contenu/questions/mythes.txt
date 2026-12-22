@@ -1,0 +1,50 @@
+1|Qui est le roi des dieux grecs ?|Zeus|Poséidon|Hadès|Apollon
+1|Quelle créature a un corps de cheval et une corne ?|La licorne|Le centaure|Pégase|Le griffon
+1|Quel monstre habite un lac d’Écosse ?|Nessie|Le Kraken|Le Yéti|L’Hydre
+1|Quel cheval ailé vient de la mythologie grecque ?|Pégase|Bucéphale|Sleipnir|Jolly Jumper
+1|Quel dieu nordique manie un marteau ?|Thor|Odin|Loki|Freyr
+1|Que crache un dragon dans les contes ?|Du feu|De l’eau|De l’encre|Du sable
+1|Quel roi légendaire a retiré l’épée du rocher ?|Arthur|Richard|Midas|Dagobert
+1|Quel enchanteur conseille le roi Arthur ?|Merlin|Gandalf|Panoramix|Mordred
+2|Quel monstre à corps d’homme et tête de taureau vit dans un labyrinthe ?|Le Minotaure|Le Cyclope|Le Centaure|Le Satyre
+2|Qui a tué le Minotaure ?|Thésée|Persée|Hercule|Ulysse
+2|Qui a aidé Thésée avec un fil ?|Ariane|Hélène|Pénélope|Médée
+2|Qui a des serpents à la place des cheveux ?|Méduse|Circé|Athéna|Pandore
+2|Qui s’est brûlé les ailes en volant trop près du Soleil ?|Icare|Dédale|Phaéton|Hermès
+2|Combien de travaux Hercule doit-il accomplir ?|12|7|10|13
+2|Quel est le point faible d’Achille ?|Son talon|Son genou|Son œil|Sa main
+2|Quelle ruse permet aux Grecs d’entrer dans Troie ?|Un cheval de bois|Un tunnel|Une trêve|Un déguisement
+2|Quel héros met dix ans à rentrer à Ithaque ?|Ulysse|Énée|Jason|Ajax
+2|Comment s’appelle la femme d’Ulysse ?|Pénélope|Calypso|Hélène|Andromaque
+2|Quel dieu grec règne sur les mers ?|Poséidon|Hadès|Arès|Héphaïstos
+2|Quel dieu grec règne sur les Enfers ?|Hadès|Hermès|Cronos|Arès
+2|Quelle déesse grecque est celle de l’amour ?|Aphrodite|Héra|Artémis|Athéna
+2|Quel est le nom romain de Zeus ?|Jupiter|Mars|Neptune|Mercure
+2|Quel est le nom romain d’Aphrodite ?|Vénus|Junon|Diane|Minerve
+2|Quel dieu romain est celui de la guerre ?|Mars|Vulcain|Pluton|Bacchus
+2|Quel chien à trois têtes garde les Enfers ?|Cerbère|Argos|Fenrir|Orthos
+2|Que contenait la boîte de Pandore ?|Tous les maux|De l’or|Des étoiles|La pluie
+2|Quel roi changeait tout en or ?|Midas|Crésus|Minos|Priam
+2|Quel dieu égyptien a une tête de chacal ?|Anubis|Horus|Thot|Sobek
+2|Quel dieu égyptien a une tête de faucon ?|Horus|Anubis|Seth|Bastet
+2|Quelle déesse égyptienne est représentée en chat ?|Bastet|Isis|Hathor|Nout
+2|Quelle amie de Lancelot est l’épouse du roi Arthur ?|Guenièvre|Morgane|Viviane|Iseult
+2|Que cherchent les chevaliers de la Table ronde ?|Le Graal|La Toison d’or|L’Atlantide|L’Eldorado
+3|Comment s’appelle l’épée du roi Arthur ?|Excalibur|Durandal|Joyeuse|Tizona
+3|Comment s’appelle l’épée de Roland ?|Durandal|Excalibur|Joyeuse|Hauteclaire
+3|Comment s’appelle le marteau de Thor ?|Mjöllnir|Gungnir|Gram|Yggdrasil
+3|Comment s’appelle l’arbre-monde de la mythologie nordique ?|Yggdrasil|Asgard|Bifröst|Midgard
+3|Comment s’appelle le pont arc-en-ciel des dieux nordiques ?|Bifröst|Valhalla|Ragnarök|Gjallarhorn
+3|Combien de pattes a Sleipnir, le cheval d’Odin ?|8|6|4|12
+3|Comment appelle-t-on la fin du monde dans la mythologie nordique ?|Le Ragnarök|Le Valhalla|Le Niflheim|Le Walpurgis
+3|Qui conduit les Argonautes à la recherche de la Toison d’or ?|Jason|Thésée|Persée|Orphée
+3|Quel musicien descend aux Enfers chercher Eurydice ?|Orphée|Apollon|Pan|Linos
+3|Qui est condamné à pousser éternellement un rocher ?|Sisyphe|Tantale|Prométhée|Atlas
+3|Qui a volé le feu aux dieux pour le donner aux hommes ?|Prométhée|Épiméthée|Héphaïstos|Atlas
+3|Qui porte la voûte céleste sur ses épaules ?|Atlas|Hercule|Cronos|Prométhée
+3|Quelle est la nourriture des dieux de l’Olympe ?|L’ambroisie|La manne|Le miel d’or|Le nectar noir
+3|Quels jumeaux ont été élevés par une louve ?|Romulus et Rémus|Castor et Pollux|Caïn et Abel|Apollon et Artémis
+3|Qui a résolu l’énigme du Sphinx ?|Œdipe|Créon|Ulysse|Thésée
+3|Quel dieu hindou a une tête d’éléphant ?|Ganesh|Shiva|Vishnou|Hanuman
+3|Quel dieu à plumes vénéraient les Aztèques ?|Quetzalcóatl|Inti|Viracocha|Chaac
+3|Combien y a-t-il de Muses dans la mythologie grecque ?|9|7|12|3

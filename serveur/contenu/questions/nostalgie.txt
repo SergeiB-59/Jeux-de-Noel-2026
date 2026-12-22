@@ -1,0 +1,47 @@
+1|Quel petit animal virtuel japonais fallait-il nourrir dans les années 1990 ?|Le Tamagotchi|Le Furby|Le Pokédex|Le Tamtam
+1|Quel objet rembobinait-on avec un crayon ?|Une cassette audio|Un CD|Un vinyle|Une disquette
+1|Quel casse-tête cubique et coloré a fait fureur dans les années 1980 ?|Le Rubik’s Cube|Le Simon|Le Tangram|Le Mikado
+1|Comment appelait-on les petits disques de carton que l’on retournait à la récré ?|Les pogs|Les billes|Les jojos|Les Panini
+1|Quel téléphone était réputé incassable et proposait « Snake » ?|Le Nokia 3310|L’iPhone|Le Motorola Razr|Le BlackBerry
+1|Quel jouet à ficelle monte et descend dans la main ?|Le yoyo|La toupie|Le bilboquet|Le cerf-volant
+1|Quelle poupée a pour compagnon Ken ?|Barbie|Polly Pocket|Corolle|Bratz
+2|Quel service français permettait de consulter des informations par téléphone avant Internet ?|Le Minitel|Le Bi-Bop|Le Télex|Le Tatoo
+2|Quel petit boîtier recevait des messages dans les années 1990 en France ?|Le Tatoo|Le Minitel|Le Walkman|Le Palm
+2|Quelle marque a lancé le Walkman ?|Sony|Philips|Panasonic|Sanyo
+2|Quelle animatrice présentait le « Club Dorothée » ?|Dorothée|Chantal Goya|Karen Cheryl|Douchka
+2|Quel dessin animé japonais suivait les exploits du footballeur Olivier Atton ?|Olive et Tom|Jeanne et Serge|Captain Flam|Nicky Larson
+2|Quel robot géant était piloté par Actarus ?|Goldorak|Gundam|Mazinger|Bioman
+2|Dans « Les Chevaliers du Zodiaque », quel chevalier de Pégase est le héros ?|Seiya|Shiryu|Hyoga|Ikki
+2|Quel groupe de filles anglais chantait « Wannabe » ?|Les Spice Girls|All Saints|Les Sugababes|Destiny’s Child
+2|Quel groupe suédois chantait « The Final Countdown » ?|Europe|Roxette|Ace of Base|A-ha
+2|Quel groupe norvégien chantait « Take On Me » ?|A-ha|Europe|Roxette|Alphaville
+2|Quelle chanson d’été de Los del Río se danse avec les bras ?|La Macarena|Aserejé|La Lambada|La Danse des canards
+2|Quel groupe a lancé la « Lambada » en 1989 ?|Kaoma|Ottawan|Gipsy Kings|Carrapicho
+2|Quel chanteur était « Dur dur d’être bébé » en 1992 ?|Jordy|Roch Voisine|Patrick Bruel|Pascal Obispo
+2|Quelle série se passait sur la plage avec David Hasselhoff ?|Alerte à Malibu|Hawaï police d’État|Magnum|Beverly Hills
+2|Comment s’appelait la voiture parlante de Michael Knight ?|KITT|K-9|Herbie|Christine
+2|Quel héros de série fabriquait tout avec un couteau suisse ?|MacGyver|Magnum|Columbo|Michael Knight
+2|Quel lieutenant de police porte un imperméable et parle de sa femme ?|Columbo|Kojak|Derrick|Navarro
+2|Dans « Le Prince de Bel-Air », qui joue Will ?|Will Smith|Alfonso Ribeiro|Eddie Murphy|Chris Rock
+2|Quelle série suivait des étudiants à la cafétéria avec Hélène et Nicolas ?|Hélène et les Garçons|Premiers Baisers|Les Filles d’à côté|Sous le soleil
+2|Quel jeu télévisé se déroule dans un fort en mer ?|Fort Boyard|Intervilles|Les Trésors de la mer|La Carte aux trésors
+2|Comment s’appelle le petit guide aux clés de Fort Boyard ?|Passe-Partout|Passe-Muraille|Passe-Temps|Père Fouras
+2|Qui pose des énigmes en haut de la vigie de Fort Boyard ?|Le père Fouras|Félindra|La Boule|Passe-Partout
+2|Quelle année a vu la première émission française de « Loft Story » ?|2001|1998|2004|1995
+2|Qui a gagné la première « Star Academy » française ?|Jenifer|Nolwenn Leroy|Jean-Pascal|Grégory Lemarchal
+2|Quel site de blogs appartenait à la radio Skyrock ?|Skyblog|Myspace|Copains d’avant|Caramail
+2|Quel logiciel permettait d’envoyer des « wizz » à ses amis ?|MSN Messenger|ICQ|Skype|Caramail
+3|En quelle année le Minitel a-t-il été définitivement arrêté ?|2012|2000|2006|1998
+3|En quelle année l’euro est-il arrivé dans les porte-monnaie ?|2002|1999|2000|2004
+3|Combien de francs valait environ un euro ?|6,56|5,65|7,50|10
+3|Quel petit personnage figurait sur les billets de 50 francs, dans les années 1990 ?|Saint-Exupéry et le Petit Prince|Cézanne|Gustave Eiffel|Marie Curie
+3|Qui figurait sur le dernier billet de 200 francs ?|Gustave Eiffel|Paul Cézanne|Pierre et Marie Curie|Claude Debussy
+3|Qui figurait sur le dernier billet de 500 francs ?|Pierre et Marie Curie|Blaise Pascal|Gustave Eiffel|Voltaire
+3|En quelle année est sorti le premier iPhone ?|2007|2005|2009|2010
+3|En quelle année Facebook a-t-il été créé ?|2004|2001|2006|2008
+3|Quel animal robot de la marque Sony est sorti en 1999 ?|Aibo|Furby|Poo-Chi|Tekno
+3|Quelle chanson de Patrick Hernandez fut un tube disco mondial en 1979 ?|Born to Be Alive|Stayin’ Alive|Daddy Cool|I Will Survive
+3|Quelle artiste chantait « Voyage, voyage » ?|Desireless|Mylène Farmer|Jeanne Mas|Niagara
+3|Quelle chanteuse interprétait « Joe le taxi » en 1987 ?|Vanessa Paradis|Elsa|Alizée|Lio
+3|Quelle chanteuse a sorti « Moi… Lolita » en 2000 ?|Alizée|Lorie|Priscilla|Ophélie Winter
+3|Dans quelle émission Maître Capello corrigeait-il le français ?|Les Jeux de 20 heures|Des chiffres et des lettres|Le Juste Prix|La Roue de la fortune

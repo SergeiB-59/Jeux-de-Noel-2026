@@ -1,0 +1,48 @@
+1|Avec quoi fait-on du vin ?|Du raisin|Des pommes|Des prunes|Des cerises
+1|Quel légume fait pleurer quand on le coupe ?|L’oignon|La carotte|Le poireau|La courgette
+1|De quel animal vient le lait du roquefort ?|La brebis|La vache|La chèvre|La bufflonne
+1|Avec quelle céréale fait-on le pop-corn ?|Le maïs|Le blé|Le riz|L’avoine
+1|De quel pays vient la pizza ?|L’Italie|L’Espagne|La Grèce|Les États-Unis
+1|Quel fruit donne-t-on pour faire du cidre ?|La pomme|La poire|Le raisin|Le coing
+1|Quel insecte fabrique le miel ?|L’abeille|La guêpe|Le bourdon|La fourmi
+1|Quel aliment est l’ingrédient principal des frites ?|La pomme de terre|Le panais|La patate douce|Le navet
+1|Quelle boisson chaude est à base de feuilles infusées ?|Le thé|Le café|Le chocolat|Le bouillon
+1|Avec quoi fait-on une omelette ?|Des œufs|De la farine|Du riz|Du fromage blanc
+2|De quelle région vient la choucroute garnie ?|L’Alsace|La Bretagne|L’Auvergne|La Provence
+2|De quelle région vient le kouign-amann ?|La Bretagne|La Normandie|L’Alsace|Le Pays basque
+2|De quelle ville vient la bouillabaisse ?|Marseille|Nice|Bordeaux|La Rochelle
+2|De quelle ville la quenelle et le tablier de sapeur sont-ils des spécialités ?|Lyon|Lille|Rennes|Dijon
+2|Quelle ville est célèbre pour sa moutarde ?|Dijon|Reims|Tours|Metz
+2|Quel fruit sec trouve-t-on dans les calissons d’Aix ?|L’amande|La noisette|La noix|La pistache
+2|Quel est l’ingrédient principal de la ratatouille, à côté des courgettes et tomates ?|L’aubergine|Le potiron|Le chou|Le fenouil
+2|De quel pays vient la paella ?|L’Espagne|Le Portugal|Le Mexique|L’Italie
+2|De quel pays vient le goulasch ?|La Hongrie|La Pologne|La Turquie|La Russie
+2|De quel pays viennent les tacos ?|Le Mexique|L’Argentine|Cuba|Le Chili
+2|Quelle viande utilise-t-on dans un osso buco ?|Du veau|Du porc|De l’agneau|Du poulet
+2|Quelle crème garnit un Paris-Brest ?|Une crème au praliné|Une crème au café|Une crème au citron|Une chantilly à la fraise
+2|Quel gâteau italien se prépare avec du café et du mascarpone ?|Le tiramisu|La panna cotta|Le cannolo|La cassata
+2|Quel légume est la base du bortsch ?|La betterave|Le chou-fleur|La courge|L’épinard
+2|Quel fromage met-on dans une salade grecque ?|La feta|La mozzarella|Le comté|Le parmesan
+2|Avec quel lait fabrique-t-on la véritable mozzarella di bufala ?|Du lait de bufflonne|Du lait de brebis|Du lait de chèvre|Du lait d’ânesse
+2|Quel fruit séché donne le pruneau ?|La prune|L’abricot|Le raisin|La figue
+2|Quel condiment vert accompagne les sushis ?|Le wasabi|Le pesto|Le raifort rouge|La coriandre
+2|À base de quoi est le tofu ?|De soja|De riz|De blé|De lait
+2|Quelle sauce contient des œufs, du beurre fondu et du citron ?|La hollandaise|La béchamel|La vinaigrette|La bolognaise
+2|Quel fruit trouve-t-on dans une tarte Tatin ?|La pomme|La poire|L’abricot|La fraise
+2|Comment appelle-t-on des pâtes en forme de papillon ?|Les farfalle|Les penne|Les fusilli|Les rigatoni
+3|Quelles herbes composent les « fines herbes » classiques, avec persil, ciboulette et cerfeuil ?|L’estragon|Le romarin|Le thym|La sauge
+3|Quelle épice donne sa couleur jaune au curry ?|Le curcuma|Le cumin|Le paprika|La cardamome
+3|De quel arbre vient la cannelle ?|Le cannelier, par son écorce|Le muscadier, par ses fruits|Le giroflier, par ses fleurs|Le laurier, par ses feuilles
+3|D’où vient la vanille ?|D’une orchidée|D’un palmier|D’une rose|D’un cactus
+3|Quel fromage suisse est célèbre pour ses trous ?|L’emmental|Le gruyère suisse|L’appenzell|La raclette
+3|Quel cépage blanc domine en Bourgogne ?|Le chardonnay|Le sauvignon|Le riesling|Le chenin
+3|Quels cépages composent le champagne le plus classique, avec chardonnay et meunier ?|Le pinot noir|Le merlot|Le gamay|La syrah
+3|Quel chef français a inventé la soupe VGE aux truffes, en 1975 ?|Paul Bocuse|Joël Robuchon|Alain Ducasse|Michel Guérard
+3|Qu’est-ce que le « natto » japonais ?|Du soja fermenté|Des algues grillées|Du poisson séché|Un alcool de riz
+3|Quel poisson utilise-t-on pour la brandade de Nîmes ?|La morue|Le thon|La sardine|Le hareng
+3|Quelle partie du crocus donne le safran ?|Les stigmates|Les pétales|Les feuilles|Le bulbe
+3|Quelle échelle mesure la force des piments ?|L’échelle de Scoville|L’échelle de Brix|L’échelle de Mohs|L’échelle de Richter
+3|Quel pays est le premier producteur mondial de café ?|Le Brésil|La Colombie|Le Viêt Nam|L’Éthiopie
+3|Quel pays est le premier producteur mondial de cacao ?|La Côte d’Ivoire|Le Ghana|L’Équateur|Le Brésil
+3|De quel mot vient le sandwich ?|D’un comte anglais|D’une plage|D’un boulanger|D’un navire
+3|De quel pays vient le Kipferl, l’ancêtre du croissant ?|L’Autriche|L’Italie|La Belgique|Le Portugal
