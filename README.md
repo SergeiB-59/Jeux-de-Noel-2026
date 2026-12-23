@@ -24,7 +24,7 @@ Sans fichier ZIP (Mac, Linux ou développeurs) : installe [Node.js](https://node
 | L'ascension du sapin | Des questions de plus en plus dures, des cabanes pour se mettre à l'abri, un seul grappin |
 | Le mot défendu | Fais deviner un mot à voix haute sans dire les mots interdits (mieux à partir de 3 vrais joueurs) |
 | Mimes & croquis | Mime ou dessine sur ton téléphone, les autres devinent |
-| Blind test | De vrais tubes et des airs célèbres au carillon |
+| Blind test | De vraies musiques, dans plus de cent thèmes à choisir ou tout mélangées |
 | Tour du monde | Monuments et silhouettes de pays à placer sur la carte |
 | Logo mystère | Un logo se dévoile, le premier qui buzze répond |
 | Arcade des lutins | Les cinq mini-jeux d'action à la suite |
@@ -33,7 +33,7 @@ Sans fichier ZIP (Mac, Linux ou développeurs) : installe [Node.js](https://node
 
 Dans la grande soirée, le meilleur de chaque manche gagne un éclat, et les épreuves et les questions sont tirées au hasard, en évitant celles que vous avez déjà vues.
 
-**Blind test :** le PC a besoin d'Internet pour jouer les tubes. Le jeu lit l'extrait de 30 secondes que Deezer ou Apple Music proposent en écoute libre, et ne garde rien. Sans Internet, il joue seulement les airs au carillon.
+**Blind test :** le PC a besoin d'Internet. Les morceaux sont tirés au hasard en direct, et le jeu lit l'extrait de 30 secondes que Deezer ou Apple Music proposent en écoute libre, sans rien garder. Dans le mode Blind test, clique sur **Choisir parmi … thèmes** pour prendre Disney, la WWE, les années 80 ou un seul artiste. Sans Internet, ce mode ne démarre pas, et la grande soirée joue d'autres épreuves à la place.
 
 Le classement général, tes propres questions et la liste des questions déjà vues sont gardés dans ton dossier personnel (sous Windows : `%APPDATA%\Minuit moins une`). Ils suivent tout seuls quand tu changes de version du jeu.
 

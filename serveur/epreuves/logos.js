@@ -14,6 +14,6 @@ module.exports = {
       const options = melanger([nom, ...leurres]);
       return { qp: { q: 'Quelle est cette marque ?', options, bonne: options.indexOf(nom), info: '' }, scene: { logo: id, effet: ['zoom', 'tuiles', 'tourne'][i % 3], graine: Math.floor(Math.random() * 1e6) } };
     });
-    await partieBuzzer(jeu, manches, { entete: { titre: 'Logo mystère', theme: 'joker', mode: 'logo' }, dureeEcoute: () => 15000 });
+    await partieBuzzer(jeu, manches, { entete: { titre: 'Logo mystère', theme: 'joker', mode: 'logo' }, dureeEcoute: () => 10000 });
   },
 };

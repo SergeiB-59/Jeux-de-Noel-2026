@@ -1,124 +1,311 @@
 # niveau|titre|interprète|groupe (fr/in)|année
-1|Bohemian Rhapsody|Queen|in|1975
-1|We Will Rock You|Queen|in|1977
-1|Dancing Queen|ABBA|in|1976
-1|Thriller|Michael Jackson|in|1982
-1|Beat It|Michael Jackson|in|1982
-1|Shape of You|Ed Sheeran|in|2017
-2|Perfect|Ed Sheeran|in|2017
-1|Bad Guy|Billie Eilish|in|2019
-1|Blinding Lights|The Weeknd|in|2019
-2|Levitating|Dua Lipa|in|2020
-2|As It Was|Harry Styles|in|2022
-1|Flowers|Miley Cyrus|in|2023
-2|Happy|Pharrell Williams|in|2013
-1|Umbrella|Rihanna|in|2007
-2|Diamonds|Rihanna|in|2012
-1|Single Ladies|Beyoncé|in|2008
-2|Firework|Katy Perry|in|2010
-1|Poker Face|Lady Gaga|in|2008
-2|Bad Romance|Lady Gaga|in|2009
-2|Someone Like You|Adele|in|2011
-2|Rehab|Amy Winehouse|in|2006
-1|Hips Don’t Lie|Shakira|in|2006
-1|Waka Waka|Shakira|in|2010
-2|Uptown Funk|Mark Ronson et Bruno Mars|in|2014
-2|Viva la Vida|Coldplay|in|2008
-2|Yellow|Coldplay|in|2000
-2|Seven Nation Army|The White Stripes|in|2003
-2|Wonderwall|Oasis|in|1995
-2|Zombie|The Cranberries|in|1994
-3|Losing My Religion|R.E.M.|in|1991
-2|Billie Jean|Michael Jackson|in|1982
-2|Purple Rain|Prince|in|1984
-1|Like a Virgin|Madonna|in|1984
-2|Girls Just Want to Have Fun|Cyndi Lauper|in|1983
-2|Sweet Dreams (Are Made of This)|Eurythmics|in|1983
-2|Every Breath You Take|The Police|in|1983
-2|Eye of the Tiger|Survivor|in|1982
-2|Africa|Toto|in|1982
-2|Highway to Hell|AC/DC|in|1979
-2|I Will Survive|Gloria Gaynor|in|1978
-2|Stayin’ Alive|Bee Gees|in|1977
-2|Hotel California|Eagles|in|1976
-2|Imagine|John Lennon|in|1971
-2|Hey Jude|The Beatles|in|1968
-1|Let It Be|The Beatles|in|1970
-2|(I Can’t Get No) Satisfaction|The Rolling Stones|in|1965
-3|Paint It Black|The Rolling Stones|in|1966
-2|Respect|Aretha Franklin|in|1967
-2|What a Wonderful World|Louis Armstrong|in|1967
-2|Heroes|David Bowie|in|1977
-2|Rocket Man|Elton John|in|1972
-2|No Woman, No Cry|Bob Marley|in|1974
-2|Wake Me Up Before You Go-Go|Wham!|in|1984
-2|Livin’ on a Prayer|Bon Jovi|in|1986
-2|Sweet Child o’ Mine|Guns N’ Roses|in|1987
-2|I Will Always Love You (« Bodyguard »)|Whitney Houston|in|1992
-1|Baby One More Time|Britney Spears|in|1998
-2|Believe|Cher|in|1998
-2|I Want It That Way|Backstreet Boys|in|1999
-2|Lose Yourself|Eminem|in|2002
-2|Hey Ya!|OutKast|in|2003
-2|Crazy in Love|Beyoncé|in|2003
-2|I Gotta Feeling|The Black Eyed Peas|in|2009
-1|Gangnam Style|Psy|in|2012
-2|One More Time|Daft Punk|in|2000
-2|Around the World|Daft Punk|in|1997
-2|Titanium|David Guetta et Sia|in|2011
-2|Chandelier|Sia|in|2014
-1|Despacito|Luis Fonsi|in|2017
-2|Take Me to Church|Hozier|in|2013
-2|Espresso|Sabrina Carpenter|in|2024
-2|Papaoutai|Stromae|fr|2013
-2|Formidable|Stromae|fr|2013
-2|Djadja|Aya Nakamura|fr|2018
-2|Balance ton quoi|Angèle|fr|2019
-2|Tout oublier|Angèle et Roméo Elvis|fr|2018
-2|Je veux|Zaz|fr|2010
-2|Dernière danse|Indila|fr|2013
-2|Bella|Maître Gims|fr|2013
-2|Sur ma route|Black M|fr|2014
-2|Avant toi|Vitaa et Slimane|fr|2019
-2|La Grenade|Clara Luciani|fr|2018
-2|Christine|Christine and the Queens|fr|2014
-2|Je m’en vais|Vianney|fr|2016
-2|On écrit sur les murs|Kids United|fr|2015
-2|Désenchantée|Mylène Farmer|fr|1991
-2|J’ai demandé à la lune|Indochine|fr|2002
-2|Envole-moi|Jean-Jacques Goldman|fr|1984
-2|Là-bas|Jean-Jacques Goldman et Sirima|fr|1987
-3|Marcia Baïla|Les Rita Mitsouko|fr|1984
-2|Les Démons de minuit|Images|fr|1986
-2|Nuit de folie|Début de soirée|fr|1988
-3|Ella, elle l’a|France Gall|fr|1987
-2|Résiste|France Gall|fr|1981
-2|La Groupie du pianiste|Michel Berger|fr|1980
-2|Le Paradis blanc|Michel Berger|fr|1990
-2|L’Aziza|Daniel Balavoine|fr|1985
-2|Mistral gagnant|Renaud|fr|1985
-2|Comme d’habitude|Claude François|fr|1967
-2|Magnolias for Ever|Claude François|fr|1977
-2|Non, je ne regrette rien|Édith Piaf|fr|1960
-2|Emmenez-moi|Charles Aznavour|fr|1967
-2|La Mer|Charles Trenet|fr|1946
-3|Amsterdam|Jacques Brel|fr|1964
-3|Les Copains d’abord|Georges Brassens|fr|1964
-3|Avec le temps|Léo Ferré|fr|1970
-2|L’Été indien|Joe Dassin|fr|1975
-2|Laissez-moi danser|Dalida|fr|1979
-2|Gigi l’amoroso|Dalida|fr|1974
-2|Les Lacs du Connemara|Michel Sardou|fr|1981
-2|La Maladie d’amour|Michel Sardou|fr|1973
-2|Allumer le feu|Johnny Hallyday|fr|1998
-2|San Francisco|Maxime Le Forestier|fr|1972
-3|Et moi, et moi, et moi|Jacques Dutronc|fr|1966
-2|Tous les garçons et les filles|Françoise Hardy|fr|1962
-2|Le Temps de l’amour|Françoise Hardy|fr|1962
-3|Je t’aime… moi non plus|Serge Gainsbourg et Jane Birkin|fr|1969
-2|Femme libérée|Cookie Dingler|fr|1984
-2|Bouge de là|MC Solaar|fr|1991
-2|Je danse le Mia|IAM|fr|1993
-2|Ma philosophie|Amel Bent|fr|2004
-2|Basique|Orelsan|fr|2017
-2|Femme Like U|K. Maro|fr|2004
+1|Bohemian Rhapsody|Queen|in|1975|4091937401
+1|We Will Rock You|Queen|in|1977|4092312801
+1|Dancing Queen|ABBA|in|1976|884025
+1|Thriller|Michael Jackson|in|1982|555639
+1|Beat It|Michael Jackson|in|1982|4763165
+1|Shape of You|Ed Sheeran|in|2017|139470659
+2|Perfect|Ed Sheeran|in|2017|142986206
+1|Bad Guy|Billie Eilish|in|2019|655095912
+1|Blinding Lights|The Weeknd|in|2019|908604612
+2|Levitating|Dua Lipa|in|2020|1124841682
+2|As It Was|Harry Styles|in|2022|1703487577
+1|Flowers|Miley Cyrus|in|2023|2105158337
+2|Happy|Pharrell Williams|in|2013|701326562
+1|Umbrella|Rihanna|in|2007|925106
+2|Diamonds|Rihanna|in|2012|60978718
+1|Single Ladies|Beyoncé|in|2008|2485118
+2|Firework|Katy Perry|in|2010|17135111
+1|Poker Face|Lady Gaga|in|2008|734508762
+2|Bad Romance|Lady Gaga|in|2009|4601933
+2|Someone Like You|Adele|in|2011|1174603092
+2|Rehab|Amy Winehouse|in|2006|2176852
+1|Hips Don’t Lie|Shakira|in|2006|3389132901
+1|Waka Waka|Shakira|in|2010|6048762
+2|Uptown Funk|Mark Ronson et Bruno Mars|in|2014|92734438
+2|Viva la Vida|Coldplay|in|2008|3157972
+2|Yellow|Coldplay|in|2000|3128096
+2|Seven Nation Army|The White Stripes|in|2003|1153182282
+2|Wonderwall|Oasis|in|1995|985745702
+2|Zombie|The Cranberries|in|1994|980117
+3|Losing My Religion|R.E.M.|in|1991|136334560
+2|Billie Jean|Michael Jackson|in|1982|4603408
+2|Purple Rain|Prince|in|1984|374283061
+1|Like a Virgin|Madonna|in|1984|678336
+2|Girls Just Want to Have Fun|Cyndi Lauper|in|1983|72194071
+2|Sweet Dreams (Are Made of This)|Eurythmics|in|1983|561836
+2|Every Breath You Take|The Police|in|1983|2525864
+2|Eye of the Tiger|Survivor|in|1982|576431
+2|Africa|Toto|in|1982|1079668
+2|Highway to Hell|AC/DC|in|1979|92719900
+2|I Will Survive|Gloria Gaynor|in|1978|1421635422
+2|Stayin’ Alive|Bee Gees|in|1977|139138743
+2|Hotel California|Eagles|in|1976|426703682
+2|Imagine|John Lennon|in|1971|7193834
+2|Hey Jude|The Beatles|in|1968|116348632
+1|Let It Be|The Beatles|in|1970|116348656
+2|(I Can’t Get No) Satisfaction|The Rolling Stones|in|1965|7677778
+3|Paint It Black|The Rolling Stones|in|1966|7818900
+2|Respect|Aretha Franklin|in|1967|904732
+2|What a Wonderful World|Louis Armstrong|in|1967|62347641
+2|Heroes|David Bowie|in|1977|461043312
+2|Rocket Man|Elton John|in|1972|1144863
+2|No Woman, No Cry|Bob Marley|in|1974|1583148
+2|Wake Me Up Before You Go-Go|Wham!|in|1984|15194531
+2|Livin’ on a Prayer|Bon Jovi|in|1986|538660022
+2|Sweet Child o’ Mine|Guns N’ Roses|in|1987|518458172
+2|I Will Always Love You (« Bodyguard »)|Whitney Houston|in|1992|7675403
+1|Baby One More Time|Britney Spears|in|1998|540175
+2|Believe|Cher|in|1998|786717
+2|I Want It That Way|Backstreet Boys|in|1999|13141170
+2|Lose Yourself|Eminem|in|2002|1109731
+2|Hey Ya!|OutKast|in|2003|628266
+2|Crazy in Love|Beyoncé|in|2003|609244
+2|I Gotta Feeling|The Black Eyed Peas|in|2009|1443750112
+1|Gangnam Style|Psy|in|2012|60726278
+2|One More Time|Daft Punk|in|2000|3135553
+2|Around the World|Daft Punk|in|1997|3129775
+2|Titanium|David Guetta et Sia|in|2011|62847142
+2|Chandelier|Sia|in|2014|99625792
+1|Despacito|Luis Fonsi|in|2017|623698142
+2|Take Me to Church|Hozier|in|2013|72690686
+2|Espresso|Sabrina Carpenter|in|2024|2743578151
+2|Papaoutai|Stromae|fr|2013|67234288
+2|Formidable|Stromae|fr|2013|67929419
+2|Djadja|Aya Nakamura|fr|2018|576851222
+2|Balance ton quoi|Angèle|fr|2019|546875572
+2|Tout oublier|Angèle et Roméo Elvis|fr|2018|546875592
+2|Je veux|Zaz|fr|2010|17199784
+2|Dernière danse|Indila|fr|2013|74427067
+2|Bella|Maître Gims|fr|2013|72717420
+2|Sur ma route|Black M|fr|2014|76395840
+2|Avant toi|Vitaa et Slimane|fr|2019|1094348762
+2|La Grenade|Clara Luciani|fr|2018|615570352
+2|Christine|Christine and the Queens|fr|2014|441137172
+2|Je m’en vais|Vianney|fr|2016|612486382
+2|On écrit sur les murs|Kids United|fr|2015|1114732052
+2|Désenchantée|Mylène Farmer|fr|1991|2425807
+2|J’ai demandé à la lune|Indochine|fr|2002|870090
+2|Envole-moi|Jean-Jacques Goldman|fr|1984|730187022
+2|Là-bas|Jean-Jacques Goldman et Sirima|fr|1987|582157
+3|Marcia Baïla|Les Rita Mitsouko|fr|1984|355774881
+2|Les Démons de minuit|Images|fr|1986|4108057
+2|Nuit de folie|Début de soirée|fr|1988|14515358
+3|Ella, elle l’a|France Gall|fr|1987|46251471
+2|Résiste|France Gall|fr|1981|46307001
+2|La Groupie du pianiste|Michel Berger|fr|1980|46280411
+2|Le Paradis blanc|Michel Berger|fr|1990|46307091
+2|L’Aziza|Daniel Balavoine|fr|1985|1157007152
+2|Mistral gagnant|Renaud|fr|1985|5151905
+2|Comme d’habitude|Claude François|fr|1967|1090312
+2|Magnolias for Ever|Claude François|fr|1977|743754
+2|Non, je ne regrette rien|Édith Piaf|fr|1960|3156614
+2|Emmenez-moi|Charles Aznavour|fr|1967|89572411
+2|La Mer|Charles Trenet|fr|1946|3123626
+3|Amsterdam|Jacques Brel|fr|1964|121672886
+3|Les Copains d’abord|Georges Brassens|fr|1964|2420855
+3|Avec le temps|Léo Ferré|fr|1970|2172214
+2|L’Été indien|Joe Dassin|fr|1975|561683
+2|Laissez-moi danser|Dalida|fr|1979|7314746
+2|Gigi l’amoroso|Dalida|fr|1974|1165859
+2|Les Lacs du Connemara|Michel Sardou|fr|1981|882920
+2|La Maladie d’amour|Michel Sardou|fr|1973|1086370
+2|Allumer le feu|Johnny Hallyday|fr|1998|921379
+2|San Francisco|Maxime Le Forestier|fr|1972|2439440
+3|Et moi, et moi, et moi|Jacques Dutronc|fr|1966|539703
+2|Tous les garçons et les filles|Françoise Hardy|fr|1962|540002
+2|Le Temps de l’amour|Françoise Hardy|fr|1962|540006
+3|Je t’aime… moi non plus|Serge Gainsbourg et Jane Birkin|fr|1969|119874134
+2|Femme libérée|Cookie Dingler|fr|1984|3423597961
+2|Bouge de là|MC Solaar|fr|1991|1410517042
+2|Je danse le Mia|IAM|fr|1993|91045659
+2|Ma philosophie|Amel Bent|fr|2004|565420
+2|Basique|Orelsan|fr|2017|414838122
+2|Femme Like U|K. Maro|fr|2004|2165492407
+1|All I Want for Christmas Is You|Mariah Carey|in|1994|62710442
+1|Last Christmas|Wham!|in|1984|1036586
+2|Jingle Bell Rock|Bobby Helms|in|1957|24136701
+2|Rockin’ Around the Christmas Tree|Brenda Lee|in|1958|24136731
+2|Let It Snow! Let It Snow! Let It Snow!|Dean Martin|in|1959|4304510
+3|Feliz Navidad|José Feliciano|in|1970|991049
+2|White Christmas|Bing Crosby|in|1942|788295
+1|Petit Papa Noël|Tino Rossi|fr|1946|3104809
+1|Mamma Mia|ABBA|in|1975|884030
+2|Gimme! Gimme! Gimme!|ABBA|in|1979|884041
+2|Waterloo|ABBA|in|1974|884046
+1|Don’t Stop Me Now|Queen|in|1978|4092329741
+2|Another One Bites the Dust|Queen|in|1980|4092324041
+2|I Want to Break Free|Queen|in|1984|4092335521
+2|Smooth Criminal|Michael Jackson|in|1987|4603400
+2|Black or White|Michael Jackson|in|1991|15593566
+2|Don’t Stop ’Til You Get Enough|Michael Jackson|in|1979|15586296
+2|I Want You Back|The Jackson 5|in|1969|4188287
+2|September|Earth, Wind & Fire|in|1978|487484142
+2|Le Freak|Chic|in|1978|72060062
+2|Y.M.C.A.|Village People|in|1978|436646702
+2|Daddy Cool|Boney M.|in|1976|364951
+2|Rasputin|Boney M.|in|1978|364962
+2|Born to Be Alive|Patrick Hernandez|in|1979|4077573
+2|Hot Stuff|Donna Summer|in|1979|4171085682
+2|Superstition|Stevie Wonder|in|1972|596034702
+2|I Just Called to Say I Love You|Stevie Wonder|in|1984|538709362
+2|I Got You (I Feel Good)|James Brown|in|1965|598055772
+2|Hit the Road Jack|Ray Charles|in|1961|4194411372
+2|Stand by Me|Ben E. King|in|1961|136710424
+2|Johnny B. Goode|Chuck Berry|in|1958|131271116
+2|Jailhouse Rock|Elvis Presley|in|1957|1045565
+2|Suspicious Minds|Elvis Presley|in|1969|1055776
+2|My Way|Frank Sinatra|in|1969|70835066
+2|Yesterday|The Beatles|in|1965|116348612
+2|Here Comes the Sun|The Beatles|in|1969|116348464
+2|Twist and Shout|The Beatles|in|1963|116348340
+2|California Dreamin’|The Mamas & The Papas|in|1965|2321278
+2|The Sound of Silence|Simon & Garfunkel|in|1964|15275788
+3|Light My Fire|The Doors|in|1967|3614129
+2|Smoke on the Water|Deep Purple|in|1972|121716038
+2|Stairway to Heaven|Led Zeppelin|in|1971|88003859
+2|Another Brick in the Wall|Pink Floyd|in|1979|116914094
+2|Wish You Were Here|Pink Floyd|in|1975|116914042
+3|Dreams|Fleetwood Mac|in|1977|63480987
+2|Jolene|Dolly Parton|in|1973|114422238
+2|Tainted Love|Soft Cell|in|1981|7303288
+2|Just Can’t Get Enough|Depeche Mode|in|1981|68513610
+2|Enjoy the Silence|Depeche Mode|in|1990|68515055
+2|Take On Me|A-ha|in|1985|664107
+2|The Final Countdown|Europe|in|1986|858371
+2|You Spin Me Round|Dead or Alive|in|1984|7411014
+2|Careless Whisper|George Michael|in|1984|14525086
+2|Never Gonna Give You Up|Rick Astley|in|1987|3786363472
+2|The Best|Tina Turner|in|1989|3142379
+2|What’s Love Got to Do with It|Tina Turner|in|1984|3120266
+2|Material Girl|Madonna|in|1984|723861
+2|La Isla Bonita|Madonna|in|1986|678372
+2|Hung Up|Madonna|in|2005|679217
+2|Wannabe|The Spice Girls|in|1996|45523681
+2|Barbie Girl|Aqua|in|1997|1115044
+2|Blue (Da Ba Dee)|Eiffel 65|in|1998|89629797
+2|Rhythm Is a Dancer|Snap!|in|1992|3785942552
+2|What Is Love|Haddaway|in|1993|3786149242
+2|The Rhythm of the Night|Corona|in|1993|3685508042
+2|Freed from Desire|Gala|in|1996|6907156
+2|Gangsta’s Paradise|Coolio|in|1995|1584416372
+2|Smells Like Teen Spirit|Nirvana|in|1991|13693497
+2|Creep|Radiohead|in|1992|138547415
+2|Nothing Else Matters|Metallica|in|1991|136408148
+2|Enter Sandman|Metallica|in|1991|136408134
+2|Thunderstruck|AC/DC|in|1990|92720102
+2|Back in Black|AC/DC|in|1980|92720046
+2|With or Without You|U2|in|1987|347363311
+2|My Heart Will Go On|Céline Dion|in|1997|14552280
+2|Oops!... I Did It Again|Britney Spears|in|2000|13142617
+2|Toxic|Britney Spears|in|2003|15391618
+2|Can’t Get You Out of My Head|Kylie Minogue|in|2001|3138703
+2|Whenever, Wherever|Shakira|in|2001|15211178
+2|In the End|Linkin Park|in|2000|676183
+2|Bring Me to Life|Evanescence|in|2003|80274512
+2|Boulevard of Broken Dreams|Green Day|in|2004|427638182
+2|Mr. Brightside|The Killers|in|2003|71955234
+2|Clocks|Coldplay|in|2002|3098841
+2|Feel Good Inc.|Gorillaz|in|2005|3129407
+2|Crazy|Gnarls Barkley|in|2006|2752209141
+2|Back to Black|Amy Winehouse|in|2006|2176856
+2|Grace Kelly|Mika|in|2007|646870592
+2|I’m Yours|Jason Mraz|in|2008|2686140
+2|Rolling in the Deep|Adele|in|2010|1174602992
+2|Hello|Adele|in|2015|1174604652
+2|Just the Way You Are|Bruno Mars|in|2010|7216935
+2|Locked Out of Heaven|Bruno Mars|in|2012|62724015
+2|Moves Like Jagger|Maroon 5|in|2011|83389202
+2|Somebody That I Used to Know|Gotye|in|2011|119615552
+2|Call Me Maybe|Carly Rae Jepsen|in|2011|16670786
+2|Roar|Katy Perry|in|2013|71645431
+2|Wake Me Up|Avicii|in|2013|70266756
+2|Get Lucky|Daft Punk|in|2013|66609426
+2|Royals|Lorde|in|2013|70403437
+2|All of Me|John Legend|in|2013|70079770
+2|Shake It Off|Taylor Swift|in|2014|602092492
+2|Blank Space|Taylor Swift|in|2014|602092412
+2|Thinking Out Loud|Ed Sheeran|in|2014|79875064
+2|Counting Stars|OneRepublic|in|2013|65759979
+2|Sorry|Justin Bieber|in|2015|112662366
+2|Believer|Imagine Dragons|in|2017|528330441
+2|Shallow|Lady Gaga|in|2018|561856742
+2|Someone You Loved|Lewis Capaldi|in|2018|582143242
+2|Dance Monkey|Tones and I|in|2019|739870792
+2|Watermelon Sugar|Harry Styles|in|2019|830336922
+2|Don’t Start Now|Dua Lipa|in|2019|1124841652
+2|Dynamite|BTS|in|2020|1564465082
+2|drivers license|Olivia Rodrigo|in|2021|1378342592
+2|Beggin’|Måneskin|in|2017|437046332
+2|Birds of a Feather|Billie Eilish|in|2024|2801558052
+2|Alors on danse|Stromae|fr|2009|6297555
+2|Tous les mêmes|Stromae|fr|2013|1910408597
+2|La Vie en rose|Édith Piaf|fr|1947|3129926
+2|Hymne à l’amour|Édith Piaf|fr|1950|29190691
+2|La Bohème|Charles Aznavour|fr|1965|3413187
+2|Ne me quitte pas|Jacques Brel|fr|1959|2296855
+2|Les Champs-Élysées|Joe Dassin|fr|1969|561685
+2|Alexandrie Alexandra|Claude François|fr|1977|793796
+2|Cette année-là|Claude François|fr|1976|743689
+2|En chantant|Michel Sardou|fr|1978|908789
+2|Que je t’aime|Johnny Hallyday|fr|1969|14113667
+2|Je te promets|Johnny Hallyday|fr|1986|2308590
+2|Marie|Johnny Hallyday|fr|2002|7371095
+2|L’Aventurier|Indochine|fr|1982|1132150
+2|Un autre monde|Téléphone|fr|1984|3135726
+2|Il est cinq heures, Paris s’éveille|Jacques Dutronc|fr|1968|540432
+2|Je l’aime à mourir|Francis Cabrel|fr|1979|72064735
+2|La Corrida|Francis Cabrel|fr|1994|72066525
+2|Petite Marie|Francis Cabrel|fr|1977|551991
+2|Foule sentimentale|Alain Souchon|fr|1993|3132726
+2|Quand la musique est bonne|Jean-Jacques Goldman|fr|1982|7120489
+2|Je te donne|Jean-Jacques Goldman|fr|1985|730166752
+2|Encore un matin|Jean-Jacques Goldman|fr|1984|730187082
+2|Pour que tu m’aimes encore|Céline Dion|fr|1995|13163980
+2|J’irai où tu iras|Céline Dion|fr|1995|13163988
+2|Joe le taxi|Vanessa Paradis|fr|1987|2202840
+2|Voyage, voyage|Desireless|fr|1986|4298172
+2|Partenaire particulier|Partenaire Particulier|fr|1985|2838140
+2|Libertine|Mylène Farmer|fr|1986|3485962161
+2|Il jouait du piano debout|France Gall|fr|1980|46300831
+2|Tomber la chemise|Zebda|fr|1998|2277531
+2|Moi… Lolita|Alizée|fr|2000|506372122
+2|Dès que le vent soufflera|Renaud|fr|1983|2518038
+2|Le Sud|Nino Ferrer|fr|1975|70659551
+2|Pour un flirt|Michel Delpech|fr|1971|2546103
+2|Le Lundi au soleil|Claude François|fr|1972|535660
+2|Ouragan|Stéphanie|fr|1986|745829972
+2|Besoin de rien, envie de toi|Peter et Sloane|fr|1984|82603794
+2|Capitaine abandonné|Gold|fr|1985|3785977732
+2|Caravane|Raphaël|fr|2005|3129431
+2|Belle|Garou|fr|1998|15220909
+2|Si seulement je pouvais lui manquer|Calogero|fr|2004|132629132
+2|En apesanteur|Calogero|fr|2002|132629150
+2|Dommage|Bigflo et Oli|fr|2017|422283402
+2|La Terre est ronde|Orelsan|fr|2011|13789085
+2|Pookie|Aya Nakamura|fr|2019|576851252
+2|Andalouse|Kendji Girac|fr|2014|98356864
+2|Color Gitano|Kendji Girac|fr|2014|98356862
+2|Avenir|Louane|fr|2015|3260573431
+2|Carmen|Stromae|fr|2013|4039470451
+2|Encore et encore|Francis Cabrel|fr|1985|72064788
+2|good 4 u|Olivia Rodrigo|in|2021|1378342622
+2|Stay|The Kid LAROI|in|2021|1425844092
+2|Bad Habits|Ed Sheeran|in|2021|1409072752
+2|Easy On Me|Adele|in|2021|1522223672
+2|Anti-Hero|Taylor Swift|in|2022|1976903157
+2|Unholy|Sam Smith|in|2022|1905751117
+2|Calm Down|Rema|in|2022|1873297197
+2|Beautiful Things|Benson Boone|in|2024|2704682202
+2|Die With a Smile|Lady Gaga|in|2024|2947516331
+2|APT.|ROSÉ|in|2024|3050380851
+2|Lose Control|Teddy Swims|in|2023|2319265555
+2|Heat Waves|Glass Animals|in|2020|1040154662
+2|Bruxelles je t’aime|Angèle|fr|2021|1573406502
+2|L’Enfer|Stromae|fr|2022|1674114577
+2|Respire encore|Clara Luciani|fr|2021|1366461822
+2|La Quête|Orelsan|fr|2021|1544258312
+2|Recommence-moi|Santa|fr|2024|2754899851
+2|Popcorn salé|Santa|fr|2023|1682630947
+2|Ceux qu’on était|Pierre Garnier|fr|2024|2642921822
+2|Mon amour|Slimane|fr|2023|2530801451

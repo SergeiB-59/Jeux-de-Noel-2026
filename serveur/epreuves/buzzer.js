@@ -1,16 +1,22 @@
 const { tirer, echelle } = require('../contenu/reserve');
 const { preparer, barrer } = require('./commun');
 
-// Une manche de buzzer. `manches` : [{ qp, scene }]. Sert au buzzer classique et au blind test.
-async function partieBuzzer(jeu, manches, { entete, dureeEcoute, msReponse = 9000, secours }) {
-  for (let n = 0; n < manches.length; n++) {
-    const { qp, scene } = manches[n];
+// Une suite de questions au buzzer. `manches` : un tableau de { qp, scene }, ou { nb, prendre(rate) } quand
+// les questions arrivent une par une (rate : la précédente n'a pas pu être jouée). Rend le nombre de questions jouées.
+async function partieBuzzer(jeu, manches, { entete, dureeEcoute, msReponse = 9000 }) {
+  const nb = manches.nb || manches.length;
+  let rate = false;
+  for (let n = 0; n < nb; n++) {
+    const manche = manches.prendre ? await manches.prendre(rate) : manches[n];
+    if (!manche) return n;
+    rate = false;
+    const { qp, scene } = manche;
     const elimines = new Set();
     let gagnant = null, ecoule = 0, buzzeur = null, points = 0;
     jeu.solution = qp.bonne; jeu.extraitKo = false;
     jeu.surEntree = null;
     jeu.attente('Doigt au-dessus du buzzer…', 'Ça arrive');
-    jeu.tele('buzzer', { ...entete, ...scene, num: n + 1, sur: manches.length, phase: 'pret', elimines: [], ecoute: dureeEcoute(qp) });
+    jeu.tele('buzzer', { ...entete, ...scene, num: n + 1, sur: nb, phase: 'pret', elimines: [], ecoute: dureeEcoute(qp) });
     await jeu.attendre(2200);
     const total = dureeEcoute(qp) + 7000;
     const restants = () => jeu.actifs().filter((j) => !elimines.has(j.id));
@@ -44,10 +50,7 @@ async function partieBuzzer(jeu, manches, { entete, dureeEcoute, msReponse = 900
       await jeu.attendre(1900);
     }
     jeu.surEntree = null;
-    if (jeu.extraitKo && gagnant == null && secours) { // extrait illisible : un air au carillon prend sa place
-      for (let k = n; k < manches.length; k++) if (k === n || manches[k].scene.extrait) manches[k] = secours();
-      n--; continue;
-    }
+    if (jeu.extraitKo && gagnant == null) { rate = true; n--; continue; } // extrait illisible : un autre morceau prend sa place
     const gains = {};
     if (gagnant) { gains[gagnant.id] = jeu.gagner(gagnant, points); gagnant.stats.buzz++; gagnant.stats.bonnes++; }
     jeu.diffuserJoueurs();
@@ -58,6 +61,7 @@ async function partieBuzzer(jeu, manches, { entete, dureeEcoute, msReponse = 900
     }
     await jeu.attendre(5500, { passable: true });
   }
+  return nb;
 }
 
 module.exports = {

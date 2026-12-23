@@ -41,6 +41,7 @@ class Registre {
     if (['facile', 'melange', 'corse'].includes(c.difficulte)) config.difficulte = c.difficulte;
     if (typeof c.auto === 'boolean') config.auto = c.auto;
     if (Array.isArray(c.themes) && c.themes.length === 6) config.themes = c.themes;
+    if (Array.isArray(c.musique)) config.musique = c.musique.filter(require('./contenu/musique').existe);
   }
   noterPreferences(config) { this.donnees.config = { ...config }; this.sauver(); }
   // classes : joueurs triés du premier au dernier (les lutins de l'ordinateur ne comptent pas)
@@ -66,6 +67,8 @@ class Registre {
 
   vus(tas) { return new Set(this.donnees.vus[tas] || []); }
   noter(tas, id) { (this.donnees.vus[tas] = this.donnees.vus[tas] || []).push(id); }
+  vus(tas) { return new Set(this.donnees.vus[tas] || []); }
+  noterUneFois(tas, id) { const l = (this.donnees.vus[tas] = this.donnees.vus[tas] || []); const i = l.indexOf(id); if (i >= 0) l.splice(i, 1); l.push(id); if (l.length > 6000) l.shift(); this.sauver(); }
   oublier(tas) { this.donnees.vus[tas] = []; }
 
   // Pioche des éléments en évitant ceux déjà vus lors des parties précédentes.

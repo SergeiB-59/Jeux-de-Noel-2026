@@ -1,6 +1,7 @@
 // Fait jouer des parties complètes par l'ordinateur, en accéléré, et vérifie qu'elles vont au bout.
 const fs = require('fs'), os = require('os'), path = require('path');
 process.env.VITESSE = '25';
+process.env.URL_DEEZER = process.env.URL_ITUNES = require('./faux-catalogue').demarrer();
 const { Jeu } = require('../serveur/jeu');
 const { reagir } = require('../serveur/lutins');
 const EPREUVES = require('../serveur/epreuves');

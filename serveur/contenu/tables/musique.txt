@@ -1,0 +1,1030 @@
+// Morceaux du blind test classés par thème : réponse|titre|interprète|numéro Deezer
+// En-tête : # code|famille|nom|question posée (vide : « Quelle est cette chanson ? », la réponse est le titre)
+
+# disney|Films et dessins animés|Disney : les classiques|De quel Disney vient cette musique ?
+Le Roi lion|L’histoire de la vie/Nants’ Ingonyama|China Moses|709964412
+Le Roi lion|Hakuna Matata|Nathan Lane|24307621
+Aladdin|A Whole New World|Lea Salonga|120917666
+Aladdin|Friend Like Me (Finale)|Alan Menken|682608892
+La Belle et la Bête|Histoire éternelle|Lucie Dolène|84363781
+La Petite Sirène|Sous l’océan|Henri Salvador|84363855
+La Petite Sirène|Partir là-bas|Claire Guyot|84363853
+Le Livre de la jungle|I Wan’na Be Like You (The Monkey Song)|Louis Prima|130320340
+Pocahontas|Colors of the Wind|Judy Kuhn|122832120
+Mulan|I’ll Make a Man Out of You|Donny Osmond|1377537512
+Hercule|Zero To Hero|Chorus - Hercules|531228901
+Tarzan|You’ll Be In My Heart|Phil Collins|561875132
+Les Aristochats|Tout le monde veut devenir un cat (De "Les Aristochats")|José Germain|3697445192
+Blanche-Neige et les sept nains|Heigh-Ho|The Dwarf Chorus|528341981
+Blanche-Neige et les sept nains|Siffler en travaillant|Emmylou Homs|3275733511
+Cendrillon|Bibbidi-Bobbidi-Boo (The Magic Song)|Just Disney|1945867417
+Mary Poppins|Supercalifragilisticexpialidocious|Julie Andrews|1383448422
+Mary Poppins|Chim Chim Cher-ee/March Over The Rooftops|Dick Van Dyke|681961722
+Pinocchio|Quand on prie la bonne étoile|Christiane Legrand|714369262
+Le Bossu de Notre-Dame|Out There|Tony Jay|1761703677
+Robin des Bois|Whistle Stop|Roger Miller|677778622
+Peter Pan|Tu t’envoles (De "Peter Pan")|Chœurs - Peter Pan|3697445032
+Le Roi lion|Be Prepared|Jeremy Irons|24307591
+Le Roi lion|Can You Feel the Love Tonight|Elton John|3117869
+Les Aristochats|Main Title/The Aristocats|Maurice Chevalier|105413940
+Hercule|I Won’t Say (I’m In Love)|Susan Egan|531228911
+Dumbo|Baby Mine|Betty Noyes|83874765
+Alice au pays des merveilles|I’m Late|Barbara Hendricks|6662794
+La Belle au bois dormant|Once Upon a Dream|Mary Costa|677778532
+Le Livre de la jungle|The Bare Necessities|Phil Harris|130320338
+
+# disney2|Films et dessins animés|Disney et Pixar récents|De quel film vient cette musique ?
+La Reine des neiges|Libérée, Délivrée|Anaïs Delva|72427143
+La Reine des neiges|Do You Want to Build a Snowman?|Kristen Bell|72371923
+La Reine des neiges 2|Dans un autre monde|Charlotte Hervieux|804009232
+Vaiana|Le bleu lumière|Cerise Calixte|136864432
+Vaiana|Pour les hommes|Anthony Kavanagh|136864438
+Encanto|Ne parlons pas de Bruno|Sharon Laloum|1550795112
+Encanto|Sous les apparences|Ana Ka|1550795102
+Coco|Ne m’oublie pas (Ernesto de la Cruz)|Michel Lerousseau|430264202
+Raiponce|Où est la vraie vie?|Maéva Méline|595453762
+Raiponce|I See the Light|Mandy Moore|7599985
+Toy Story|You’ve Got a Friend in Me|Randy Newman|696962792
+La Princesse et la Grenouille|Au Bout du Rêve|China Moses|1287103712
+Cars|Life is a Highway|Rascal Flatts|128948754
+Là-haut|Married Life|Michael Giacchino|4232526
+Rebelle|Touch The Sky|Julie Fowlis|35087811
+Les Indestructibles|The Glory Days|Michael Giacchino|24185241
+Ratatouille|Le Festin|Camille|3697445062
+WALL·E|Define Dancing|Thomas Newman|602439992
+Zootopie|Try Everything|Shakira|586860862
+Le Monde de Nemo|Nemo Egg (Main Title)|Thomas Newman|5167350
+Wish|Je fais le vœu|Océane Demontis|2542777171
+
+# anim|Films et dessins animés|Films d’animation|De quel film vient cette musique ?
+Shrek|All Star|Smash Mouth|917717
+Shrek 2|Holding Out For A Hero|Frou Frou|145425728
+Madagascar|I Like To Move It|Reel 2 Real|3808592632
+Les Trolls|CAN’T STOP THE FEELING!|Justin Timberlake|132635814
+Moi, moche et méchant 2|Happy|Pharrell Williams|701326562
+Anastasia|Once Upon a December|Liz Callaway|113628608
+Le Prince d’Égypte|When You Believe|Whitney Houston|14882236
+Kung Fu Panda|Kung Fu Fighting|Cee-Lo|623727802
+Dragons|Test Drive|John Powell|119437636
+Spirit, l’étalon des plaines|Here I Am|Bryan Adams|2487332
+Le Voyage de Chihiro|One Summer’s Day|Joe Hisaishi|879780582
+Le Château ambulant|Merry-Go-Round of Life|Joe Hisaishi|872359722
+L’Étrange Noël de monsieur Jack|This is Halloween|Danny Elfman|1762460387
+Les Triplettes de Belleville|Belleville rendez-vous|-M-|3441946471
+Super Mario Bros., le film|Peaches|Jack Black|2208355417
+Spider-Man: New Generation|Sunflower (Spider-Man: Into the Spider-Verse)|Post Malone|602456552
+KPop Demon Hunters|Golden|HUNTR/X|3412534581
+KPop Demon Hunters|Soda Pop|Saja Boys|3412534561
+Mon voisin Totoro|Hey Let’s Go|daigoro789|2422190235
+
+# films|Films et dessins animés|Films cultes|De quel film vient cette musique ?
+Titanic|My Heart Will Go On|Céline Dion|14552280
+Star Wars|Star Wars: Main Title|John Williams|119874636
+Rocky III|Eye of the Tiger|Survivor|576431
+Rocky|Gonna Fly Now|Bill Conti|99127208
+Retour vers le futur|The Power Of Love|Huey Lewis & The News|3116046
+SOS Fantômes|Ghostbusters|Ray Parker Jr.|969252
+Dirty Dancing|(I’ve Had) The Time Of My Life|Bill Medley|93592720
+Flashdance|Flashdance...What a Feeling|Irene Cara|62419007
+Footloose|Footloose|Kenny Loggins|134012978
+Top Gun|Danger Zone|Kenny Loggins|7675051
+Pretty Woman|Oh, Pretty Woman|Roy Orbison|78033230
+Bodyguard|I Will Always Love You|Whitney Houston|7675403
+Pulp Fiction|Miserlou|Dick Dale And His Del-Tones|3148811
+Kill Bill|Battle Without Honor Or Humanity|Hotei|3093563
+Kill Bill|Twisted Nerve|L’Orchestra Cinematique|108201968
+Mission impossible|Mission: Impossible|Lalo Schifrin|876476
+La Fièvre du samedi soir|Stayin Alive|Bee Gees|139138743
+Forrest Gump|Forrest Gump Suite|Alan Silvestri|17479922
+Indiana Jones|Raiders March|John Williams|518473892
+Jurassic Park|Theme From Jurassic Park|John Williams|2296192
+Harry Potter|Hedwig’s Theme|John Williams|661779
+Pirates des Caraïbes|He’s a Pirate|Klaus Badelt|24206451
+Le Seigneur des anneaux|Concerning Hobbits|Howard Shore|14628816
+Gladiator|Now We Are Free|Hans Zimmer|3507921871
+Les Dents de la mer|Main Theme|London Symphony Orchestra|110953360
+Le Parrain|The Godfather Waltz|Nino Rota|3040783
+Fast and Furious 7|See You Again|Wiz Khalifa|95813354
+8 Mile|Lose Yourself|Eminem|1109731
+Armageddon|I Don’t Want to Miss a Thing|Aerosmith|70631608
+Le Flic de Beverly Hills|Axel F|Harold Faltermeyer|80538212
+Men in Black|Men In Black|Will Smith|626417
+Maman, j’ai raté l’avion|Somewhere in My Memory|John Williams|110148762
+Matrix|Clubbed to Death (Kurayamino Variation)|Rob Dougan|37211521
+Twilight|Bella’s Lullaby|Carter Burwell|2684448
+Les Chariots de feu|Chariots Of Fire|Vangelis|41319291
+
+# compositeurs|Films et dessins animés|Grandes musiques de film|De quel film vient cette musique ?
+Inception|Time|Hans Zimmer|6524423
+Interstellar|Cornfield Chase|Hans Zimmer|1137370842
+The Dark Knight|Why so Serious?|Hans Zimmer|904628
+Le bon, la brute et le truand|The Ecstasy Of Gold|Ennio Morricone|3089031
+Il était une fois dans l’Ouest|The Man With The Harmonica|Ennio Morricone|76541459
+Mission|Gabriel’s Oboe|Ennio Morricone|3360270
+Le Professionnel|Chi Mai|Ennio Morricone|76541473
+Mon nom est Personne|L’ Amas Sauvage|Ennio Morricone|85394592
+Superman|Theme from Superman|John Williams|3579856
+E.T. l’extra-terrestre|E.T. The Extraterrestrial: Flying|John Williams|124188420
+La Liste de Schindler|Theme From Schindler’s List|John Williams|6066638
+Edward aux mains d’argent|Ice Dance|Danny Elfman|1097358
+Le Dernier des Mohicans|Promentory|Trevor Jones|1763185267
+Braveheart|Main Title|James Horner|65442204
+Out of Africa|Out Of Africa : I Had A Farm In Africa|Red Room Orchestra & Singers|535568862
+Requiem for a Dream|Lux Aeterna|Clint Mansell|5416678
+Psychose|The Murder|National Philharmonic Orchestra,Bernard Hermann|143208576
+1492 : Christophe Colomb|Conquest of Paradise|Vangelis|726810
+Blade Runner|Blade Runner (End Titles)|Vangelis|691115
+Avengers|The Avengers|Alan Silvestri|17840804
+Avatar|Becoming one of "The People" Becoming one with Neytiri|James Horner|4828156
+Halloween|Halloween Theme|John Carpenter|555263792
+La Panthère rose|The Pink Panther Theme|Henry Mancini & His Orchestra|13163276
+Dune|Paul’s Dream|Hans Zimmer|1458338372
+Le Dernier Samouraï|A Way of Life|Hans Zimmer|3599180
+La La Land|Mia & Sebastian’s Theme|Justin Hurwitz|137727915
+
+# filmsfr|Films et dessins animés|Films français|De quel film vient cette musique ?
+Intouchables|Una Mattina|Ludovico Einaudi|3856158791
+Le Fabuleux Destin d’Amélie Poulain|Comptine d’un autre été, l’après-midi|Yann Tiersen|1412033732
+Le Grand Blond avec une chaussure noire|Le grand blond|Vladimir Cosma|93114768
+Les Aventures de Rabbi Jacob|Rabbi Jacob|Vladimir Cosma|699264732
+La Boum|Reality|Richard Sanderson|93114370
+La Boum 2|Your Eyes|Vladimir Cosma|93113972
+Les Choristes|Vois sur ton chemin|Bruno Coulais|2170355777
+Le Grand Bleu|The Big Blue Overture|Eric Serra|709829842
+Les Demoiselles de Rochefort|Chanson des jumelles|Michel Legrand|3581949451
+Un homme et une femme|Un homme et une femme (Instrumental)|Francis Lai|49634641
+Le Gendarme de Saint-Tropez|Douliou douliou Saint-Tropez|Raymond Lefèvre|2256122897
+Borsalino|Borsalino Theme|Claude Bolling|137070948
+L’As des as|L’as des as|Vladimir Cosma|93114916
+Diva|Sentimental Walk|Chet Baker|93114258
+Le Cinquième Élément|The Diva Dance|Eric Serra|707345202
+Jeux interdits|Romance Anónimo|Narciso Yepes|515295682
+Léon|Shape Of My Heart|Sting|530979521
+Bienvenue chez les Ch’tis|Bienvenue chez les ch’tis (Générique début)|Philippe Rombi|2788667292
+La Famille Bélier|Je vole|Louane|3260573441
+Podium|Alexandrie Alexandra|Claude François|793796
+Le Père Noël est une ordure|Destinée|Guy Marchand|1720221
+Les Parapluies de Cherbourg|I Will Wait for You|Michel Legrand|346046811
+
+# bond|Films et dessins animés|James Bond|De quel James Bond vient cette chanson ?
+James Bond contre Dr No|The James Bond Theme|Monty Norman|3200589
+Goldfinger|Goldfinger|Shirley Bassey|3276735
+Les diamants sont éternels|Diamonds Are Forever|Shirley Bassey|3124362
+Vivre et laisser mourir|Live And Let Die|Paul McCartney|126368823
+L’Espion qui m’aimait|Nobody Does It Better|Carly Simon|3169698
+Moonraker|Moonraker|Shirley Bassey|5533432
+Rien que pour vos yeux|For Your Eyes Only|Sheena Easton|68895740
+Dangereusement vôtre|A View to a Kill|Duran Duran|3130429
+Tuer n’est pas jouer|The Living Daylights|a-ha|4094807
+Permis de tuer|Licence To Kill|Gladys Knight|2434771
+GoldenEye|Goldeneye|Tina Turner|3147390
+Demain ne meurt jamais|Tomorrow Never Dies|Sheryl Crow|13659976
+Le monde ne suffit pas|The World Is Not Enough|Garbage|1761526417
+Meurs un autre jour|Die Another Day|Madonna|783963
+Casino Royale|You Know My Name|Chris Cornell|584262412
+Quantum of Solace|Another Way to Die|Jack White|2466273
+Skyfall|Skyfall|Adele|82715364
+Spectre|Writing’s On The Wall|Sam Smith|107900036
+Mourir peut attendre|No Time To Die|Billie Eilish|877873612
+On ne vit que deux fois|You Only Live Twice|Nancy Sinatra|1110233672
+Opération Tonnerre|Thunderball|Tom Jones|525869952
+Octopussy|All Time High|Rita Coolidge|38988191
+
+# comedies|Films et dessins animés|Comédies musicales au cinéma|De quel film vient cette chanson ?
+Grease|You’re The One That I Want|John Travolta|781563062
+Grease|Summer Nights|John Travolta|781563042
+Mamma Mia!|Dancing Queen|Meryl Streep|1578993
+La La Land|City Of Stars|Ryan Gosling|137727921
+La La Land|Another Day Of Sun|La La Land Cast|137727911
+The Greatest Showman|This Is Me|Keala Settle|435175512
+The Greatest Showman|The Greatest Show|Hugh Jackman|435175452
+Chantons sous la pluie|Singin’ In The Rain|Gene Kelly|3991703
+Le Magicien d’Oz|Over The Rainbow|Judy Garland|647350552
+La Mélodie du bonheur|My Favorite Things|Julie Andrews|1217345822
+Moulin Rouge !|Come What May|Nicole Kidman|916368
+Moulin Rouge !|Lady Marmalade|Christina Aguilera|1750207697
+The Rocky Horror Picture Show|Time Warp|Richard O’Brien|1181467072
+The Blues Brothers|Everybody Needs Somebody to Love|The Blues Brothers|13100386
+Fame|Fame|Irene Cara|647797132
+Chicago|Overture/And All That Jazz|Catherine Zeta-Jones|850073
+High School Musical|We’re All In This Together|High School Musical Cast|4242714
+Camp Rock|This Is Me|Demi Lovato|24394231
+A Star Is Born|Shallow|Lady Gaga|561856742
+West Side Story|America from West Side Story|Rita Moreno|1035374
+Hairspray|You Can’t Stop The Beat|Elijah Kelley|647341092
+Wicked|Defying Gravity|Cynthia Erivo|3100316061
+Les Misérables|I Dreamed A Dream|Anne Hathaway|63041537
+New York, New York|Theme From "New York, New York"|Liza Minnelli|830848
+
+# series|Séries et télé|Séries américaines|De quelle série vient ce générique ?
+Friends|I’ll Be There for You|The Rembrandts|769477
+Game of Thrones|Main Title|Ramin Djawadi|117729426
+Stranger Things|Stranger Things (Extended)|Kyle Dixon & Michael Stein|130447114
+X-Files|Materia Primoris: The X-Files Theme (Main Title)|Mark Snow|3910006
+Breaking Bad|Breaking Bad Main Title Theme (Extended)|Dave Porter|69838319
+The Big Bang Theory|Big Bang Theory Theme|Barenaked Ladies|13805986
+Beverly Hills|Beverly Hills 90210|Génération TV|2578327
+Les Experts|Who Are You|The Who|540165792
+Les Experts : Miami|Won’t Get Fooled Again|The Who|2121813
+Dr House|Teardrop|Massive Attack|3129748
+Malcolm|Boss of Me|They Might Be Giants|1650732992
+Alerte à Malibu|I’m Always Here|Jimi Jamison|11344488
+Dawson|I Don’t Want to Wait|Paula Cole|3667834
+Les Frères Scott|I Don’t Want to Be|Gavin DeGraw|88209919
+Charmed|How Soon Is Now?|The Smiths|5093609
+Desperate Housewives|Desperate Housewives Theme|Danny Elfman|4242620
+Le Prince de Bel-Air|The Fresh Prince of Bel-Air|TV Themes|2133471537
+Twin Peaks|Twin Peaks Theme (Instrumental)|Angelo Badalamenti|7337260
+The Walking Dead|Theme from the Walking Dead|Bear McCreary|414308332
+Mercredi|Goo Goo Muck|The Cramps|3105075
+Westworld|Main Title Theme - Westworld|Ramin Djawadi|647367982
+Dexter|Dexter Main Title|Rolfe Kent|1103540622
+Les Simpson|Main Title Theme|Danny Elfman|2786250902
+The Last of Us|The Last of Us|Gustavo Santaolalla|67770820
+Succession|Succession|Nicholas Britell|890421312
+Peaky Blinders|Red Right Hand|Nick Cave & The Bad Seeds|3782900242
+Squid Game|Pink Soldiers|Boris Way|1526674282
+La casa de papel|My Life Is Going On|Cecilia Krull|3260668671
+La casa de papel|Bella Ciao|Manu Pilas|3220819551
+Narcos|Tuyo|Rodrigo Amarante|573659482
+Bridgerton|Bridgerton Main Title|Kris Bowers|2834510072
+Vikings|If I Had a Heart|Fever Ray|1855670247
+Buffy contre les vampires|Buffy The Vampire Slayer|Brandon K. Verrett|112339442
+Smallville|Save Me|Remy Zero|3664135
+Newport Beach|California|Phantom Planet|624206
+
+# series2|Séries et télé|Séries cultes d’autrefois|De quelle série vient ce générique ?
+Mission impossible|Mission: Impossible|Lalo Schifrin|876476
+Starsky et Hutch|Starsky & Hutch-"Gotcha": Theme from the Television Series (Tom Scott) SIngle|Dominik Hauser|44789671
+L’Agence tous risques|The A-Team|Dominik Hauser|17955553
+Magnum|Magnum, P.I.|Daniel Caine Orchestra|11967422
+MacGyver|MacGyver Theme|Hollywood TV Players|81265192
+K 2000|Main Title|Stu Phillips|1053752862
+Deux flics à Miami|Miami Vice Theme|Jan Hammer|906590
+Dallas|Dallas|Dominik Hauser|116040812
+Dynastie|Main Title|Meridian Productions|2326521415
+Amicalement vôtre|Theme|Persuaders|73388384
+Chapeau melon et bottes de cuir|The Avengers|Dominik Hauser|18004414
+Les Mystères de l’Ouest|The Wild Wild West-Theme from the CBS television series|Dominik Hauser|53361451
+Hawaï police d’état|Hawaii Five O|The Ventures|3020030961
+Batman|Batman Theme|Neal Hefti & his Orchestra and Chorus|2661713
+La Petite Maison dans la prairie|Little House On the Prairie|David Rose Orchestra|38378411
+La croisière s’amuse|Love Boat|Jack Jones|3065628041
+Bonanza|Bonanza Theme|Nelson Riddle & His Orchestra|145432688
+La Famille Addams|Main Theme: The Addams Family|Vic Mizzy and His Orchestra and Chorus|7526273
+Doctor Who|Doctor Who Theme|Murray Gold|3507374091
+Star Trek|Star Trek Theme (Main Title)|Alexander Courage|5741011
+Columbo|Mystery Movie Theme|Henry Mancini & His Orchestra|6087723
+Wonder Woman|Wonder Woman Main Theme|Geek Music|2431672215
+
+# telefr|Séries et télé|Télé et séries françaises|De quelle émission ou série vient cette musique ?
+Hélène et les Garçons|Pour l’amour d’un garçon (Générique de la série TV "Hélène et les garçons")|Hélène|16558913
+Premiers Baisers|Rien que toi pour m’endormir|Emmanuelle|2269795457
+Les Brigades du Tigre|Les brigades du Tigre: La complainte des Apaches (Générique de la série télévisée)|Claude Bolling|137064236
+Arsène Lupin|L’arsène|Jacques Dutronc|129637814
+Belle et Sébastien|L’oiseau|Solann|3067829841
+Des chiffres et des lettres|Des chiffres et des lettres (Alabama Trail)|Eddie Warner|5933144
+Les Revenants|Hungry Face|Mogwai|835949112
+Un village français|Un village français (Générique)|Eric Neveux|71468467
+Apostrophes|Concerto pour Piano No.1 en fa dièse mineur, Op. 1: I. Vivace|Orchestre Philharmonique de Londres|12225539
+Miraculous|Miraculous (générique de la série TV "Tales of Ladybug & Cat Noir" )|Lou|931362352
+Château Vallon|Puissance et gloire|Herbert Leonard|142785624
+Salut les Musclés|La fête au village|Les Musclés|6429174
+Thierry la Fronde|Thierry La Fronde|Jacques Loussier|70311165
+Cinéma de minuit|Cinéma de minuit|Francis Lai|2665699
+Bonne nuit les petits|Petits amis, bonjour|Bonne Nuit Les Petits|70976612
+L’Île aux enfants|L’Île aux enfants|Thierry Gali|2968386771
+Récré A2|Enfin Récré A2|Dorothée|130861604
+Commissaire Moulin|Commissaire Moulin, générique début|François de Roubaix|429682982
+Le Bébête Show|Le Bébête Show|Le Bébête Show|15632437
+Lupin|Lupin|Mathieu Lamboley|1183754172
+Dix pour cent|Dix pour cent (Call My Agent) [Arr. Gonet]|Camille Berthollet|1579516302
+
+# dessins|Séries et télé|Dessins animés d’enfance|De quel dessin animé vient ce générique ?
+Goldorak|Goldorak|Noam|77387395
+Capitaine Flam|Capitaine Flam: La chevauchée du Capitaine Flam|Richard Simon|5933149
+Albator|Albator, le corsaire de l’espace|Éric Charden|38892081
+Candy|Au Pays de Candy|Dominique Poulain|3744570
+Les Mystérieuses Cités d’or|Les cités d’or|Le Groupe Apollo|426623852
+Ulysse 31|Ulysse 31|Lionel Leroy|81670602
+Inspecteur Gadget|Inspecteur Gadget|Jacques Cardona|81670580
+Il était une fois… la vie|Générique Hymne à la vie|Michel Legrand|1181039152
+Dragon Ball Z|Dragon Ball|Ariane|97642090
+Olive et Tom|Olive Et Tom|Top TV 80|1436685
+Les Chevaliers du Zodiaque|Les chevaliers du zodiaque|Bernard Minet|8134110
+Nicky Larson|Nicky Larson (Générique)|Jean-Paul Césari|97792162
+Jeanne et Serge|Jeanne et Serge|Bernard Minet|872371062
+Juliette je t’aime|Juliette je t’aime|Bernard Minet|8134117
+Sailor Moon|Sailor Moon (Générique)|Bernard Minet|96816986
+Tom Sawyer|Tom Sawyer c’est l’Amérique|Elfie|2725527131
+Rémi sans famille|Rémi sans famille (Générique début)|Romaric Laurence|2159706397
+Cat’s Eye|Signé Cat’s Eyes (Générique de la série télévisée)|Isabelle Guillard|38892111
+Pokémon|Pokémon (Attrapez-les tous)|Bob & Konnie Patline|1263897672
+Les Tortues Ninja|Tortues Ninja|Meancat Tv|3801856172
+Bob l’éponge|SpongeBob SquarePants Theme Song|SpongeBob SquarePants|2958441
+Miraculous|Miraculous (générique de la série TV "Tales of Ladybug & Cat Noir" )|Lou|931362352
+Scooby-Doo|Scooby-Doo, Where Are You?|Bank of Harmony|3567792491
+Totally Spies|Totally Spies! Theme Song: Mission Top Secret|Totally Spies!|3073728231
+
+# anime|Séries et télé|Animés japonais|De quel animé vient ce générique ?
+Naruto|Haruka Kanata|Asian Kung-Fu Generation|1100592452
+Naruto Shippuden|Blue Bird|Ikimonogakari|121134202
+Naruto Shippuden|Silhouette|KANA-BOON|976040302
+One Piece|We Are!|Hiroshi Kitadani|3033808841
+L’Attaque des Titans|Guren No Yumiya|Linked Horizon|472698952
+L’Attaque des Titans|The Rumbling|SiM|1631576052
+Demon Slayer|Gurenge|LiSA|1093334492
+Jujutsu Kaisen|Kaikai Kitan|Eve|1143848452
+Jujutsu Kaisen|SPECIALZ|King Gnu|2413426495
+Tokyo Ghoul|Unravel|TK from Ling tosite sigure|975968052
+Death Note|the WORLD|Nightmare|2665289662
+Neon Genesis Evangelion|The Cruel Angel’s Thesis|Yoko Takahashi|1143838252
+Dragon Ball Z|Cha-La Head-Cha-La|Kageyama Hironobu|1576033002
+Chainsaw Man|KICK BACK|Kenshi Yonezu|1946911957
+Spy x Family|Mixed Nuts|OFFICIAL HIGE DANDISM|1701852587
+Oshi no Ko|アイドル|YOASOBI|2210493097
+Cowboy Bebop|Tank!|Seatbelts|1006888182
+Fullmetal Alchemist Brotherhood|Again|yui|975952742
+Bleach|*Asterisk|Orange Range|975900332
+My Hero Academia|Peace Sign|Kenshi Yonezu|1355416752
+Hunter x Hunter|departure!|Masatoshi Ono|2665357712
+Frieren|勇者|YOASOBI|2449469235
+One Punch Man|THE HERO!!: Ikareru Kobushi ni Hi o Tsukero|JAM Project|4293128972
+Your Name|Zenzenzense|Radwimps|1017605332
+Blue Lock|Chaos Ga Kiwamaru|UNISON SQUARE GARDEN|1951233967
+Dan Da Dan|Otonoke|Creepy Nuts|3024903811
+
+# jeux|Jeux vidéo|Jeux vidéo cultes|De quel jeu vient cette musique ?
+Tetris|Korobeiniki|The Alexandrov Red Army Chorus|943685352
+Super Mario Bros.|Super Mario Bros. Main Theme|Geek Music|135338590
+The Legend of Zelda|The Legend of Zelda Main Theme|Modern Day Troubadour|2470192965
+Minecraft|Sweden|C418|3765726752
+The Elder Scrolls V: Skyrim|Dragonborn|Jeremy Soule|3627500332
+Halo|Halo Theme|Andy Lange & Ben McLain|112418768
+The Last of Us|The Last of Us|Gustavo Santaolalla|67770820
+Assassin’s Creed II|Ezio’s Family|Jesper Kyd|4602681
+Final Fantasy VII|One-Winged Angel (Final Fantasy VII)|Nobuo Uematsu|998526552
+Undertale|MEGALOVANIA|Toby Fox|413935242
+Sonic the Hedgehog|Green Hill Zone|Jon Batiste|558511152
+Pokémon Rouge et Bleu|Opening theme (Pokémon Red & Blue)|phelpschill|3507180271
+Street Fighter II|Guile’s Theme (Street Fighter II)|Daniel Tidwell|106675140
+Portal|Still Alive|Jonathan Coulton|3947067451
+Grand Theft Auto: San Andreas|Grand Theft Auto: San Andreas|Michael Hunter|2461610925
+The Witcher 3|Silver For Monsters...|Percival Schuttenbach|448311922
+God of War|God of War|Bear McCreary|484077812
+Red Dead Redemption|Far Away|José González|2023251507
+Mortal Kombat|Techno Syndrome (Mortal Kombat)|The Immortals|441426162
+League of Legends|Warriors|Imagine Dragons|109701582
+Angry Birds|Angry Birds Theme|Ari Pulkkinen|1899511177
+Cuphead|Floral Fury|Kristofer Maddigan|424486042
+Hollow Knight|Dirtmouth|Christopher Larkin|3495446561
+Clair Obscur: Expedition 33|Alicia|Lorien Testard|3315246251
+Pac-Man|Pac-Man Fever|Buckner & Garcia|1259394
+Animal Crossing|Animal Crossing New Horizons Main Theme (Animal Crossing New Horizons)|Makir|1088556002
+Donkey Kong Country|Aquatic Ambiance|JiggyTones|3704145232
+Metal Gear Solid 3|Snake Eater|Cynthia Harrell|621152662
+Silent Hill 2|Theme of Laura|Akira Yamaoka|621145402
+
+# wwe|Sport|WWE : les entrées de catcheurs|À qui appartient cette musique d’entrée ?
+John Cena|The Time Is Now|WWE|4040411431
+The Undertaker|WWE: Rest In Peace (Undertaker)|WWE|4040404871
+The Rock|WWE: Electrifying (The Rock)|WWE|4040403741
+Stone Cold Steve Austin|I Won’t Do What You Tell Me (Stone Cold Steve Austin)|WWE|4040405101
+Triple H|WWE: The Game (Triple H)|WWE|4040404471
+Triple H|WWE: King of Kings (Triple H)|WWE|4040406101
+Randy Orton|Voices (Randy Orton)|Rev Theory|3099642701
+Batista|I Walk Alone (Batista)|WWE|4040405801
+Edge|Metalingus|Alter Bridge|80274812
+Rey Mysterio|Booyaka 619 (Rey Mysterio)|WWE|4040413231
+CM Punk|Cult of Personality|Living Colour|2485821
+Shawn Michaels|Sexy Boy|WWE|4040405761
+D-Generation X|Break It Down|Flashback Avenue|4145080232
+Kane|Veil of Fire (Kane)|WWE|4040412551
+Roman Reigns|WWE: Head of the Table (Roman Reigns)|WWE|4040404671
+Seth Rollins|The Second Coming - Burn It Down|Geek Music|1355158962
+Brock Lesnar|Next Big Thing (Brock Lesnar)|WWE|4040412511
+Kurt Angle|Medal (Retirement Medley) [Kurt Angle]|WWE|4040413941
+Jeff Hardy|No More Words (Jeff Hardy)|WWE|4040412241
+Chris Jericho|Break the Walls Down (Chris Jericho)|WWE|4040412581
+Eddie Guerrero|Eddie Guerrero (I lie, I Cheat, I Steal)|Kody Allen Murray|4225312782
+Hulk Hogan|Real American|Rick Derringer|78204728
+Bret Hart|Hart Attack (Bret Hart)|WWE|4040410871
+Big Show|Crank It Up (Made Famous by Brand New Sin)|Wrestling Heroes|6877695
+The Miz|WWE: I Came To Play (The Miz)|WWE|4040404511
+Cody Rhodes|Kingdom|Downstait|130080240
+AJ Styles|Phenomenal (AJ Styles)|Florian Haack|427131632
+Daniel Bryan|Flight of the Valkyries (Daniel Bryan)|WWE|4040412631
+Sami Zayn|WWE: Worlds Apart (Sami Zayn)|WWE|4040412231
+Rhea Ripley|Demon In Your Dreams - Rhea Ripley (Cover)|Dr. Corpse|3183981251
+Becky Lynch|WWE: Celtic Invasion (Becky Lynch)|WWE|4040402221
+Mr. McMahon|WWE: No Chance In Hell (Mr. McMahon)|WWE|4040404621
+Shinsuke Nakamura|WWE: The Rising Sun (Shinsuke Nakamura)|WWE|4040403151
+Bray Wyatt|Live in Fear|Suplex Sound|2660332642
+
+# stade|Sport|Ambiance de stade|
+We Will Rock You, Queen|We Will Rock You|Queen|4092312801
+We Are the Champions, Queen|We Are the Champions|Queen|4092339021
+Seven Nation Army, The White Stripes|Seven Nation Army|The White Stripes|1153182282
+Freed from Desire, Gala|Freed from Desire|Gala|6907156
+I Will Survive, Gloria Gaynor|I Will Survive|Gloria Gaynor|1421635422
+Eye of the Tiger, Survivor|Eye of the Tiger|Survivor|576431
+The Final Countdown, Europe|The Final Countdown|Europe|858371
+Waka Waka (This Time for Africa), Shakira|Waka Waka (This Time for Africa)|Shakira|6048762
+Wavin’ Flag, K’naan|Wavin’ Flag|K’naan|6717372
+The Cup of Life, Ricky Martin|The Cup of Life|Ricky Martin|13111375
+Ramenez la coupe à la maison, Vegedream|Ramenez la coupe à la maison|Vegedream|529239981
+You’ll Never Walk Alone, Gerry & The Pacemakers|You’ll Never Walk Alone|Gerry & The Pacemakers|3164746
+Sweet Caroline, Neil Diamond|Sweet Caroline|Neil Diamond|145434430
+Thunderstruck, AC/DC|Thunderstruck|AC/DC|92720102
+Samba de Janeiro, Bellini|Samba de Janeiro|Bellini|1822997377
+Chelsea Dagger, The Fratellis|Chelsea Dagger|The Fratellis|1760905137
+Jump Around, House Of Pain|Jump Around|House Of Pain|1584589772
+Pump It, Black Eyed Peas|Pump It|Black Eyed Peas|7375556
+Kernkraft 400, Zombie Nation|Kernkraft 400|Zombie Nation|140013757
+Song 2, Blur|Song 2|Blur|3102130
+Can’t Hold Us, Macklemore|Can’t Hold Us|Macklemore|61424044
+Tous ensemble, Johnny Hallyday|Tous ensemble|Johnny Hallyday|1407993452
+Gimme! Gimme! Gimme!, ABBA|Gimme! Gimme! Gimme!|ABBA|884041
+Three Lions, Baddiel|Three Lions|Baddiel|4135994581
+María, Ricky Martin|María|Ricky Martin|13704581
+
+# hymnes|Sport|Hymnes nationaux|De quel pays est-ce l’hymne ?
+France|La Marseillaise|ARNAUD KIENTZ|126359219
+États-Unis|U.s.a. - the star spangled banner, national anthem, nationalhymne, hymne national, himno nacional, национальный гимн|Star Spangled Banner|825418952
+Royaume-Uni|God Save the King (National Anthem of The United Kingdom)|The Nationalism|2791523392
+Allemagne|Deutschlandlied (German National Anthem)|Device Orchestra|2468192105
+Italie|Italian National Anthem (Fratelli d’Italia)|The Universal Band|126724469
+Espagne|Marcha Real (National Anthem of Spain)|Spain|3028646621
+Portugal|Portugal: A Portuguesa (Portuguese National Anthem)|National Anthems of the World Orchestra|79545724
+Belgique|Belgium National Anthem (Belgium - La Brabanconne) (Nationaal volkslied van België)|The Universal Band|126724453
+Brésil|Brazilian National Anthem (Brazil - Hino Nacional Brasileiro) (Hino Nacional Brasileiro)|The Universal Band|126724429
+Argentine|Argentina National Anthem|La Patria|1198106202
+Russie|Russia National Anthem|Navy Band|125029628
+Canada|O Canada (National Anthem of Canada)|Canada|3339463301
+Japon|Kimigayo (Japan National Anthem)|Japan|3066051351
+Algérie|Algeria: Kassaman (Algerian National Anthem)|National Anthems of the World Orchestra|79545282
+Maroc|Morocco National Anthem|Navy Band|125029742
+Pays de Galles|Wales: Hen Wlad Fy Nhadau (Land of My Fathers), "The land of my fathers is dear unto me…" [arr. P. Breiner]|Slovak Radio Symphony Orchestra|2777744551
+Irlande|Irlande - Amhrán Na bhFiann - Hymne national irlandais ( La chanson du soldat )|Ensemble du monde|423074712
+Afrique du Sud|South Africa Anthem (Nkosi Sikelel’ iAfrika)|National Anthems Orchestra|828264872
+Israël|Hatikvah (Israel National Anthem)|Shanee|2957238971
+Chine|Chinese Anthem - March of the Volunteers, Hymne National Chinois, Himno Nacional, Chinesische Nationalhymne, 义勇军进行曲|National Anthem China|825417942
+
+# noel|Fêtes et ambiances|Noël : les tubes|
+All I Want for Christmas Is You, Mariah Carey|All I Want for Christmas Is You|Mariah Carey|62710442
+Last Christmas, Wham!|Last Christmas|Wham!|1036586
+Jingle Bell Rock, Bobby Helms|Jingle Bell Rock|Bobby Helms|24136701
+Rockin’ Around the Christmas Tree, Brenda Lee|Rockin’ Around the Christmas Tree|Brenda Lee|24136731
+Let It Snow! Let It Snow! Let It Snow!, Dean Martin|Let It Snow! Let It Snow! Let It Snow!|Dean Martin|4304510
+Feliz Navidad, José Feliciano|Feliz Navidad|José Feliciano|991049
+White Christmas, Bing Crosby|White Christmas|Bing Crosby|788295
+It’s Beginning to Look a Lot Like Christmas, Michael Bublé|It’s Beginning to Look a Lot Like Christmas|Michael Bublé|3498124201
+Santa Baby, Eartha Kitt|Santa Baby|Eartha Kitt|960351
+Blue Christmas, Elvis Presley|Blue Christmas|Elvis Presley|571386742
+Driving Home for Christmas, Chris Rea|Driving Home for Christmas|Chris Rea|431825032
+Wonderful Christmastime, Paul McCartney|Wonderful Christmastime|Paul McCartney|640963102
+Do They Know It’s Christmas?, Band Aid|Do They Know It’s Christmas?|Band Aid|2261797
+Merry Christmas Everyone, Shakin’ Stevens|Merry Christmas Everyone|Shakin’ Stevens|1132604282
+Santa Tell Me, Ariana Grande|Santa Tell Me|Ariana Grande|90728983
+Underneath the Tree, Kelly Clarkson|Underneath the Tree|Kelly Clarkson|71785634
+Step Into Christmas, Elton John|Step Into Christmas|Elton John|1124124
+It’s the Most Wonderful Time of the Year, Andy Williams|It’s the Most Wonderful Time of the Year|Andy Williams|571386622
+The Christmas Song, Nat King Cole|The Christmas Song|Nat King Cole|4228126
+Run Rudolph Run, Chuck Berry|Run Rudolph Run|Chuck Berry|7372854
+Christmas (Baby Please Come Home), Darlene Love|Christmas (Baby Please Come Home)|Darlene Love|13073002
+Merry Xmas Everybody, Slade|Merry Xmas Everybody|Slade|4093543081
+Fairytale of New York, The Pogues|Fairytale of New York|The Pogues|674162
+Happy Xmas (War Is Over), John Lennon|Happy Xmas (War Is Over)|John Lennon|564955992
+Mistletoe, Justin Bieber|Mistletoe|Justin Bieber|14309710
+Carol of the Bells, Lindsey Stirling|Carol of the Bells|Lindsey Stirling|568148612
+Sleigh Ride, The Ronettes|Sleigh Ride|The Ronettes|13072996
+Santa Claus Is Comin’ to Town, Frank Sinatra|Santa Claus Is Comin’ to Town|Frank Sinatra|788290
+A Holly Jolly Christmas, Burl Ives|A Holly Jolly Christmas|Burl Ives|584448352
+
+# noelfr|Fêtes et ambiances|Noël en français|Quel est ce chant de Noël ?
+Petit Papa Noël|Petit Papa Noël|Tino Rossi|3104809
+Vive le vent|Vive le Vent|Chant De Noël|1174961942
+Mon beau sapin|Mon beau sapin|Tino Rossi|553016112
+Douce nuit|Douce Nuit, Sainte Nuit|Les Petits Chanteurs A La Croix De Bois|10828545
+Il est né le divin enfant|Il est né le divin enfant|Mireille Mathieu|113416664
+Les anges dans nos campagnes|Les anges dans nos campagnes|Les Petits Chanteurs A La Croix De Bois|1534602142
+Minuit, chrétiens|Minuit chrétiens|Tino Rossi|1536647022
+L’Enfant au tambour|L’enfant au tambour|Nana Mouskouri|2424225
+Noël blanc|Noël blanc|Tino Rossi|553016102
+Entre le bœuf et l’âne gris|Entre le boeuf et l’âne gris|Les Petits Chanteurs A La Croix De Bois|393724312
+Petit garçon|Petit garçon|Graeme Allwright|2423989
+Le Père Noël noir|Le Père Noël noir|Renaud|3088192821
+Noël interdit|Noël interdit|Johnny Hallyday|558520732
+Petit Renne au nez rouge|Le petit renne au nez rouge|Henri Dès|453577132
+La fille du Père Noël|La fille du Père Noël|Jacques Dutronc|540427
+Venez, divin Messie|Venez Divin Messie|Les Petits Chanteurs A La Croix De Bois|1534602202
+Le Noël de la rue|Le Noël de la rue|Edith Piaf|862424642
+Noël à Jérusalem|Noël à Jérusalem|Enrico Macias|4482721462
+Promenade en traîneau|Promenade en Traineau|Roch Voisine|1011083
+Trois anges sont venus ce soir|Trois anges sont venus ce soir|Tino Rossi|2581899632
+
+# slows|Fêtes et ambiances|Slows inoubliables|
+Hotel California, Eagles|Hotel California|Eagles|426703682
+Careless Whisper, George Michael|Careless Whisper|George Michael|14525086
+Still Loving You, Scorpions|Still Loving You|Scorpions|14299463
+I Want to Know What Love Is, Foreigner|I Want to Know What Love Is|Foreigner|977948
+Without You, Harry Nilsson|Without You|Harry Nilsson|717104332
+Nothing Compares 2 U, Sinéad O’Connor|Nothing Compares 2 U|Sinéad O’Connor|1787569267
+Unchained Melody, The Righteous Brothers|Unchained Melody|The Righteous Brothers|468253402
+When a Man Loves a Woman, Percy Sledge|When a Man Loves a Woman|Percy Sledge|727540
+(Everything I Do) I Do It for You, Bryan Adams|(Everything I Do) I Do It for You|Bryan Adams|457273802
+Nights in White Satin, The Moody Blues|Nights in White Satin|The Moody Blues|366450991
+A Whiter Shade of Pale, Procol Harum|A Whiter Shade of Pale|Procol Harum|109300764
+Angie, The Rolling Stones|Angie|The Rolling Stones|4124759
+I’m Not in Love, 10cc|I’m Not in Love|10cc|1581601
+Purple Rain, Prince|Purple Rain|Prince|374283061
+Endless Love, Diana Ross|Endless Love|Diana Ross|1347341222
+How Deep Is Your Love, Bee Gees|How Deep Is Your Love|Bee Gees|350027751
+Je t’aime… moi non plus, Serge Gainsbourg|Je t’aime… moi non plus|Serge Gainsbourg|119874134
+Total Eclipse of the Heart, Bonnie Tyler|Total Eclipse of the Heart|Bonnie Tyler|5404547
+Wind of Change, Scorpions|Wind of Change|Scorpions|927900
+Reality, Richard Sanderson|Reality|Richard Sanderson|93114370
+Hello, Lionel Richie|Hello|Lionel Richie|918048
+Forever Young, Alphaville|Forever Young|Alphaville|698274
+Mandy, Barry Manilow|Mandy|Barry Manilow|548250
+November Rain, Guns N’ Roses|November Rain|Guns N’ Roses|1169683
+The Lady in Red, Chris de Burgh|The Lady in Red|Chris de Burgh|522720742
+
+# duos|Fêtes et ambiances|Duos célèbres|
+Don’t Go Breaking My Heart, Elton John|Don’t Go Breaking My Heart|Elton John|1162676
+Under Pressure, Queen|Under Pressure|Queen|4091932171
+I Got You Babe, Sonny & Cher|I Got You Babe|Sonny & Cher|735788
+Islands in the Stream, Kenny Rogers|Islands in the Stream|Kenny Rogers|4285144272
+Endless Love, Lionel Richie|Endless Love|Lionel Richie|906584
+Je te donne, Jean-Jacques Goldman|Je te donne|Jean-Jacques Goldman|730166752
+Paroles, paroles, Dalida|Paroles, paroles|Dalida|1582058
+Besoin de rien, envie de toi, Peter et Sloane|Besoin de rien, envie de toi|Peter et Sloane|82603794
+Shallow, Lady Gaga|Shallow|Lady Gaga|561856742
+Señorita, Shawn Mendes|Señorita|Shawn Mendes|698905582
+Say Something, A Great Big World|Say Something|A Great Big World|72299954
+Beauty and the Beast, Céline Dion|Beauty and the Beast|Céline Dion|1016712
+Just Give Me a Reason, P!nk|Just Give Me a Reason|P!nk|60200391
+Somebody That I Used to Know, Gotye|Somebody That I Used to Know|Gotye|119615552
+Empire State of Mind, Jay-Z|Empire State of Mind|Jay-Z|90533119
+Love the Way You Lie, Eminem|Love the Way You Lie|Eminem|6461440
+Tout oublier, Angèle|Tout oublier|Angèle|546875592
+Là-bas, Jean-Jacques Goldman|Là-bas|Jean-Jacques Goldman|582157
+Manhattan-Kaboul, Renaud|Manhattan-Kaboul|Renaud|624630922
+Face à la mer, Calogero|Face à la mer|Calogero|132629130
+Up Where We Belong, Joe Cocker|Up Where We Belong|Joe Cocker|906585
+Ain’t No Mountain High Enough, Marvin Gaye|Ain’t No Mountain High Enough|Marvin Gaye|646327092
+Die With a Smile, Lady Gaga|Die With a Smile|Lady Gaga|2947516331
+Avant toi, Vitaa|Avant toi|Vitaa|1094348762
+Stumblin’ In, Chris Norman|Stumblin’ In|Chris Norman|1559253732
+Sous le vent, Céline Dion|Sous le vent|Céline Dion|871455
+
+# ete|Fêtes et ambiances|Tubes de l’été|
+Macarena, Los del Rio|Macarena|Los del Rio|990761
+Lambada, Kaoma|Lambada|Kaoma|309174
+Despacito, Luis Fonsi|Despacito|Luis Fonsi|623698142
+Mambo No. 5, Lou Bega|Mambo No. 5|Lou Bega|434625962
+Aserejé, Las Ketchup|Aserejé|Las Ketchup|578032122
+La Isla Bonita, Madonna|La Isla Bonita|Madonna|678372
+Tic, Tic Tac, Carrapicho|Tic, Tic Tac|Carrapicho|3030263841
+Alane, Wes|Alane|Wes|854009
+Waka Waka (This Time for Africa), Shakira|Waka Waka (This Time for Africa)|Shakira|6048762
+Danza Kuduro, Don Omar|Danza Kuduro|Don Omar|7600267
+Ai se eu te pego, Michel Teló|Ai se eu te pego|Michel Teló|2266742737
+Bailando, Enrique Iglesias|Bailando|Enrique Iglesias|765849012
+Suavemente, Elvis Crespo|Suavemente|Elvis Crespo|13211608
+Vamos a la playa, Righeira|Vamos a la playa|Righeira|383445301
+Sun Is Shining, Bob Marley|Sun Is Shining|Bob Marley|66315754
+Dragostea Din Tei, O-Zone|Dragostea Din Tei|O-Zone|1411240392
+Bamboléo, Gipsy Kings|Bamboléo|Gipsy Kings|14613554
+Moi… Lolita, Alizée|Moi… Lolita|Alizée|506372122
+Alors on danse, Stromae|Alors on danse|Stromae|6297555
+Bella, Maître Gims|Bella|Maître Gims|72717420
+Magic in the Air, Magic System|Magic in the Air|Magic System|77698470
+Djadja, Aya Nakamura|Djadja|Aya Nakamura|576851222
+Partenaire particulier, Partenaire Particulier|Partenaire particulier|Partenaire Particulier|2838140
+Zouk la sé sèl médikaman nou ni, Kassav’|Zouk la sé sèl médikaman nou ni|Kassav’|135944332
+Maldòn, Zouk Machine|Maldòn|Zouk Machine|62605724
+Summertime Sadness, Lana Del Rey|Summertime Sadness|Lana Del Rey|16149860
+Bum Bum Tam Tam, MC Fioti|Bum Bum Tam Tam|MC Fioti|439043812
+
+# choregraphies|Fêtes et ambiances|Danses et chorégraphies|
+Macarena, Los del Rio|Macarena|Los del Rio|990761
+Y.M.C.A., Village People|Y.M.C.A.|Village People|436646702
+Thriller, Michael Jackson|Thriller|Michael Jackson|555639
+Gangnam Style, PSY|Gangnam Style|PSY|60726278
+Saturday Night, Whigfield|Saturday Night|Whigfield|1768115937
+Cotton Eye Joe, Rednex|Cotton Eye Joe|Rednex|674051382
+Single Ladies, Beyoncé|Single Ladies|Beyoncé|2485118
+Le Petit Bonhomme en mousse, Patrick Sébastien|Le Petit Bonhomme en mousse|Patrick Sébastien|2183164
+Alexandrie Alexandra, Claude François|Alexandrie Alexandra|Claude François|793796
+Magnolias for Ever, Claude François|Magnolias for Ever|Claude François|743754
+Jerusalema, Master KG|Jerusalema|Master KG|1015793062
+La Tribu de Dana, Manau|La Tribu de Dana|Manau|2150228
+Cha Cha Slide, DJ Casper|Cha Cha Slide|DJ Casper|1675120907
+Axel F, Crazy Frog|Axel F|Crazy Frog|387670601
+Rasputin, Boney M.|Rasputin|Boney M.|364962
+Born to Be Alive, Patrick Hernandez|Born to Be Alive|Patrick Hernandez|4077573
+Le Jerk, Thierry Hazard|Le Jerk|Thierry Hazard|3786036262
+Agadou, Patrick Zabé|Agadou|Patrick Zabé|1405601062
+Les Démons de minuit, Images|Les Démons de minuit|Images|4108057
+Sorry, Justin Bieber|Sorry|Justin Bieber|112662366
+Vogue, Madonna|Vogue|Madonna|723903
+Aserejé, Las Ketchup|Aserejé|Las Ketchup|578032122
+Twist and Shout, The Beatles|Twist and Shout|The Beatles|116348340
+Let’s Twist Again, Chubby Checker|Let’s Twist Again|Chubby Checker|5904391
+La danse des canards, JJ Lionel|La danse des canards|JJ Lionel|254954
+
+# fete|Fêtes et ambiances|Soirée camping et fiesta|
+Le Petit Bonhomme en mousse, Patrick Sébastien|Le Petit Bonhomme en mousse|Patrick Sébastien|2183164
+Les Sardines, Patrick Sébastien|Les Sardines|Patrick Sébastien|2445471485
+Les Lacs du Connemara, Michel Sardou|Les Lacs du Connemara|Michel Sardou|882920
+Tomber la chemise, Zebda|Tomber la chemise|Zebda|2277531
+Magic in the Air, Magic System|Magic in the Air|Magic System|77698470
+Premier Gaou, Magic System|Premier Gaou|Magic System|482681822
+Ça fait rire les oiseaux, La Compagnie créole|Ça fait rire les oiseaux|La Compagnie créole|13025820
+Le Bal masqué, La Compagnie créole|Le Bal masqué|La Compagnie créole|13025821
+Vive le Douanier Rousseau, La Compagnie créole|Vive le Douanier Rousseau|La Compagnie créole|13025823
+Les Démons de minuit, Images|Les Démons de minuit|Images|4108057
+Alice, ça glisse, Francky Vincent|Alice, ça glisse|Francky Vincent|915362482
+Fruit de la passion, Francky Vincent|Fruit de la passion|Francky Vincent|915362462
+Zumba He Zumba Ha, DJ Mam’s|Zumba He Zumba Ha|DJ Mam’s|60768660
+Paquito, Banda|Paquito|Banda|2752184
+Partenaire particulier, Partenaire Particulier|Partenaire particulier|Partenaire Particulier|2838140
+Il tape sur des bambous, Philippe Lavil|Il tape sur des bambous|Philippe Lavil|1132232
+On va s’aimer, Gilbert Montagné|On va s’aimer|Gilbert Montagné|1142340
+Nuit de folie, Début de Soirée|Nuit de folie|Début de Soirée|14515358
+Le Jerk, Thierry Hazard|Le Jerk|Thierry Hazard|3786036262
+La Bamba, Los Lobos|La Bamba|Los Lobos|3819736
+T’as le look coco, Laroche Valmont|T’as le look coco|Laroche Valmont|1056341702
+Celebration, Kool & The Gang|Celebration|Kool & The Gang|95873824
+Tata Yoyo, Annie Cordy|Tata Yoyo|Annie Cordy|3785416142
+Emmenez-moi, Charles Aznavour|Emmenez-moi|Charles Aznavour|89572411
+Les Sunlights des tropiques, Gilbert Montagné|Les Sunlights des tropiques|Gilbert Montagné|1142341
+Cho ka ka o, Annie Cordy|Cho ka ka o|Annie Cordy|1075233652
+La Fiesta, Patrick Sébastien|La Fiesta|Patrick Sébastien|1810094587
+Macumba, Jean-Pierre Mader|Macumba|Jean-Pierre Mader|99095998
+L’Aventurier, Indochine|L’Aventurier|Indochine|1132150
+
+# unique|Fêtes et ambiances|Un seul tube et puis s’en va|
+Video Killed the Radio Star, The Buggles|Video Killed the Radio Star|The Buggles|4255660
+Tainted Love, Soft Cell|Tainted Love|Soft Cell|7303288
+Come On Eileen, Dexys Midnight Runners|Come On Eileen|Dexys Midnight Runners|4255658
+What Is Love, Haddaway|What Is Love|Haddaway|3786149242
+Blue (Da Ba Dee), Eiffel 65|Blue (Da Ba Dee)|Eiffel 65|89629797
+Who Let the Dogs Out, Baha Men|Who Let the Dogs Out|Baha Men|3389258
+Teenage Dirtbag, Wheatus|Teenage Dirtbag|Wheatus|870041
+Bitter Sweet Symphony, The Verve|Bitter Sweet Symphony|The Verve|398570642
+Mambo No. 5, Lou Bega|Mambo No. 5|Lou Bega|434625962
+You’re Beautiful, James Blunt|You’re Beautiful|James Blunt|2659940
+Don’t Worry, Be Happy, Bobby McFerrin|Don’t Worry, Be Happy|Bobby McFerrin|3127387
+Maniac, Michael Sembello|Maniac|Michael Sembello|540168502
+Born to Be Alive, Patrick Hernandez|Born to Be Alive|Patrick Hernandez|4077573
+Voyage, voyage, Desireless|Voyage, voyage|Desireless|4298172
+Nuit de folie, Début de Soirée|Nuit de folie|Début de Soirée|14515358
+Mickey, Toni Basil|Mickey|Toni Basil|2970082451
+Funkytown, Lipps Inc.|Funkytown|Lipps Inc.|1241609712
+My Sharona, The Knack|My Sharona|The Knack|3248376
+What’s Up?, 4 Non Blondes|What’s Up?|4 Non Blondes|2184743
+Torn, Natalie Imbruglia|Torn|Natalie Imbruglia|992131
+Lovefool, The Cardigans|Lovefool|The Cardigans|910474
+Tubthumping, Chumbawamba|Tubthumping|Chumbawamba|3154917
+Bad Day, Daniel Powter|Bad Day|Daniel Powter|6685848
+Harlem Shake, Baauer|Harlem Shake|Baauer|64734097
+Popcorn, Hot Butter|Popcorn|Hot Butter|108312306
+The Safety Dance, Men Without Hats|The Safety Dance|Men Without Hats|44279781
+Somebody’s Watching Me, Rockwell|Somebody’s Watching Me|Rockwell|1484703292
+99 Luftballons, Nena|99 Luftballons|Nena|3786206112
+Rapper’s Delight, The Sugarhill Gang|Rapper’s Delight|The Sugarhill Gang|3783071992
+
+# villes|Fêtes et ambiances|Villes et pays en chanson|
+Africa, Toto|Africa|Toto|1079668
+New York, New York, Frank Sinatra|New York, New York|Frank Sinatra|139902529
+Empire State of Mind, Jay-Z|Empire State of Mind|Jay-Z|90533119
+London Calling, The Clash|London Calling|The Clash|69924599
+Hotel California, Eagles|Hotel California|Eagles|426703682
+Les Lacs du Connemara, Michel Sardou|Les Lacs du Connemara|Michel Sardou|882920
+Toulouse, Claude Nougaro|Toulouse|Claude Nougaro|739415212
+Il est cinq heures, Paris s’éveille, Jacques Dutronc|Il est cinq heures, Paris s’éveille|Jacques Dutronc|540432
+Amsterdam, Jacques Brel|Amsterdam|Jacques Brel|121672886
+Göttingen, Barbara|Göttingen|Barbara|7024972
+San Francisco, Maxime Le Forestier|San Francisco|Maxime Le Forestier|2439440
+San Francisco (Be Sure to Wear Flowers in Your Hair), Scott McKenzie|San Francisco (Be Sure to Wear Flowers in Your Hair)|Scott McKenzie|620702232
+Barcelona, Freddie Mercury|Barcelona|Freddie Mercury|4092336421
+Vienna, Ultravox|Vienna|Ultravox|1787693427
+Kingston Town, UB40|Kingston Town|UB40|3167612
+Born in the U.S.A., Bruce Springsteen|Born in the U.S.A.|Bruce Springsteen|15586213
+Englishman in New York, Sting|Englishman in New York|Sting|2525863
+Down Under, Men at Work|Down Under|Men at Work|1030221
+Bruxelles je t’aime, Angèle|Bruxelles je t’aime|Angèle|1573406502
+Streets of Philadelphia, Bruce Springsteen|Streets of Philadelphia|Bruce Springsteen|552942362
+Alexandrie Alexandra, Claude François|Alexandrie Alexandra|Claude François|793796
+Walk Like an Egyptian, The Bangles|Walk Like an Egyptian|The Bangles|610231
+Sweet Home Alabama, Lynyrd Skynyrd|Sweet Home Alabama|Lynyrd Skynyrd|24949681
+Viva Las Vegas, Elvis Presley|Viva Las Vegas|Elvis Presley|15435388
+One Night in Bangkok, Murray Head|One Night in Bangkok|Murray Head|120075176
+Syracuse, Henri Salvador|Syracuse|Henri Salvador|3484555
+Les Champs-Élysées, Joe Dassin|Les Champs-Élysées|Joe Dassin|561685
+Nathalie, Gilbert Bécaud|Nathalie|Gilbert Bécaud|3105016
+
+# prenoms|Fêtes et ambiances|Prénoms en chanson|
+Roxanne, The Police|Roxanne|The Police|2525877
+Billie Jean, Michael Jackson|Billie Jean|Michael Jackson|4603408
+Jolene, Dolly Parton|Jolene|Dolly Parton|114422238
+Michelle, The Beatles|Michelle|The Beatles|116348264
+Angie, The Rolling Stones|Angie|The Rolling Stones|4124759
+Aline, Christophe|Aline|Christophe|3783107532
+Gabrielle, Johnny Hallyday|Gabrielle|Johnny Hallyday|2254111
+Laura, Johnny Hallyday|Laura|Johnny Hallyday|2308591
+Marie, Johnny Hallyday|Marie|Johnny Hallyday|7371095
+Nathalie, Gilbert Bécaud|Nathalie|Gilbert Bécaud|3105016
+Cécile, ma fille, Claude Nougaro|Cécile, ma fille|Claude Nougaro|1101586
+Isabelle, Jacques Brel|Isabelle|Jacques Brel|70780729
+Mathilde, Jacques Brel|Mathilde|Jacques Brel|2297142
+Céline, Hugues Aufray|Céline|Hugues Aufray|2150021
+Santiano, Hugues Aufray|Santiano|Hugues Aufray|2235136
+Aïcha, Khaled|Aïcha|Khaled|921886
+Belle, Garou|Belle|Garou|15220909
+Lola, Superbus|Lola|Superbus|435845152
+Hey Jude, The Beatles|Hey Jude|The Beatles|116348632
+Layla, Derek & The Dominos|Layla|Derek & The Dominos|10101850
+Maria, Blondie|Maria|Blondie|3805884212
+Rosanna, Toto|Rosanna|Toto|1079628
+Maria, Ricky Martin|Maria|Ricky Martin|13704581
+Fernando, ABBA|Fernando|ABBA|76376878
+Chiquitita, ABBA|Chiquitita|ABBA|76376876
+Lucie, Pascal Obispo|Lucie|Pascal Obispo|3471092231
+Melissa, Julien Clerc|Melissa|Julien Clerc|3105627
+Carmen, Stromae|Carmen|Stromae|4039470451
+Hey There Delilah, Plain White T’s|Hey There Delilah|Plain White T’s|921959412
+Jenny From the Block, Jennifer Lopez|Jenny From the Block|Jennifer Lopez|834387
+Marcia baïla, Les Rita Mitsouko|Marcia baïla|Les Rita Mitsouko|355774881
+Joe le taxi, Vanessa Paradis|Joe le taxi|Vanessa Paradis|2202840
+
+# amour|Fêtes et ambiances|Chansons d’amour en français|
+Je l’aime à mourir, Francis Cabrel|Je l’aime à mourir|Francis Cabrel|72064735
+Ne me quitte pas, Jacques Brel|Ne me quitte pas|Jacques Brel|2296855
+L’Hymne à l’amour, Édith Piaf|L’Hymne à l’amour|Édith Piaf|291446
+Que je t’aime, Johnny Hallyday|Que je t’aime|Johnny Hallyday|14113667
+Pour que tu m’aimes encore, Céline Dion|Pour que tu m’aimes encore|Céline Dion|13163980
+L’Encre de tes yeux, Francis Cabrel|L’Encre de tes yeux|Francis Cabrel|72064755
+Savoir aimer, Florent Pagny|Savoir aimer|Florent Pagny|984192
+La Maladie d’amour, Michel Sardou|La Maladie d’amour|Michel Sardou|1086370
+Et si tu n’existais pas, Joe Dassin|Et si tu n’existais pas|Joe Dassin|561686
+L’Été indien, Joe Dassin|L’Été indien|Joe Dassin|561683
+Mon amie la rose, Françoise Hardy|Mon amie la rose|Françoise Hardy|7956107
+Tous les garçons et les filles, Françoise Hardy|Tous les garçons et les filles|Françoise Hardy|540002
+Mistral gagnant, Renaud|Mistral gagnant|Renaud|5151905
+Je suis malade, Serge Lama|Je suis malade|Serge Lama|2326603
+Diego, libre dans sa tête, France Gall|Diego, libre dans sa tête|France Gall|61397421
+Si j’étais un homme, Diane Tell|Si j’étais un homme|Diane Tell|15556979
+Je t’aime, Lara Fabian|Je t’aime|Lara Fabian|80921604
+Caruso, Florent Pagny|Caruso|Florent Pagny|2114611
+Dis, quand reviendras-tu ?, Barbara|Dis, quand reviendras-tu ?|Barbara|3786031502
+La Javanaise, Serge Gainsbourg|La Javanaise|Serge Gainsbourg|508426542
+Quelqu’un m’a dit, Carla Bruni|Quelqu’un m’a dit|Carla Bruni|78749541
+Puisque tu pars, Jean-Jacques Goldman|Puisque tu pars|Jean-Jacques Goldman|582165
+On va s’aimer, Gilbert Montagné|On va s’aimer|Gilbert Montagné|1142340
+Je vais t’aimer, Michel Sardou|Je vais t’aimer|Michel Sardou|774810272
+Je t’aimais, je t’aime, je t’aimerai, Francis Cabrel|Je t’aimais, je t’aime, je t’aimerai|Francis Cabrel|72066529
+
+# boys|Fêtes et ambiances|Boys bands et girls bands|
+I Want It That Way, Backstreet Boys|I Want It That Way|Backstreet Boys|13141170
+Everybody (Backstreet’s Back), Backstreet Boys|Everybody (Backstreet’s Back)|Backstreet Boys|15608663
+Bye Bye Bye, *NSYNC|Bye Bye Bye|*NSYNC|71183268
+Wannabe, Spice Girls|Wannabe|Spice Girls|3133738
+Back for Good, Take That|Back for Good|Take That|848836952
+What Makes You Beautiful, One Direction|What Makes You Beautiful|One Direction|16667911
+Words, Boyzone|Words|Boyzone|90946489
+Say My Name, Destiny’s Child|Say My Name|Destiny’s Child|580936
+Survivor, Destiny’s Child|Survivor|Destiny’s Child|5817089
+No Scrubs, TLC|No Scrubs|TLC|1075781
+Waterfalls, TLC|Waterfalls|TLC|1043894
+All the Things She Said, t.A.T.u.|All the Things She Said|t.A.T.u.|884756
+Don’t Cha, The Pussycat Dolls|Don’t Cha|The Pussycat Dolls|646310892
+Flying Without Wings, Westlife|Flying Without Wings|Westlife|1170251862
+Pure Shores, All Saints|Pure Shores|All Saints|144189832
+Step by Step, New Kids On The Block|Step by Step|New Kids On The Block|1065849
+MMMBop, Hanson|MMMBop|Hanson|88685889
+Year 3000, Busted|Year 3000|Busted|24347371
+Whole Again, Atomic Kitten|Whole Again|Atomic Kitten|3240483
+Toutes les femmes de ta vie, L5|Toutes les femmes de ta vie|L5|2295226
+Black Magic, Little Mix|Black Magic|Little Mix|1540130952
+Work from Home, Fifth Harmony|Work from Home|Fifth Harmony|125513414
+Butter, BTS|Butter|BTS|1576169062
+Venus, Bananarama|Venus|Bananarama|420143322
+The Tide Is High, Atomic Kitten|The Tide Is High|Atomic Kitten|3240471
+Partir un jour, 2 Be 3|Partir un jour|2 Be 3|3099806
+
+# comptines|Fêtes et ambiances|Comptines et chansons d’enfants|Quelle est cette chanson ?
+Au clair de la lune|Au clair de la lune|Comptines TV|1398650382
+Frère Jacques|Frère Jacques|Comptines.net|4347414582
+Alouette|Alouette, gentille alouette|La Reine des chansons pour enfants et bébés|127376751
+Une souris verte|Une souris verte|Comptines.net|3515203041
+Il était un petit navire|Il était un petit navire|Comptines.net|3515202611
+Sur le pont d’Avignon|Sur le pont d’Avignon|La Reine des chansons pour enfants et bébés|127376765
+Ah ! les crocodiles|Ah les crocodiles|Comptines TV|1398650332
+Savez-vous planter les choux ?|Savez-vous planter les choux|La Reine des chansons pour enfants et bébés|628990212
+Meunier, tu dors|Meunier, tu dors|Comptines.net|3515202761
+À la claire fontaine|A la claire fontaine (Les plus belles comptines d’Okoo)|Élodie Frégé|1082495802
+Promenons-nous dans les bois|Promenons-nous dans les bois|La Reine des chansons pour enfants et bébés|127376747
+Pirouette, cacahuète|Pirouette, cacahuète|La Reine des chansons pour enfants et bébés|127376739
+Ainsi font, font, font|Ainsi font font font|Comptines TV|1398650422
+La Famille tortue|La famille tortue|Comptines TV|1398650322
+Un éléphant qui se balançait|Un éléphant qui se balançait|La Reine des chansons pour enfants et bébés|127376759
+Baby Shark|Baby Shark|Pinkfong|442041452
+J’ai du bon tabac|J’ai du bon tabac|Comptines.net|2890750
+Il pleut, il pleut, bergère|Il pleut, il pleut, bergère|Mister Toony|68805795
+
+# dorothee|Fêtes et ambiances|Souvenirs d’enfance|
+Hou ! La menteuse, Dorothée|Hou ! La menteuse|Dorothée|130861606
+Allô allô monsieur l’ordinateur, Dorothée|Allô allô monsieur l’ordinateur|Dorothée|519976032
+La Valise, Dorothée|La Valise|Dorothée|6043250
+Bécassine, Chantal Goya|Bécassine|Chantal Goya|3601600142
+Pandi-Panda, Chantal Goya|Pandi-Panda|Chantal Goya|1149141392
+Un lapin, Chantal Goya|Un lapin|Chantal Goya|1117545772
+Voulez-vous danser grand-mère, Chantal Goya|Voulez-vous danser grand-mère|Chantal Goya|1149131102
+Le Lion est mort ce soir, Pow Wow|Le Lion est mort ce soir|Pow Wow|2149986
+La Ballade des gens heureux, Gérard Lenorman|La Ballade des gens heureux|Gérard Lenorman|513829202
+Prendre un enfant, Yves Duteil|Prendre un enfant|Yves Duteil|365936121
+L’Oiseau et l’Enfant, Marie Myriam|L’Oiseau et l’Enfant|Marie Myriam|3352713141
+Dur dur d’être bébé !, Jordy|Dur dur d’être bébé !|Jordy|3068705921
+Le Jardin extraordinaire, Charles Trenet|Le Jardin extraordinaire|Charles Trenet|417199552
+Tata Yoyo, Annie Cordy|Tata Yoyo|Annie Cordy|3785416142
+Pour l’amour d’un garçon, Hélène|Pour l’amour d’un garçon|Hélène|16558913
+Peut-être qu’en septembre, Hélène|Peut-être qu’en septembre|Hélène|16558914
+Papaoutai, Stromae|Papaoutai|Stromae|67234288
+On écrit sur les murs, Kids United|On écrit sur les murs|Kids United|1114732052
+Zorro est arrivé, Henri Salvador|Zorro est arrivé|Henri Salvador|3484575
+Santiano, Hugues Aufray|Santiano|Hugues Aufray|2235136
+Cho ka ka o, Annie Cordy|Cho ka ka o|Annie Cordy|1075233652
+Les Neiges de l’Himalaya, Dorothée|Les Neiges de l’Himalaya|Dorothée|6043263
+
+# spectacles|Scène et classique|Comédies musicales françaises|De quel spectacle vient cette chanson ?
+Notre-Dame de Paris|Belle|Patrick Fiori|226758
+Notre-Dame de Paris|Le temps des cathédrales|Bruno Pelletier|226740
+Notre-Dame de Paris|Vivre|Hélène Ségara|226784
+Starmania|Le blues du businessman|Claude Dubois|789203032
+Starmania|S.O.S. d’un terrien en détresse|Daniel Balavoine|789203172
+Starmania|Les uns contre les autres|Fabienne Thibeault|789203132
+Starmania|Quand on arrive en ville|Daniel Balavoine|789203012
+Roméo et Juliette|Les rois du monde (Roméo & Juliette, Les enfants de Vérone)|Damien Sargue|5104476
+Roméo et Juliette|Aimer|Gerard Presgurvic|4116551731
+Les Dix Commandements|L’envie d’aimer|Les dix commandements|3599755982
+Le Roi Soleil|Etre à la hauteur|Emmanuel Moire|747491442
+Le Roi Soleil|Tant qu’on rêve encore|Le Roi Soleil|764980
+Le Roi Soleil|Je fais de toi mon essentiel|Emmanuel Moire|778351
+Mozart, l’opéra rock|Tatoue moi|Mozart Opera Rock|3664980
+Mozart, l’opéra rock|L’assasymphonie|Mozart Opera Rock|3664988
+1789, les amants de la Bastille|Ca Ira Mon Amour|Rod Janois|14064637
+1789, les amants de la Bastille|Pour La Peine|Musical Mania|73367464
+Robin des Bois|A nous / Le Jour qui se rêve|M. Pokora|121818328
+La Légende du roi Arthur|Quelque chose de magique|Florent Mothe|106553362
+Émilie jolie|Chanson d’Émilie Jolie et du grand oiseau|Johnny Hallyday|2009627997
+Les Misérables|J’avais rêvé d’une autre vie|Rose Laurens|4356628732
+Molière, l’opéra urbain|Rêver j’en ai l’habitude (acoustique)|Molière l’opéra urbain|3376239571
+
+# classique|Scène et classique|Grands airs classiques|Quelle est cette œuvre ?
+Les Quatre Saisons, de Vivaldi|The Four Seasons, Violin Concerto No. 1 in E Major, RV 269 "La primavera": I. Allegro|Antonio Vivaldi|122281472
+La Lettre à Élise, de Beethoven|Beethoven: Für Elise, Bagatelle in A Minor, WoO 59|Lang Lang|653772872
+Cinquième symphonie, de Beethoven|Symphony No. 5 in C Minor, Op. 67 : Beethoven: Symphony No. 5 in C Minor, Op. 67: I. Allegro con brio|Berliner Philharmoniker|65442076
+Hymne à la joie, de Beethoven|IV. "Ode to Joy" (excerpt) from Symphony No. 9 in D minor, Op. 125 (Voice)|Sir Georg Solti|70633164
+Petite musique de nuit, de Mozart|Eine kleine Nachtmusik, K. 525 : Mozart: Eine kleine Nachtmusik, K. 525: I. Allegro|Wiener Philharmoniker|68301402
+Marche turque, de Mozart|Rondo Alla Turca, from Sonata Kv 331|Wolfgang Amadeus Mozart|453128602
+Boléro, de Ravel|Ravel: Boléro, M. 81 (Excerpt)|Boston Symphony Orchestra|1187090012
+Clair de lune, de Debussy|Clair De Lune - Suite Bergamasque|Claude Debussy|75123189
+Le Lac des cygnes, de Tchaïkovski|Swan Lake, Op. 20: Scène|Pyotr Ilyich Tchaikovsky|63940305
+Casse-Noisette, de Tchaïkovski|Dance of the Sugar Plum Fairy (Tchaikovsky)|IAN POST|995804042
+Le Beau Danube bleu, de Strauss|The Blue Danube (Op. 314)|André Rieu|3024954081
+Marche de Radetzky, de Strauss|Radetzky March - Strauss|The Band of Her Majesty’s Royal Marines|806558362
+La Chevauchée des Walkyries, de Wagner|Ride of the Valkyries|Royal Philharmonic Orchestra|6620318
+Canon, de Pachelbel|Canon in D (Piano and Violin Duet)|Pachelbel’s Canon In D Major|22354071
+Toccata et fugue, de Bach|Toccata and Fugue in D Minor (Bach Toccata and Fugue in D Minor)|Horror Music of the Night|57155511
+Gymnopédie n° 1, de Satie|Gymnopédie No. 1|Erik Satie|75009998
+Dans l’antre du roi de la montagne, de Grieg|In Der Halle Des Bergkönigs Peer Gynt|Royal Philharmonic Orchestra|479409902
+Danse hongroise n° 5, de Brahms|Hungarian Dance No 5|Johannes Brahms|6058117
+Le Vol du bourdon, de Rimski-Korsakov|Flight of the Bumblebee|Rimsky-Korsakov|75694090
+Ainsi parlait Zarathoustra, de Strauss|Also sprach Zarathustra, Op. 30 : R. Strauss: Also sprach Zarathustra, Op. 30: I. Prelude. Sonnenaufgang|Wiener Philharmoniker|1187089812
+Carmina Burana, de Carl Orff|Carmina Burana : Orff: Carmina Burana: I. O fortuna|Orchester der Deutschen Oper Berlin|4158106
+Alléluia du Messie, de Haendel|Hallelujah Chorus! For the Lord God Omnipotent Rei|Handel’s Messiah|1816092
+Marche nuptiale, de Mendelssohn|Wedding March (Mendelssohn)|Wedding Ceremony Music|2411320
+Galop infernal, d’Offenbach|Orpheus in the Underworld : Offenbach: Orpheus in the Underworld: Can-Can|Wiener Philharmoniker|1187096572
+Danse des chevaliers, de Prokofiev|Romeo and Juliet, Op. 64 / Act I : Prokofiev: Romeo and Juliet, Op. 64 / Act I: No. 13, Dance of the Knights|Boston Symphony Orchestra|69724583
+Valse n° 2, de Chostakovitch|Jazz Suite No. 2 : Shostakovich: Jazz Suite No. 2: VI. Waltz II|Royal Concertgebouw Orchestra|65727525
+Danse du sabre, de Khatchatourian|Sabre Dance. Khachaturian|Europa Philharmonic Orchestra|6077833
+Sonate au clair de lune, de Beethoven|Beethoven: Sonate au Clair de Lune (Sonate in C-Sharp Minor, Op. 27, 2: I. Adagio sostenuto)|Pierre Henri Martinot|1701065107
+Le Cygne, de Saint-Saëns|Saint-Saëns: The Carnival of the Animals, R. 125: No. 13, Swan|Lilia Lukianenko;Pyotr Kondrashin;Tatyana Michkol;Camille Saint-Saëns|598346572
+Nocturne n° 2, de Chopin|Nocturnes, Op. 9 : Chopin: Nocturnes, Op. 9: No. 2 in E Flat Major. Andante|Jan Lisiecki|1457007802
+Requiem, Lacrimosa, de Mozart|Requiem Mass in D Minor K. 626 VII. Lacrimosa|Wolfgang Amadeus Mozart|140783673
+
+# opera|Scène et classique|Opéra et chant lyrique|De quel opéra vient cet air ?
+Carmen, de Bizet|Bizet: Carmen, WD 31, Act 1: Habanera. "L’amour est un oiseau rebelle" (Carmen, Chœur)|Maria Callas|86086411
+Carmen, de Bizet|Carmen Suite No. 1 : Bizet: Carmen Suite No. 1: VI. Les toréadors (Act I Prelude. Allegro giocoso) (Excerpt)|Orchestre de l’Opéra national de Paris|66434407
+La Flûte enchantée, de Mozart|Die Zauberflöte, K. 620, Act II : Mozart: Die Zauberflöte, K. 620, Act II: No. 14, Der Hölle Rache "Queen of the Night Aria"|Roberta Peters|6945609
+Turandot, de Puccini|Puccini: Nessun dorma!|Luciano Pavarotti|4124348
+La Traviata, de Verdi|Libiamo, Libiamo Ne Lieti Calici|Luciano Pavarotti|112512250
+Rigoletto, de Verdi|La Donna è mobile|Luciano Pavarotti|1138338242
+Nabucco, de Verdi|Va, Pensiero|Giuseppe Verdi|3483039311
+Aïda, de Verdi|Verdi / Arr. Astier: Aida, Act 2: Triumphal March|Maurice André|756842232
+Le Barbier de Séville, de Rossini|Il barbiere di Siviglia, Act I : Rossini: Il barbiere di Siviglia, Act I: No. 2, Aria. Largo al factotum|Plácido Domingo|66758072
+Guillaume Tell, de Rossini|Rossini: William Tell Overture - Finale|St. Martin’s Orchestra|1276027
+Tosca, de Puccini|E lucevan le stelle (Tosca Atto III)|Luciano Pavarotti|7982667
+Gianni Schicchi, de Puccini|O mio babbino caro|Maria Callas|3058991991
+Norma, de Bellini|Casta diva|Maria Callas|3058991971
+Lakmé, de Delibes|Delibes: Flower Duet|Mady Mesple|7443726
+Les Noces de Figaro, de Mozart|Le Nozze Di Figaro, K. 492: Overture|Wolfgang Amadeus Mozart|117340718
+Madame Butterfly, de Puccini|Madama Butterfly, Act II : Puccini: Madama Butterfly, Act II: Un bel dì vedremo|Mirella Freni|65527276
+Pagliacci, de Leoncavallo|Pagliacci: Vesti la giubba|Luciano Pavarotti|1070054
+Les Contes d’Hoffmann, d’Offenbach|Barcarolle|Anna Netrebko|1872658217
+Didon et Énée, de Purcell|Dido’s Lament "When I Am Laid in Earth"|Sally Stapleton|77802994
+Les Indes galantes, de Rameau|Les Indes galantes, Nouvelle Entrée, Scène 6: Danse du Grand Calumet de la Paix (Danse des Sauvages)|Les Arts Florissants|396675102
+Orphée et Eurydice, de Gluck|Gluck: Orphée et Eurydice, Wq. 41, Act 4: "J’ai perdu mon Eurydice" (Orfeo)|Maria Callas|86110103
+
+# pub|Séries et télé|Musiques de pub|
+A Little Less Conversation, Elvis Presley|A Little Less Conversation|Elvis Presley|404045132
+Heart of Glass, Blondie|Heart of Glass|Blondie|3121608
+Bohemian Like You, The Dandy Warhols|Bohemian Like You|The Dandy Warhols|2126030457
+Young Folks, Peter Bjorn and John|Young Folks|Peter Bjorn and John|4194903
+New Soul, Yael Naim|New Soul|Yael Naim|67626827
+Flat Beat, Mr. Oizo|Flat Beat|Mr. Oizo|3748159
+Should I Stay or Should I Go, The Clash|Should I Stay or Should I Go|The Clash|69962764
+Spaceman, Babylon Zoo|Spaceman|Babylon Zoo|3389663
+I Put a Spell on You, Nina Simone|I Put a Spell on You|Nina Simone|593690882
+My Baby Just Cares for Me, Nina Simone|My Baby Just Cares for Me|Nina Simone|10218921
+Mad About the Boy, Dinah Washington|Mad About the Boy|Dinah Washington|588249492
+The Passenger, Iggy Pop|The Passenger|Iggy Pop|3121463
+Da Da Da, Trio|Da Da Da|Trio|2531310
+Are You Gonna Be My Girl, Jet|Are You Gonna Be My Girl|Jet|1148692172
+Wonderful Life, Black|Wonderful Life|Black|2535353
+Breathe, Télépopmusik|Breathe|Télépopmusik|487067472
+Jerk It Out, Caesars|Jerk It Out|Caesars|3153209
+Ça plane pour moi, Plastic Bertrand|Ça plane pour moi|Plastic Bertrand|12216125
+Hands Up, Ottawan|Hands Up|Ottawan|1436220782
+What a Wonderful World, Louis Armstrong|What a Wonderful World|Louis Armstrong|62347641
+La Mer, Charles Trenet|La Mer|Charles Trenet|3123626
+Take My Breath Away, Berlin|Take My Breath Away|Berlin|7675055
+Feeling Good, Nina Simone|Feeling Good|Nina Simone|709830092
+I’d Like to Teach the World to Sing, The New Seekers|I’d Like to Teach the World to Sing|The New Seekers|757432
+
+# eurovision|Séries et télé|Eurovision|
+Waterloo, ABBA|Waterloo|ABBA|884046
+L’Oiseau et l’Enfant, Marie Myriam|L’Oiseau et l’Enfant|Marie Myriam|3352713141
+Poupée de cire, poupée de son, France Gall|Poupée de cire, poupée de son|France Gall|639971642
+Ne partez pas sans moi, Céline Dion|Ne partez pas sans moi|Céline Dion|2465156
+Puppet on a String, Sandie Shaw|Puppet on a String|Sandie Shaw|693402662
+Euphoria, Loreen|Euphoria|Loreen|67466760
+Tattoo, Loreen|Tattoo|Loreen|2166864777
+Voilà, Barbara Pravi|Voilà|Barbara Pravi|1125778602
+Zitti e buoni, Måneskin|Zitti e buoni|Måneskin|1262536082
+Heroes, Måns Zelmerlöw|Heroes|Måns Zelmerlöw|95585876
+Fairytale, Alexander Rybak|Fairytale|Alexander Rybak|578980732
+Hard Rock Hallelujah, Lordi|Hard Rock Hallelujah|Lordi|562246
+Arcade, Duncan Laurence|Arcade|Duncan Laurence|643473422
+J’ai cherché, Amir|J’ai cherché|Amir|123494358
+Diva, Dana International|Diva|Dana International|3497558971
+J’aime la vie, Sandra Kim|J’aime la vie|Sandra Kim|1008428002
+Snap, Rosa Linn|Snap|Rosa Linn|2800395192
+Cha Cha Cha, Käärijä|Cha Cha Cha|Käärijä|2080403567
+Satellite, Lena|Satellite|Lena|6447685
+Toy, Netta|Toy|Netta|3782953802
+Rise Like a Phoenix, Conchita Wurst|Rise Like a Phoenix|Conchita Wurst|76214374
+Stefania, Kalush Orchestra|Stefania|Kalush Orchestra|1689242257
+Nel blu dipinto di blu, Domenico Modugno|Nel blu dipinto di blu|Domenico Modugno|10180259
+Mon amour, Slimane|Mon amour|Slimane|2530801451
+White and Black Blues, Joëlle Ursull|White and Black Blues|Joëlle Ursull|1067923292
+Making Your Mind Up, Bucks Fizz|Making Your Mind Up|Bucks Fizz|599530
+Si la vie est cadeau, Corinne Hermès|Si la vie est cadeau|Corinne Hermès|822112032
+Bara bada bastu, KAJ|Bara bada bastu|KAJ|3226932221
+1, 2, 3, Catherine Ferry|1, 2, 3|Catherine Ferry|104911230
+Fuego, Eleni Foureira|Fuego|Eleni Foureira|501879292
+Amar pelos dois, Salvador Sobral|Amar pelos dois|Salvador Sobral|1001004212
+Hold Me Now, Johnny Logan|Hold Me Now|Johnny Logan|5404560
+
+# humour|Fêtes et ambiances|Chansons drôles|
+Le Zizi, Pierre Perret|Le Zizi|Pierre Perret|3487037351
+Les Jolies Colonies de vacances, Pierre Perret|Les Jolies Colonies de vacances|Pierre Perret|3487044821
+La Tactique du gendarme, Bourvil|La Tactique du gendarme|Bourvil|1130285942
+Salade de fruits, Bourvil|Salade de fruits|Bourvil|1130285962
+Félicie aussi, Fernandel|Félicie aussi|Fernandel|711481742
+Je n’suis pas bien portant, Gaston Ouvrard|Je n’suis pas bien portant|Gaston Ouvrard|689366422
+Foux du Fafa, Flight of the Conchords|Foux du Fafa|Flight of the Conchords|1137190232
+Ça m’énerve, Helmut Fritz|Ça m’énerve|Helmut Fritz|2862281
+Fous ta cagoule, Fatal Bazooka|Fous ta cagoule|Fatal Bazooka|3498720101
+Mauvaise foi nocturne, Fatal Bazooka|Mauvaise foi nocturne|Fatal Bazooka|3498720171
+Parle à ma main, Fatal Bazooka|Parle à ma main|Fatal Bazooka|3498720321
+Tata Yoyo, Annie Cordy|Tata Yoyo|Annie Cordy|3785416142
+Le Travail c’est la santé, Henri Salvador|Le Travail c’est la santé|Henri Salvador|3484574
+Zorro est arrivé, Henri Salvador|Zorro est arrivé|Henri Salvador|3484575
+Le Gorille, Georges Brassens|Le Gorille|Georges Brassens|90649353
+The Fox (What Does the Fox Say?), Ylvis|The Fox (What Does the Fox Say?)|Ylvis|70054724
+PPAP, Pikotaro|PPAP|Pikotaro|135006966
+Vesoul, Jacques Brel|Vesoul|Jacques Brel|2266776
+Les Bonbons, Jacques Brel|Les Bonbons|Jacques Brel|70780738
+Ah ! Le tango corse, Fernandel|Ah ! Le tango corse|Fernandel|393875662
+La Carioca, Philippe Chany|La Carioca|Philippe Chany|684971692
+Le Tord-boyaux, Pierre Perret|Le Tord-boyaux|Pierre Perret|3552848161
+Le Papa du papa, Boby Lapointe|Le Papa du papa|Boby Lapointe|2433502
+Aragon et Castille, Boby Lapointe|Aragon et Castille|Boby Lapointe|1114029
+J’aime les filles, Jacques Dutronc|J’aime les filles|Jacques Dutronc|540429
+Les Cornichons, Nino Ferrer|Les Cornichons|Nino Ferrer|2628774
+Le Téléfon, Nino Ferrer|Le Téléfon|Nino Ferrer|2628776
+Mirza, Nino Ferrer|Mirza|Nino Ferrer|2628773

@@ -1,7 +1,7 @@
-// Tout le son du jeu est synthétisé : carillon, ambiances, bruitages. Plus la voix du présentateur.
+// Tout le son du jeu est synthétisé : clochettes, ambiances, bruitages. Plus la voix du présentateur.
 window.Son = (() => {
   let ctx, sortie, busMusique, busFx, echo;
-  let musique = true, voixActive = true, ambiance = null, minuterie = null, melodie = [];
+  let musique = true, voixActive = true, ambiance = null, minuterie = null;
   const DEMI = { C: 0, 'C#': 1, Db: 1, D: 2, 'D#': 3, Eb: 3, E: 4, F: 5, 'F#': 6, Gb: 6, G: 7, 'G#': 8, Ab: 8, A: 9, 'A#': 10, Bb: 10, B: 11 };
   const freq = (n) => { const m = /^([A-G][#b]?)(\d)$/.exec(n); return 440 * 2 ** ((DEMI[m[1]] + (Number(m[2]) + 1) * 12 - 69) / 12); };
 
@@ -75,20 +75,6 @@ window.Son = (() => {
   const joue = (n) => { if (ctx && FX[n]) FX[n](ctx.currentTime + 0.01); };
   const boule = (i) => { if (ctx) cloche([523, 659, 784, 1047][i], ctx.currentTime + 0.01, 0.4, 0.7); };
 
-  // Airs du blind test, joués au carillon
-  function jouerMelodie(m, depuis = 0) {
-    arreterMelodie(); if (!ctx) return;
-    const noire = 60 / m.tempo; let t = ctx.currentTime + 0.1 - depuis;
-    const debut = ctx.currentTime;
-    for (let tour = 0; tour < 2; tour++) {
-      for (const s of m.notes.split(' ')) {
-        const [n, d = '1'] = s.split('/'); const l = Number(d) * noire;
-        if (n !== 'r' && t >= debut) melodie.push(...cloche(freq(n) * 2, t, 0.34, Math.max(0.6, l * 1.6)), ...osc('triangle', freq(n), t, Math.max(0.25, l * 0.95), 0.16));
-        t += l;
-      }
-      t += noire * 2;
-    }
-  }
   // Extrait d'un vrai tube, lu en ligne. Sans réponse du réseau, la question est passée.
   let extrait = null;
   function preparerExtrait(url, surErreur) {
@@ -103,12 +89,7 @@ window.Son = (() => {
     a.volume = 0.15; clearInterval(a._f); a._f = setInterval(() => { a.volume = Math.min(0.9, a.volume + 0.08); if (a.volume >= 0.9) clearInterval(a._f); }, 60);
     a.play().catch(() => {});
   }
-  function arreterMelodie() {
-    if (extrait) { clearInterval(extrait._f); extrait.pause(); }
-    const t = ctx ? ctx.currentTime : 0;
-    for (const x of melodie) { try { if (x.gain) { x.gain.cancelScheduledValues(t); x.gain.setTargetAtTime(0, t, 0.03); } else x.stop(t + 0.15); } catch {} }
-    melodie = [];
-  }
+  function arreterExtrait() { if (extrait) { clearInterval(extrait._f); extrait.pause(); } }
 
   // Ambiances : petites boucles composées pour le jeu (accords + arpège + rythme)
   const ACC = {
@@ -160,7 +141,7 @@ window.Son = (() => {
   }
   const taire = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); if (ctx) busMusique.gain.setTargetAtTime(0.5, ctx.currentTime, 0.3); };
   return {
-    demarrer, joue, boule, preparerExtrait, jouerExtrait, jouerMelodie, arreterMelodie, ambiance: jouerAmbiance, dire, taire,
+    demarrer, joue, boule, preparerExtrait, jouerExtrait, arreterExtrait, ambiance: jouerAmbiance, dire, taire,
     basculerMusique: () => (musique = !musique), basculerVoix: () => { voixActive = !voixActive; if (!voixActive) taire(); return voixActive; },
     voixDisponible: () => !!voix, pause: (p) => { if (extrait) { if (p) { extrait._r = !extrait.paused; extrait.pause(); } else if (extrait._r) extrait.play().catch(() => {}); } if (ctx) p ? ctx.suspend() : ctx.resume(); },
   };

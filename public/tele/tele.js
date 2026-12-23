@@ -35,7 +35,7 @@
     data = d;
     if (memeSalon) { courante.maj(d, d); return; }
     if (courante && courante.fin) courante.fin();
-    Son.arreterMelodie(); Son.taire();
+    Son.arreterExtrait(); Son.taire();
     nomScene = nom; scene.innerHTML = ''; delete scene.dataset.phase; delete scene.dataset.mode; scene.className = 'sc-' + nom;
     plateau.dataset.scene = nom;
     Decor.cadrer(CADRE[nom] || 'jeu'); Decor.vent(nom === 'traineau' ? 3 : nom === 'annonce' && d.doree ? 4 : 1);
@@ -93,7 +93,12 @@
   };
   function marquer(l) { barre.querySelectorAll('.joueur').forEach((e) => e.classList.toggle('pret', l.includes(e.dataset.id))); }
 
+  function avertir(texte) {
+    document.getElementById('refus')?.remove();
+    const p = document.createElement('p'); p.id = 'refus'; p.textContent = texte; $('#emotes').parentNode.appendChild(p); setTimeout(() => p.remove(), 5500);
+  }
   function fx(type, d) {
+    if (type === 'refus') return avertir(d.texte);
     if (type === 'emote') { emote(d); return; }
     if (type === 'attrape') Son.joue('attrape_' + d.k); else Son.joue(type);
     if (courante && courante.fx) courante.fx(type, d);

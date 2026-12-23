@@ -12,6 +12,8 @@ const ASCENSION = require('./epreuves/ascension');
 const AVATARS = ['lutin', 'renne', 'bonhomme', 'pingouin', 'ours', 'biscuit', 'soldat', 'renard'];
 const HUIT = require('./cartes/huit');
 const DOUZE = require('./cartes/douze');
+const MUSIQUE = require('./contenu/musique');
+const { enLigne } = require('./extraits');
 // Modes de jeu proposés au salon. nb : quantité selon la durée choisie.
 const MODES = {
   soiree: { nom: 'La grande soirée', accroche: 'Toutes les épreuves, l’étoile et la finale', icone: 'finale', temps: ['20 min', '35 min', '50 min'] },
@@ -19,13 +21,14 @@ const MODES = {
   ascension: { nom: 'L’ascension du sapin', accroche: 'Des questions de plus en plus dures', icone: 'ascension', temps: ['9 questions', '12 questions', '14 questions'], nb: { courte: 9, normale: 12, grande: 14 }, regle: 'Chaque bonne réponse te fait grimper d’une branche, et les questions sont de plus en plus dures. Une erreur te fait tomber jusqu’à la dernière cabane. Ton grappin te sauve une seule fois.' },
   defendu: { nom: 'Le mot défendu', accroche: 'Fais deviner sans dire les mots interdits', icone: 'defendu', humains: true, temps: ['1 tour', '2 tours', '3 tours'], nb: { courte: 1, normale: 2, grande: 3 }, regle: 'Chacun son tour fait deviner un maximum de mots en une minute, à voix haute, sans dire le mot, un mot de la même famille ou l’un des quatre mots interdits. Les autres crient leurs réponses !' },
   atelier: { nom: 'Mimes & croquis', accroche: 'Dessine, mime et accuse tes voisins', icone: 'croquis', humains: true, temps: ['3 épreuves', '5 épreuves', '7 épreuves'], nb: { courte: 3, normale: 5, grande: 7 }, regle: 'On pose les questions et on s’amuse : dessins en direct sur la télé, mimes sans un bruit et votes au tribunal des lutins.' },
-  blind: { nom: 'Blind test', accroche: 'Tubes d’hier et d’aujourd’hui, airs au carillon', icone: 'blind', temps: ['8 titres', '14 titres', '20 titres'], nb: { courte: 8, normale: 14, grande: 20 }, regle: 'Un air démarre : buzze dès que tu le reconnais, puis choisis le bon titre. Plus tu es rapide, plus ça rapporte. Une erreur coûte 75 points.' },
+  blind: { nom: 'Blind test', accroche: 'De vraies musiques, plus de cent thèmes', icone: 'blind', temps: ['8 titres', '14 titres', '20 titres'], nb: { courte: 8, normale: 14, grande: 20 }, regle: 'Un extrait démarre : buzze dès que tu le reconnais, puis choisis la bonne réponse. Plus tu es rapide, plus ça rapporte. Une erreur coûte 75 points.' },
   geo: { nom: 'Tour du monde', accroche: 'Monuments et pays à placer sur la carte', icone: 'voyages', temps: ['6 lieux', '10 lieux', '16 lieux'], nb: { courte: 6, normale: 10, grande: 16 }, regle: 'Un monument dans la tempête ou la silhouette d’un pays : plante ton drapeau au bon endroit sur la carte. Plus c’est près et plus c’est rapide, plus ça rapporte.' },
   logos: { nom: 'Logo mystère', accroche: 'Reconnais la marque avant les autres', icone: 'logos', temps: ['8 logos', '14 logos', '20 logos'], nb: { courte: 8, normale: 14, grande: 20 }, regle: 'Un logo se dévoile petit à petit. Buzze dès que tu le reconnais. Une erreur coûte 75 points.' },
   arcade: { nom: 'Arcade des lutins', accroche: 'Les mini-jeux d’action à la suite', icone: 'neige', temps: ['5 jeux', '8 jeux', '10 jeux'], nb: { courte: 5, normale: 8, grande: 10 }, regle: 'Que des mini-jeux d’action, les uns après les autres. Gardez vos pouces au chaud.' },
   huit: { nom: 'Dernière carte', accroche: 'Couleurs, +2, jokers : vide ta main', icone: 'cartes', temps: ['1 manche', '2 manches', '3 manches'], nb: { courte: 1, normale: 2, grande: 3 }, regle: 'Pose une carte de la même couleur ou du même symbole. À ton avant-dernière carte, appuie sur « Dernière carte ! », sinon les autres peuvent te contrer. Le premier à vider sa main gagne.' },
   douze: { nom: 'Douze flocons', accroche: 'Le plus petit total gagne', icone: 'grille', temps: ['1 manche', '2 manches', '3 manches'], nb: { courte: 1, normale: 2, grande: 3 }, regle: 'Douze cartes cachées devant toi. Pioche ou prends la défausse, puis échange pour avoir le plus petit total. Trois cartes identiques en colonne disparaissent. Quand un joueur a tout retourné, dernier tour !' },
 };
+const THEMES_MUSIQUE = MUSIQUE.THEMES.map((t) => ({ id: t.id, nom: t.nom, famille: t.famille }));
 const DUREES = { courte: 8, normale: 14, grande: 20 };
 const MAX = 8;
 // Espaces insécables de la typographie française, pour qu'un « ! » ne passe jamais seul à la ligne.
@@ -51,7 +54,7 @@ class Jeu {
     this.teles = new Set();
     this.joueurs = [];
     this.adresses = [];
-    this.config = { mode: 'soiree', duree: 'normale', auto: true, difficulte: 'melange', themes: RESERVE.themes().slice(0, 6).map((t) => t.id) };
+    this.config = { mode: 'soiree', duree: 'normale', auto: true, difficulte: 'melange', musique: [], themes: RESERVE.themes().slice(0, 6).map((t) => t.id) };
     this.registre.chargerPreferences(this.config, MODES, DUREES);
     RESERVE.chargerPerso(this.registre.lirePerso());
     this.phase = 'salon';
@@ -80,6 +83,13 @@ class Jeu {
   // Attend ms, ou moins si la condition devient vraie, ou si le meneur passe la scène.
   attendre(ms, { cond = null, passable = false } = {}) {
     return new Promise((ok, non) => this.minuteurs.add({ a: this.t + ms, cond, passable, ok, non }));
+  }
+  // Attend une réponse extérieure (Internet) sans bloquer la partie : null si elle tarde trop.
+  async patienter(promesse, ms) {
+    let fini = false, valeur = null; const t0 = Date.now();
+    promesse.then((v) => { valeur = v; fini = true; }, () => { fini = true; });
+    do await this.attendre(200, { cond: () => fini }); while (!fini && Date.now() - t0 < ms);
+    return valeur;
   }
   plusTard(ms, fn) {
     const partie = this.partie;
@@ -129,7 +139,7 @@ class Jeu {
   }
   cadeauxDe(j) { return j.cadeaux.map((c) => ({ id: c, ...CADEAUX[c] })); }
   etatSalon() {
-    return { modes: MODES, adresses: this.adresses, config: this.config, themes: RESERVE.themes(), reserve: RESERVE.compter(), classement: this.registre.liste(), images: this.photos.places, epreuves: Object.entries(EPREUVES).map(([id, e]) => ({ id, nom: e.nom, accroche: e.accroche })) };
+    return { modes: MODES, adresses: this.adresses, config: this.config, musique: THEMES_MUSIQUE, themes: RESERVE.themes(), reserve: RESERVE.compter(), classement: this.registre.liste(), images: this.photos.places, epreuves: Object.entries(EPREUVES).map(([id, e]) => ({ id, nom: e.nom, accroche: e.accroche })) };
   }
   diffuserSalon() {
     if (this.phase !== 'salon') return;
@@ -304,6 +314,7 @@ class Jeu {
           const t = [...new Set(m.themes)].filter((x) => RESERVE.themes().some((y) => y.id === x));
           if (t.length === 6) { this.config.themes = t; this.config.auto = false; }
         }
+        if (Array.isArray(m.musique)) this.config.musique = [...new Set(m.musique)].filter(MUSIQUE.existe);
         if (typeof m.auto === 'boolean') this.config.auto = m.auto;
         if (['facile', 'melange', 'corse'].includes(m.difficulte)) this.config.difficulte = m.difficulte;
         this.registre.noterPreferences(this.config);
@@ -350,7 +361,15 @@ class Jeu {
     const partie = ++this.partie;
     this.phase = 'jeu'; this.masque = false; this.doree = false;
     this.joueurs.forEach((j) => this.remettreAZero(j));
-    try { await this.derouler(); } catch (e) {
+    try {
+      this.musiqueOk = await this.patienter(enLigne(), 4000);
+      if (!this.musiqueOk && (this.essai ? this.essai === 'blind' : this.config.mode === 'blind')) {
+        this.retourSalon();
+        this.fx('refus', { texte: 'Le blind test a besoin d’Internet. Vérifie la connexion de ce PC, puis réessaie.' });
+        return;
+      }
+      await this.derouler();
+    } catch (e) {
       if (e instanceof PartieAnnulee) return;
       console.error('Erreur pendant la partie :', e);
       if (process.env.VITESSE) throw e;
@@ -432,7 +451,7 @@ class Jeu {
     if (mode === 'logos') await EPREUVES.logos.jouer(this, { nb });
     if (mode === 'huit') for (let n = 0; n < nb; n++) await HUIT.manche(this, n + 1, nb);
     if (mode === 'douze') for (let n = 0; n < nb; n++) await DOUZE.manche(this, n + 1, nb);
-    if (mode === 'blind') await EPREUVES.blind.jouer(this, { nb });
+    if (mode === 'blind' && !(await EPREUVES.blind.jouer(this, { nb, themes: this.config.musique, seul: true }))) return this.attendre(4000);
     if (mode === 'ascension') await ASCENSION.jouer(this, { nb });
     if (mode === 'defendu') for (let n = 0; n < nb; n++) await EPREUVES.defendu.jouer(this, { nb: 0 });
     if (['arcade', 'plateau', 'atelier'].includes(mode)) {
@@ -465,7 +484,7 @@ class Jeu {
   // Les épreuves à voix haute ou au dessin demandent au moins deux vrais joueurs.
   jouables(famille) {
     const humains = this.joueurs.filter((j) => !j.bot && j.connecte).length;
-    return Object.keys(EPREUVES).filter((t) => (!famille || EPREUVES[t].famille === famille) && (!EPREUVES[t].humains || humains >= 2 || this.solo));
+    return Object.keys(EPREUVES).filter((t) => (!famille || EPREUVES[t].famille === famille) && (!EPREUVES[t].internet || this.musiqueOk) && (!EPREUVES[t].humains || humains >= 2 || this.solo));
   }
   tirerPortes() {
     return melanger(['savoir', 'decouverte', 'arcade']).map((famille) => {

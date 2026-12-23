@@ -1,6 +1,6 @@
 {
   "name": "minuit-moins-une",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Le grand jeu de Noël : une télé, des téléphones, de 2 à 8 joueurs.",
   "private": true,
   "main": "serveur/index.js",

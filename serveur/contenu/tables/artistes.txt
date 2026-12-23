@@ -1,0 +1,556 @@
+// Artistes du blind test. En-tête : # code|genre. Ligne : nom|numéro Deezer|nombre de titres assez connus|deux titres pour les fausses réponses
+
+# variete|Variété française
+Céline Dion|198|12|It’s All Coming Back to Me Now|My Heart Will Go On
+Jean-Jacques Goldman|1120|8|Quand la musique est bonne|Je te donne
+Johnny Hallyday|1060|8|Je te promets|J’ai oublié de vivre
+Francis Cabrel|670|8|Encore et encore|Je t’aimais, je t’aime, je t’aimerai
+Renaud|21|8|Manhattan-Kaboul|Mistral gagnant
+Daniel Balavoine|26|8|Le chanteur|Je ne suis pas un héros
+Calogero|29|8|En apesanteur|1987
+Christophe Maé|11907|8|J’ai laissé|Les gens
+Florent Pagny|6815|8|Savoir aimer|Ma liberté de penser
+Mylène Farmer|358|8|Désenchantée|Sans contrefaçon
+Michel Sardou|4509|8|Les lacs du Connemara|Il était là (le fauteuil)
+France Gall|4675|8|Ella, elle l’a|Résiste
+Zazie|1018|8|Speed|J’envoie valser
+Joe Dassin|2636|5|Et si tu n’existais pas|Dans les yeux d’Émilie
+Lara Fabian|728|5|Je suis de toi|J’y Crois Encore
+Pascal Obispo|1495|5|Plus que tout au monde|J’étais pas fait pour le bonheur
+Dalida|1062|5|Paroles, paroles|Bambino
+Alain Souchon|1033|5|Foule sentimentale|J’ai dix ans
+Garou|754|5|La porte du désert|Seul
+Michel Berger|4594|5|La groupie du pianiste|Le paradis blanc
+Eddy Mitchell|3198|5|La même tribu|Couleur menthe à l’eau
+Laurent Voulzy|439|5|La madrague|Rockollection
+Claude François|306|5|Le mal aimé|Comme d’habitude
+Julien Clerc|3520|5|Souffrir par toi n’est pas souffrir|Ce n’est rien
+Véronique Sanson|6263|5|Chanson sur ma drôle de vie|Amoureuse
+Michel Polnareff|1803|5|Love Me, Please Love Me|La poupée qui fait non
+Grégoire|74831|5|Rue des etoiles|Toi + Moi
+Pierre Bachelet|7537|5|Elle est d’ailleurs|Les corons
+Michel Delpech|6309|5|Quand j’étais chanteur|Le chasseur (Les oies sauvages)
+Hélène Ségara|7004|5|Les oiseaux qu’on met en cage (Notre-Dame de Paris)|Loin du froid de décembre
+Mike Brant|8133|3|Qui saura|Laisse-moi t’aimer
+Gilbert Montagné|8713|3|Les sunlights des tropiques|On va s’aimer
+Serge Lama|7285|3|Je suis malade|D’aventures en aventures
+Patricia Kaas|4664|3|Mon mec à moi|Une fille de l’Est
+Gérard Lenorman|4674|3|Michèle|Voici les clés
+Sylvie Vartan|11440|3|La Maritza|L’amour c’est comme une cigarette
+Michel Fugain|2900|3|Une belle histoire|Viva la vida
+Nino Ferrer|447|3|Le sud|Looking For You
+Sheila|2881|3|Spacer|C’est le coeur
+Louis Bertignac|13747|3|Qui a vu ma guitare ?|Les filles comme toi
+Nicole Croisille|15953|3|Téléphone-moi|Parlez-moi de lui
+
+# chanson|Chanson française
+Charles Aznavour|1001|8|Emmenez-moi|La bohème
+Serge Gainsbourg|1007|8|La javanaise|Melody
+Jacques Brel|1560|8|Ne me quitte pas|Quand on n’a que l’amour
+Georges Brassens|671|5|Mourir pour des idées|Les copains d’abord
+Édith Piaf|2908|5|La Vie en rose|La Foule
+Jean Ferrat|3925|5|La montagne|Que serais-je sans toi
+Barbara|3590|5|L’aigle noir|Ma plus belle histoire d’amour
+Françoise Hardy|4676|5|Le temps de l’amour|Comment te dire adieu
+Léo Ferré|1626|5|Est ce ainsi que les hommes vivent|C’est extra
+Jacques Dutronc|7308|5|Il est cinq heures, Paris s’éveille|J’aime les filles
+Gilbert Bécaud|1000|3|Dimanche à Orly|Et maintenant
+Henri Salvador|5953|3|Sous l’océan|Une chanson douce (Le Loup, la biche et le chevalier)
+Charles Trenet|5857|3|Douce France|La mer
+Yves Montand|2902|3|Les Feuilles Mortes|À bicyclette
+Bourvil|6402|3|Salade de fruits|Ballade irlandaise (un oranger)
+Juliette Gréco|55538|3|Sous le ciel de Paris|Parlez-moi d’amour
+
+# popfr|Pop française d’aujourd’hui
+Stromae|310260|12|Ma Meilleure Ennemie|Alors on danse
+Soprano|13011|12|Le coach|En feu
+Kendji Girac|5947658|8|Andalouse|Pour oublier
+Vianney|5835993|8|J’ai menti|Moi aimer toi
+Louane|4453455|8|stylé|cassée
+Vitaa|11971|8|A fleur de toi|Avant toi
+M. Pokora|144446|8|Le monde|Juste une photo de toi
+Angèle|1042268|8|What You Want|Balance ton quoi
+Indila|4437965|8|Dernière danse|Love Story
+Claudio Capéo|378751|8|Un homme debout|Mamma
+Clara Luciani|4889156|8|Respire encore|La grenade
+ZAZ|71069|8|On ira|Que des liens
+Jenifer|468|8|Tourner ma page|Pour ne pas vivre seul
+Amir|164704|5|Carrousel|À l’imparfaite
+TAL|320253|5|Je prends le large|Le passé
+Christine and the Queens|1520407|5|Christine|Rendez-vous avec toi
+Joyce Jonathan|318673|5|Ça ira|Je ne sais pas
+SANTA|163325847|5|Popcorn Salé|Recommence-moi
+Vanessa Paradis|1127|5|Maxou|Dès que j’te vois
+Juliette Armanet|5848618|5|Le Dernier Jour du Disco|L’amour en Solitaire
+Ben Mazué|162540|5|Rupture|Quand je marche
+Zaho de Sagazan|112645512|5|La symphonie des éclairs|Les garçons (Orchestral)
+Nolwenn Leroy|917|5|Gemme|Cassé
+Alizée|6714|5|Moi... Lolita|J’en ai marre !
+Pierre de Maere|67149402|3|Je pense à vous|Un jour je marierai un ange
+Lorie|7695|3|I Love You|Je serai (ta meilleure amie)
+
+# rockfr|Rock français
+Manu Chao|6|8|Me Gustas Tu|Bongo Bong
+Indochine|47|8|Victoria|J’ai demandé à la lune
+Tryo|457|8|Désolé pour hier soir|Le soleil donne (Souvenirs d’été)
+Louise Attaque|633|8|J’t’emmène au vent|Les nuits parisiennes
+Shaka Ponk|83325|8|Spit|My Name Is Stain
+Téléphone|1029|5|Un autre monde|Ça c’est vraiment toi
+Kyo|44|5|Le Graal|Dernière danse
+Matmatah|660|5|Lambé An Dro|Les moutons
+BB Brunes|14044|5|Dis-moi|Coups et blessures
+Les Rita Mitsouko|2104|5|Marcia Baïla|C’est comme ça
+Superbus|1024|5|Lola|Radio Song
+Skip the Use|372175|5|Ghost|Tout Contre Nature
+Zebda|5685|5|Tomber la chemise|Oualalaradime
+Dionysos|669|3|Song For Jedi|Flamme à lunettes
+Mickey 3D|634|3|Respire|Matador
+Les Négresses Vertes|6785|3|Voilà l’été|Zobi la mouche
+TRUST|650|3|Monsieur Comédie|Antisocial
+
+# rapfr|Rap français
+Jul|1191615|12|Tchikita|Pour un violet
+Ninho|5542343|12|Mood|Vérité
+Gims|4429712|12|Triple S|Soleil
+Booba|390|12|Dolce Camara|GDG
+PNL|1519461|12|Comme pas deux|Bené
+Soprano|13011|12|Le coach|En feu
+SCH|162665|12|Romanée-Conti|Professionnels
+Nekfeu|1412564|8|Elle pleut|On verra
+Orelsan|259467|8|Encore une fois|Basique
+Black M|4494623|8|Sur ma route|Je ne dirai rien
+Sexion d’Assaut|75001|8|Wati by Night|Désolé
+Bigflo & Oli|5497121|8|Picasso|Sur la lune
+Rohff|750|8|New Prime|Hysteric love
+Suprême NTM|752|5|Ma Benz|Pose ton Gun
+IAM|48|5|Nés sous la même étoile|Petit frère
+Diam’s|388|5|Confessions Nocturnes|La Boulette (Génération Nan Nan)
+disiz|292|5|melodrama|J’Pète Les Plombs
+Kery James|5025|5|Le retour du rap français|Je représente
+Sinik|751|5|Une époque formidable|Si j’pouvais
+Oxmo Puccino|7983|5|Ne pas m’aimer|J’ai mal au mic
+MC Solaar|63|5|Hasta la Vista|Solaar pleure
+Doc Gynéco|974|3|Dans ma rue (High for the Chronic !)|Viens voir le docteur
+Manau|2221|3|La tribu de Dana|Hakim
+Alliance Ethnik|12558|3|Respect|No limites
+
+# pop|Pop internationale
+Ed Sheeran|384236|12|Thinking out Loud|Perfect
+Rihanna|564|12|Don’t Stop The Music|Love On The Brain
+Adele|75798|12|Rolling in the Deep|Set Fire to the Rain
+The Weeknd|4050205|12|Blinding Lights|Starboy
+Ariana Grande|1562681|12|hate that i made you love me|7 rings
+Michael Jackson|259|12|Billie Jean|Chicago
+Bruno Mars|429675|12|Risk It All|Locked out of Heaven
+Taylor Swift|12246|12|The Fate of Ophelia|Patient Zero
+Shakira|160|12|Dai Dai|Hips Don’t Lie
+Maroon 5|1188|12|She Will Be Loved|Payphone
+Justin Bieber|288166|12|Beauty And A Beat|DAISIES
+Katy Perry|144227|12|Dark Horse|The One That Got Away
+Lady Gaga|75491|12|Die With A Smile|Telephone
+Billie Eilish|9635624|12|BIRDS OF A FEATHER|WILDFLOWER
+Dua Lipa|8706544|12|Go Easy|Training Season
+Sia|3469|12|Unstoppable|Elastic Heart
+Miley Cyrus|12436|12|Flowers|We Can’t Stop
+Justin Timberlake|1147|12|Rock Your Body|Cry Me a River
+One Direction|1007876|12|What Makes You Beautiful|Night Changes
+Avril Lavigne|35|12|Complicated|I’m with You
+Britney Spears|483|12|Gimme More|...Baby One More Time
+Madonna|290|12|Like a Prayer|La Isla Bonita
+P!nk|69925|12|Just Give Me a Reason|Try
+OneRepublic|74398|12|I Ain’t Worried|Apologize
+Kesha|280627|12|TiK ToK|Die Young
+Christina Aguilera|116|12|Genie In a Bottle|Lady Marmalade
+Elton John|413|12|I’m Still Standing|Tiny Dancer
+Harry Styles|5313805|8|Sign of the Times|Coming Up Roses
+Robbie Williams|212|8|It’s a Wonderful Life|Angels
+Olivia Rodrigo|11152580|8|stupid song|the cure
+Sabrina Carpenter|1176900|8|Espresso|buy me presents
+James Blunt|287|8|You’re Beautiful|Goodbye My Lover
+George Michael|3098|8|Careless Whisper|Cowboys and Angels
+Kylie Minogue|479|8|Can’t Get You out of My Head|Hot in December
+Ava Max|12948083|8|1 Wish|Sweet but Psycho
+Lewis Capaldi|12088868|8|Someone You Loved|Before You Go
+Lily Allen|4607|8|Smile|Somewhere Only We Know
+Backstreet Boys|330|8|I Want It That Way|Everybody (Backstreet’s Back)
+MIKA|6603|8|Love Today|Happy Ending
+Dido|143|5|Thank You|White Flag
+Benson Boone|146543992|5|Mystical Magical|Beautiful Things
+Teddy Swims|64927672|5|Lose Control|Mr. Know It All
+Spice Girls|785|5|2 Become 1|Wannabe
+*NSYNC|520|5|Bye Bye Bye|Tearin’ up My Heart
+Natalie Imbruglia|625|5|Torn|Darling There’s Another Me
+
+# a80|Années 80
+The Police|1981|12|Every Breath You Take|Message In A Bottle
+Depeche Mode|545|12|Enjoy the Silence|Never Let Me Down Again
+Phil Collins|186|8|In the Air Tonight|Another Day in Paradise
+The Cure|381|8|Boys Don’t Cry|Friday I’m in Love
+Tina Turner|1454|8|What’s Love Got to Do with It|We Don’t Need Another Hero (Thunderdome)
+Prince|1878|8|Purple Rain|When Doves Cry
+Duran Duran|596|8|Ordinary World|Come Undone
+Tears for Fears|1192|8|Everybody Wants To Rule The World|Shout
+a-ha|3106|8|Take on Me|The Sun Always Shines on T.V.
+Cyndi Lauper|2025|8|Time After Time|Girls Just Want to Have Fun
+Pet Shop Boys|986|8|West End Girls|It’s a Sin
+Europe|1903|8|The Final Countdown|Carrie
+Eurythmics|175|8|Sweet Dreams (Are Made of This)|Here Comes the Rain Again
+Simple Minds|2454|5|Alive And Kicking|Elysium
+Billy Idol|2111|5|Eyes Without A Face|White Wedding (Pt. 1)
+Bonnie Tyler|220|5|Total Eclipse of the Heart|Holding Out for a Hero
+Wham!|216|5|Wake Me Up Before You Go-Go|Everything She Wants
+Modern Talking|3311|5|Cheri Cheri Lady|Brother Louie Mix ’98
+Alphaville|2580|5|Forever Young|Big in Japan
+Rick Astley|6160|5|Never Gonna Give You Up|Together Forever
+Culture Club|3183|5|Karma Chameleon|Do You Really Want To Hurt Me
+Kim Wilde|1564|3|Kids In America|You Keep Me Hangin On
+Nena|2211|3|99 Red Balloons|99 Luftballons
+Sandra|3550|3|Maria Magdalena|In The Heat Of The Night
+Kenny Loggins|3855|3|Footloose|Danger Zone
+Laura Branigan|611|3|Self Control|Gloria
+Bananarama|13658|3|Cruel Summer|Venus
+Desireless|4593|3|Voyage voyage|Animal
+
+# rock|Rock
+Coldplay|892|12|Viva La Vida|Yellow
+Queen|412|12|Bohemian Rhapsody|Don’t Stop Me Now
+Nirvana|415|12|Smells Like Teen Spirit|Come As You Are
+AC/DC|115|12|Thunderstruck|Back In Black
+Imagine Dragons|416239|12|Birds|Demons
+Guns N’ Roses|663|12|Sweet Child O’ Mine|Welcome To The Jungle
+The Beatles|1|12|Here Comes The Sun|Come Together
+Red Hot Chili Peppers|182|12|Can’t Stop|Californication
+U2|163|12|With Or Without You|Sunday Bloody Sunday
+The Rolling Stones|11|12|Paint It, Black|Gimme Shelter
+Pink Floyd|860|12|Wish You Were Here|Time
+Led Zeppelin|848|12|Stairway to Heaven|Immigrant Song
+Aerosmith|1005|12|Dream On|I Don’t Want to Miss a Thing
+Bon Jovi|637|12|Livin’ On A Prayer|You Give Love A Bad Name
+Green Day|52|12|Basket Case|American Idiot
+Muse|705|12|Supermassive Black Hole|Starlight
+Arctic Monkeys|1182|12|Do I Wanna Know?|505
+Oasis|927|12|Wonderwall|Don’t Look Back In Anger
+Foo Fighters|566|12|Everlong|Learn to Fly
+Radiohead|399|12|Creep|Let Down
+The Doors|847|12|Riders on the Storm|People Are Strange
+Scorpions|863|12|Wind Of Change|Still Loving You
+Gorillaz|14|12|Feel Good Inc.|Clint Eastwood
+KISS|67|8|I Was Made For Lovin’ You|Rock And Roll All Nite
+R.E.M.|129|8|Losing My Religion|It’s The End Of The World As We Know It (And I Feel Fine)
+David Bowie|997|8|Starman|Space Oddity
+blink-182|409|8|All The Small Things|I Miss You
+Dire Straits|176|8|Money for Nothing|Sultans of Swing
+The Killers|897|8|Mr. Brightside|Somebody Told Me
+The Who|817|8|Baba O’Riley|Behind Blue Eyes
+Deep Purple|864|8|Smoke on the Water|Highway Star
+The Cranberries|196|8|Zombie|Linger
+Lenny Kravitz|189|8|Fly Away|Are You Gonna Go My Way
+Bruce Springsteen|4762|8|I’m On Fire|Dancing In the Dark
+The Clash|2|8|Should I Stay or Should I Go|Rock the Casbah
+Creedence Clearwater Revival|2468|8|Fortunate Son|Have You Ever Seen The Rain
+ZZ Top|2703|8|La Grange|Sharp Dressed Man
+Blur|743|8|Song 2|Girls & Boys
+Eagles|210|8|Hotel California|Take It Easy
+The White Stripes|636|8|Seven Nation Army|Icky Thump
+Supertramp|3128|8|The Logical Song|Breakfast In America
+Placebo|8|8|Pure Morning|The Bitter End
+Måneskin|13612387|8|Beggin’|I WANNA BE YOUR SLAVE
+Toto|215|8|Africa|Rosanna
+Status Quo|694|3|In the Army Now|Caroline
+
+# metal|Metal
+Linkin Park|92|12|Numb|In the End
+Metallica|119|12|Enter Sandman|Nothing Else Matters
+System of a Down|458|12|Chop Suey!|Toxicity
+Slipknot|117|12|Duality|Psychosocial
+Iron Maiden|931|12|The Trooper|Fear of the Dark
+Evanescence|98|12|Bring Me To Life|Going Under
+Black Sabbath|647|12|Paranoid|War Pigs
+Rammstein|464|8|Du hast|Sonne
+KoЯn|1327|8|Freak On a Leash|Coming Undone
+Ozzy Osbourne|823|8|No More Tears|Crazy Train
+Limp Bizkit|93|8|Break Stuff|Rollin’ (Air Raid Vehicle)
+Rage Against the Machine|113|8|Killing In The Name|Bulls On Parade
+Judas Priest|533|8|Breaking the Law|Painkiller
+Nightwish|1026|8|How’s the Heart?|The Children Of ’Ata
+Motörhead|2996|8|Ace of Spades|God Was Never on Your Side
+Gojira|2993|5|Stranded|Flying Whales
+
+# disco|Disco et funk
+ABBA|180|12|Gimme! Gimme! Gimme! (A Man After Midnight)|The Winner Takes It All
+Bee Gees|1450|8|Stayin Alive|How Deep Is Your Love
+James Brown|1622|8|I Got You (I Feel Good)|The Payback
+Earth, Wind & Fire|248|8|September|Let’s Groove
+Jamiroquai|7|8|Virtual Insanity|Cosmic Girl
+Barry White|34|8|You’re The First, The Last, My Everything|Never Gonna Give You Up
+Diana Ross|4699|8|I’m Coming Out|Upside Down
+Boney M.|308|8|Rasputin|Mary’s Boy Child / Oh My Lord
+Kool & The Gang|305|8|Get Down On It|Celebration
+The Jacksons|980|8|Blame It on the Boogie|Can You Feel It
+Donna Summer|3521|8|Hot Stuff|I Feel Love
+Gloria Gaynor|303|5|I Will Survive (Rerecorded)|Never Can Say Goodbye (Rerecorded)
+Chic|2640|5|Le Freak|Good Times
+Sister Sledge|2397|3|We Are Family|Thinking of You
+Imagination|6751|3|Just an Illusion|Body Talk
+Village People|1089|3|Y.M.C.A.|In The Navy
+Kc & The Sunshine Band|86548|3|Get Down Tonight|That’s the Way (I Like It)
+Cerrone|6185|3|New Highs|Hell
+Patrick Hernandez|309|3|Born to Be Alive|I Give You a Rendez-Vous
+Ottawan|7688|3|Hands Up|D.I.S.C.O.
+
+# soul|Soul et R’n’B
+Beyoncé|145|12|Halo|Crazy In Love
+Usher|17|12|Yeah!|DJ Got Us Fallin’ In Love
+Alicia Keys|228|12|If I Ain’t Got You|Fallin’
+Whitney Houston|174|12|I Wanna Dance with Somebody (Who Loves Me)|I Will Always Love You
+Amy Winehouse|9052|12|Back To Black|You Know I’m No Good
+John Legend|313|12|All of Me|Baby, It’s Cold Outside
+Mariah Carey|65|12|Fantasy|We Belong Together
+Ray Charles|1342|8|The Right Time|What Child Is This
+Nina Simone|744|8|Feeling Good|I Put A Spell On You
+Stevie Wonder|166|8|Superstition|A Warm Little Home On A Hill
+Marvin Gaye|1154|8|Distant Lover|What’s Going On
+Aretha Franklin|2059|8|Respect|I Say a Little Prayer
+Destiny’s Child|595|8|Say My Name|Bills, Bills, Bills
+Sade|202|8|Smooth Operator|Kiss of Life
+Lionel Richie|3445|8|All Night Long (All Night)|Hello
+Etta James|620|8|I’d Rather Go Blind|At Last
+Otis Redding|2945|8|(Sittin’ On) the Dock of the Bay|Try a Little Tenderness
+TLC|183|5|No Scrubs|Waterfalls
+The Temptations|2730|5|My Girl|Just My Imagination
+Fugees|629|5|Ready or Not|Killing Me Softly With His Song
+Bill Withers|1118|5|Ain’t No Sunshine|Lovely Day
+Al Green|2369|5|Let’s Stay Together|Love and Happiness
+Craig David|110|5|7 Days|Rendezvous
+The Supremes|2162|5|Silver Bells|My Favorite Things
+Ben E. King|227|3|Supernatural Thing, Pt. 1|This Magic Moment
+Percy Sledge|1890|3|When a Man Loves a Woman|Too Many Rivers to Cross
+
+# rapus|Rap américain
+Drake|246791|12|Janice STFU|One Dance
+Eminem|13|12|Without Me|Lose Yourself
+Snoop Dogg|3|12|STRANGER THAN HEAVEN|Gin and Juice
+50 Cent|66|12|In Da Club|P.I.M.P.
+Nicki Minaj|382937|12|Starships|Super Bass
+Kendrick Lamar|525046|12|Not Like Us|luther
+Black Eyed Peas|1020109|12|Pump It|Where Is The Love?
+Kanye West|230|12|Flashing Lights|Mercy
+Dr. Dre|763|12|Still D.R.E.|The Next Episode
+Post Malone|7543848|12|Sunflower (Spider-Man: Into the Spider-Verse)|I Had Some Help
+2Pac|167095|12|California Love|Hit ’Em Up
+JAY Z|1309|12|Empire State Of Mind|Run This Town
+Doja Cat|5578942|8|Kiss Me More|Agora Hills
+The Notorious B.I.G.|2519|8|Hypnotize|Big Poppa
+Macklemore|152291|8|Glorious|HIND’S HALL
+Outkast|9|8|Hey Ya!|Ms. Jackson
+Missy Elliott|91|8|Get Ur Freak On|Work It
+Beastie Boys|194746|5|Sabotage|No Sleep Till Brooklyn
+Run-DMC|79236|5|It’s Tricky|Walk This Way
+Coolio|99|5|Gangsta’s Paradise|Fantastic Voyage
+Will Smith|745|5|Miami|Gettin’ Jiggy Wit It
+Vanilla Ice|3109|3|Ice Ice Baby|I Love You
+
+# electro|Électro
+David Guetta|542|12|Titanium|Memories
+Calvin Harris|12178|12|This Is What You Came For|I Need Your Love
+Avicii|293585|12|The Nights|Levels
+Major Lazer|282118|12|Lean On|Que Calor
+Martin Garrix|3968561|12|In the Name of Love|Summer Days
+DJ Snake|482758|12|Let Me Love You|Turn Down for What
+Daft Punk|27|12|Instant Crush|One More Time
+Tiësto|434|12|Hot In It|Need To Feel Loved
+Marshmello|7890702|12|Miles On It|FRIENDS
+Swedish House Mafia|407188|8|Don’t You Worry Child|Moth To A Flame
+Armin van Buuren|10620|8|Play With The Voice|Take Me Home
+Bob Sinclar|157|8|World Hold On (Children of the Sky)|Rock This Party (Everybody Dance Now)
+Robin Schulz|2005781|8|Sugar|Eines Tages
+The Prodigy|85|8|Breathe|Firestarter
+Martin Solveig|2046|8|Hello|Intoxicated
+The Chemical Brothers|81|8|Go|Piku
+Fatboy Slim|76|8|Weapon of Choice|Praise You
+Moby|493|8|Flower|Porcelain
+M83|678|8|Midnight City|Outro
+Justice|6404|8|Flower In A Hurricane|Starting From Zero
+Kungs|5992092|5|This Girl (Kungs Vs. Cookin’ On 3 Burners)|All Night Long
+Petit Biscuit|7912872|5|Sunset Lover|early breeze
+Ofenbach|6032634|5|Four To The Floor|Set Me Free (Hangin’ On)
+Kavinsky|13358|5|Nightcall|Roadgame
+The Avener|5283366|5|Fade Out Lines (The Avener Rework)|Porque Te Vas
+Air|369|5|All I Need|Playground Love
+Jean-Michel Jarre|2047|5|Équinoxe, Pt. 5|Brick England
+Kraftwerk|926|5|The Model|The Robots
+Cassius|2049|3|I <3 U SO|Feeling for You
+Robert Miles|3062|3|One & One|Children
+Modjo|1545|3|Lady (Hear Me Tonight)|Chillin’
+
+# dance90|Dance des années 90
+Ace of Base|474|3|The Sign|All That She Wants
+Corona|15368025|3|Znam Da|Izvini mama
+Aqua|36|3|Doctor Jones|Lollipop (Candyman)
+Haddaway|124|3|What Is Love|What Is Love - Reloaded
+Snap!|126|3|Rhythm Is a Dancer|The Power
+Dr. Alban|999|3|It’s My Life|Sing Hallelujah!
+Vengaboys|765|3|We Like To Party! (The Vengabus)|Uncle John From Jamaica
+Eiffel 65|59|3|Blue (Da Ba Dee)|Move Your Body
+La Bouche|6346|3|Be My Lover|Sweet Dreams
+Technotronic|988|3|Pump Up The Jam|Get Up (Before The Night Is Over)
+2 Unlimited|1163|3|No Limit|Tribal Dance
+Culture Beat|3182|3|Mr. Vain|Mr. Vain Recall
+Gala|2598|3|Freed From Desire|10Th Anniversary Megamix
+Alice DJ|594|3|Better Off Alone|Will I Ever
+Scatman John|446|3|Scatman (ski-ba-bop-ba-dop-bop)|Scatman’s World
+Real McCoy|130|3|Another Night|Run Away
+Whigfield|9576|3|Saturday Night|Another Day
+Worlds Apart|15342|3|The Stillness|Everlasting Love
+Reel 2 Real|998|3|I Like to Move It|Conway
+ATC|3630|3|Around the World|I Wanna Get Better
+
+# reggae|Reggae et ska
+Bob Marley & The Wailers|719|12|Three Little Birds|Is This Love
+Sean Paul|88|12|Temperature|Get Busy
+UB40|165|8|Red Red Wine|(I Can’t Help) Falling In Love With You
+Jimmy Cliff|2425|8|Reggae Night|You Can Get It If You Really Want
+Shaggy|461|8|It Wasn’t Me|Boombastic
+Alpha Blondy|714|5|Jerusalem|I Wish You Were Here
+Peter Tosh|2326|5|Johnny B. Goode|Get Up, Stand Up
+Tiken Jah Fakoly|430|5|Africain à Paris|Plus rien ne m’étonne
+Inner Circle|5344|5|Bad Boys|Sweat (A La La La La Long)
+Madness|1825|5|Our House|It Must Be Love
+Pierpoljak|5251|3|Je sais pas jouer|Pierpoljak
+Big Mountain|14305|3|Baby, I Love Your Way|Sweet Sensual Love
+Eddy Grant|4982|3|Electric Avenue|Gimme Hope Jo’anna
+
+# latino|Musiques latines
+J Balvin|4860761|12|LA CANCIÓN|6 AM
+Bad Bunny|10583405|12|NUEVAYoL|DtMF
+Maluma|1424602|12|Según Quién|AGUA
+Daddy Yankee|3839|12|Gasolina|POKITO
+Jennifer Lopez|45|12|On The Floor|Save Me Tonight
+Enrique Iglesias|2792|12|El Perdón|Bailando
+Don Omar|725|12|Dile|Salió El Sol
+KAROL G|5297021|12|BbY WOW|Si Antes Te Hubiera Conocido
+Luis Fonsi|6707|12|No Me Doy Por Vencido|CAMBIARÉ
+Ricky Martin|2789|8|Livin’ la Vida Loca|Vente Pa’ Ca
+Juanes|70|8|Es Por Ti|A Dios Le Pido
+Santana|553|8|Smooth|Maria Maria
+ROSALÍA|554792|8|Berghain|BESO
+Buena Vista Social Club|2799|5|Chan Chan|Vicenta
+Celia Cruz|5024|5|La Vida Es Un Carnaval|La Negra Tiene Tumbao
+Gloria Estefan|5002|5|Mi Tierra|Don’t Wanna Lose You
+Gipsy Kings|723|5|Bamboleo|Volare
+Elvis Crespo|302|3|Suavemente|Tu Sonrisa
+Lou Bega|164|3|Mambo No. 5 (a Little Bit of...)|Baby Keep Smiling
+Los Del Río|5824|3|Macarena|Hey Macarena
+Kaoma|440|3|Lambada|Dançando Lambada
+
+# kpop|K-pop
+BTS|6982223|12|SWIM|Come Over
+BLACKPINK|10803980|8|JUMP|Shut Down
+TWICE|161553|8|TAKEDOWN (JEONGYEON, JIHYO, CHAEYOUNG)|Strategy
+Stray Kids|13923487|8|Charmer|This & That
+Psy|398073|8|That That|Gentleman
+BIGBANG|65209|5|Fantastic Baby|Tonight
+SEVENTEEN|240582|5|Super|VERY NICE
+ENHYPEN|113915572|5|Bloody Paradise|Drunk-Dazed
+aespa|113547672|5|LEMONADE|KISS N TELL
+EXO|88684|5|Love Shot|Monster
+NewJeans|178008437|5|Ditto|OMG
+LE SSERAFIM|168158797|5|ICONIC BY MISTAKE|CRAZY
+
+# monde|Afro, raï et musiques du monde
+Aya Nakamura|8909272|8|Tchiki|Copines
+Burna Boy|4338602|8|Bigger|Last Last
+Wizkid|3933641|8|Essence|Jogodo
+MAGIC SYSTEM|734|8|Magic in the Air|1er Gaou
+Khaled|75354|5|C’est la vie|Aïcha
+Rema|5259966|5|Calm Down|Oh No
+Cesária Evora|4086|5|Sodade|Petit pays
+Cheb Mami|995|5|Halili|Let Me Cry
+Kassav’|16242|5|Ou Lé|Syé Bwa
+Youssou N’Dour|203|5|7 Seconds|Khalebi
+Fela Kuti|9440|5|Water No Get Enemy|Zombie
+Tyla|1220981|5|Water|CHANEL
+Amadou & Mariam|5|3|Sabali|Senegal Fast Food
+Salif Keita|1399|3|Diawara Fa|Dery
+Angélique Kidjo|6165|3|HALO|BEST
+Goran Bregović|640|3|Wedding: Čoček|Ederlezi (BOF "Le temps des gitans")
+Rachid Taha|1012|3|Ya Rayah|Minouche
+La Compagnie Créole|4667|3|A.I.E (A Moun’La)|Ça fait rire les oiseaux
+Faudel|4989|3|Mon pays|Je veux vivre
+Francky Vincent|5609|3|Fruit de la passion|Vas y Francky c’est Bon
+Miriam Makeba|8514|3|Pata Pata|Yetentu Tizaleny
+Zouk Machine|3184|3|Maldòn|Pisime zouke
+Touré Kunda|3569|3|Nobel|É’Mma
+Mory Kanté|4656|3|Yeke Yeke|Kènkan
+
+# jazz|Jazz et crooners
+Frank Sinatra|617|8|We Wish You The Merriest|It Had To Be You
+Norah Jones|810|8|Don’t Know Why|Sunrise
+Louis Armstrong|2337|6|When The Saints Go Marching In|It Don’t Mean a Thing (If It Ain’t Got That Swing)
+Michael Bublé|1478|4|Cold December Night|Ave Maria
+Ella Fitzgerald|3280|8|It Came Upon A Midnight Clear|What Are You Doing New Year’s Eve?
+Miles Davis|1910|8|It Never Entered My Mind|Blue in Green
+Nat King Cole|221|8|Caroling, Caroling|Hark! The Herald Angels Sing
+Diana Krall|3281|8|What Are You Doing New Year’s Eve?|Count Your Blessings Instead Of Sheep
+Billie Holiday|1036|5|I’ve Got My Love To Keep Me Warm|I’ll Be Seeing You
+Tony Bennett|4088|5|Body and Soul|My Favorite Things
+Dean Martin|1126|5|Silver Bells|A Marshmallow World
+Duke Ellington|57504|5|In A Sentimental Mood|Peanut Brittle Brigade (March)
+Stan Getz|3458|5|I Didn’t Know What Time It Was|Corcovado (Quiet Nights Of Quiet Stars)
+Jamie Cullum|1654|5|Hang Your Lights|Show Me The Magic
+Django Reinhardt|1609|5|Chasing Shadows|Nuages
+Dave Brubeck|4080|5|Take Five|To Us Is Given
+Glenn Miller|1831|3|Moonlight Serenade|In The Mood
+Sidney Bechet|55667|3|Si tu vois ma mère (Slow)|Petite Fleur
+
+# sixties|Rock’n’roll et années 60
+Elvis Presley|1125|11|If I Can Dream|Burning Love
+Simon & Garfunkel|2707|8|The Boxer|The Sound of Silence
+Chuck Berry|2833|5|You Never Can Tell|No Particular Place To Go
+The Beach Boys|2179|5|Little Saint Nick|Good Vibrations
+The Kinks|1415|5|Sunny Afternoon|Lola
+Roy Orbison|1892|5|Oh, Pretty Woman|In Dreams
+The Animals|3350|5|House of the Rising Sun|Don’t Let Me Be Misunderstood
+Jerry Lee Lewis|2705|5|Great Balls Of Fire|Whole Lotta Shakin’ Goin’ On
+Little Richard|4237|5|Long Tall Sally|Lucille
+The Mamas & The Papas|539|5|California Dreamin’|Dream A Little Dream Of Me
+Nancy Sinatra|1032|3|These Boots Are Made for Walkin’|Bang Bang
+Buddy Holly|1437|3|Everyday|That’ll Be The Day
+The Everly Brothers|1883|3|All I Have to Do Is Dream|Wake up Little Susie
+The Monkees|3949|3|I’m a Believer|Daydream Believer
+The Shadows|2783|3|Apache|FBI
+Procol Harum|2053|3|A Whiter Shade of Pale|Conquistador
+Scott McKenzie|2746|3|San Francisco (Be Sure to Wear Some Flowers In Your Hair)|Celeste
+
+# folk|Folk, country et blues
+Beyoncé|145|12|Halo|Crazy In Love
+Eric Clapton|192|8|Cocaine|Wonderful Tonight
+Bob Dylan|808|8|Like a Rolling Stone|Knockin’ On Heaven’s Door
+Johnny Cash|405|8|Hurt|Ring of Fire
+B.B. King|3614|8|The Thrill Is Gone|Chains And Things
+Mumford & Sons|288092|8|Here|White Blank Page
+Lynyrd Skynyrd|816|8|Sweet Home Alabama|Free Bird
+Shania Twain|3134|8|You’re Still The One|Any Man Of Mine
+The Lumineers|793825|8|Ophelia|Cleopatra
+Neil Young|1379|8|Harvest Moon|Heart of Gold
+Leonard Cohen|1834|5|I’m Your Man|Hallelujah
+Tracy Chapman|971|5|Fast Car|Give Me One Reason
+Dolly Parton|8741|5|9 to 5|Jolene
+Kenny Rogers|2735|5|The Gambler|Lady
+Cat Stevens|282417|5|Morning Has Broken|Moonshadow
+John Denver|6464|5|Take Me Home, Country Roads|Deck The Halls
+Joan Baez|972|3|It Ain’t Me Babe|The Night They Drove Old Dixie Down
+Billy Ray Cyrus|14440|3|Achy Breaky Heart|Some Gave All
+
+# celtique|Bretagne et musiques celtiques
+Enya|487|5|Caribbean Blue|Only Time
+Dropkick Murphys|4611|5|I’m Shipping Up To Boston|The Season’s Upon Us
+Nolwenn Leroy|917|5|Gemme|Cassé
+The Corrs|626|3|Breathless|Runaway
+Loreena McKennitt|2760|3|In The Bleak Midwinter|Breton Carol
+The Pogues|1435|3|Fairytale of New York|Dirty Old Town
+Manau|2221|3|La tribu de Dana|Hakim
+Soldat Louis|1452|3|Bro gozh ma zadoù|C’est un pays
+Tri Yann|4203|3|Les prisons de Nantes|Pelot d’Hennebont
+The Dubliners|3786|3|The Rocky Road To Dublin|All for Me Grog
+Alan Stivell|5189|3|Ys|Son Ar Chistr
