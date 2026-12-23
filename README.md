@@ -22,7 +22,7 @@ Sans fichier ZIP (Mac, Linux ou développeurs) : installe [Node.js](https://node
 | La grande soirée | Toutes les épreuves, une étoile à six éclats, des cadeaux pour se venger, une finale à mises secrètes |
 | Le grand plateau | Que des épreuves façon jeu télévisé : boule de neige, qui suis-je, glace qui craque, tribunal, bluff… |
 | L'ascension du sapin | Des questions de plus en plus dures, des cabanes pour se mettre à l'abri, un seul grappin |
-| Le mot défendu | Fais deviner un mot à voix haute sans dire les mots interdits (2 vrais joueurs au minimum, mieux à 3) |
+| Le mot défendu | Fais deviner un mot à voix haute sans dire les mots interdits (mieux à partir de 3 vrais joueurs) |
 | Mimes & croquis | Mime ou dessine sur ton téléphone, les autres devinent |
 | Blind test | De vrais tubes et des airs célèbres au carillon |
 | Tour du monde | Monuments et silhouettes de pays à placer sur la carte |
@@ -36,6 +36,17 @@ Dans la grande soirée, le meilleur de chaque manche gagne un éclat, et les ép
 **Blind test :** le PC a besoin d'Internet pour jouer les tubes. Le jeu lit l'extrait de 30 secondes que Deezer ou Apple Music proposent en écoute libre, et ne garde rien. Sans Internet, il joue seulement les airs au carillon.
 
 Le classement général, tes propres questions et la liste des questions déjà vues sont gardés dans ton dossier personnel (sous Windows : `%APPDATA%\Minuit moins une`). Ils suivent tout seuls quand tu changes de version du jeu.
+
+## Jouer seul, ou essayer une épreuve
+
+Avec un seul téléphone connecté, le bouton devient **Jouer seul** : trois lutins du PC jouent avec toi, dans tous les modes. Pour voir une épreuve précise, clique sur **Essayer une épreuve**. Ces parties ne comptent pas au classement général. Pour effacer le classement, ouvre **Classement**, puis **Remettre à zéro**.
+
+## Photos
+
+- **Sa photo :** en rejoignant la partie, chacun peut appuyer sur **Mettre ma photo** et la recadrer sur son téléphone.
+- **Mes images :** sur l'écran d'accueil du PC, tu peux ajouter quatre images, proposées à tous avec les autres personnages.
+
+Les photos restent sur le PC, dans le même dossier que le classement. Elles ne sont envoyées à aucun site.
 
 ## Si un téléphone ne se connecte pas
 

@@ -54,3 +54,6 @@
 [data-mode=indices] .main { top: 440px; } [data-mode=indices] .tuiles { translate: 0 50px; }
 .etat-g { width: max-content; margin: 0 auto; padding: 6px 30px 8px; background: #0d1c33d9; border-radius: 12px; }
 .vinyle { top: 136px; } .vinyle + .enonce { transition: opacity .25s; } [data-mode=son][data-phase=reponse] .vinyle + .enonce, [data-mode=son][data-phase=revele] .vinyle + .enonce { opacity: 0; }
+
+/* ── Outils du salon et images personnelles ── */
+.opt.outils-s { flex-wrap: wrap; } .opt.outils-s > * { flex: 1 1 45%; } .mes-images { display: flex; gap: 40px; justify-content: center; margin-top: 50px; } .mes-images > div { width: 300px; display: flex; flex-direction: column; align-items: center; gap: 22px; font-size: 26px; } .mes-images [data-choix] { width: 280px; height: 280px; border-radius: 50%; border: 5px dashed #7f9cc0; display: grid; place-items: center; overflow: hidden; } .mes-images [data-choix]:has(.avatar) { border: 0; } .mes-images .avatar { width: 280px; height: 280px; } .mes-images i { font: 400 120px/1 var(--texte); } .volet .mes-images .second { padding: 12px 28px; font-size: 24px; } .note-i { text-align: center; font-size: 28px; margin-top: 50px; color: #c9d8ea; }

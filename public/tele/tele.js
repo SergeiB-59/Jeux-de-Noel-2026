@@ -19,7 +19,8 @@
     ws.onmessage = (e) => recevoir(JSON.parse(e.data));
   }
   function recevoir(m) {
-    if (m.t === 'joueurs') { const avant = J; J = m.liste; majBarre(avant); if (courante && courante.joueurs) courante.joueurs(); }
+    if (m.t === 'photos') recevoirPhotos(m.photos);
+    else if (m.t === 'joueurs') { const avant = J; J = m.liste; majBarre(avant); if (courante && courante.joueurs) courante.joueurs(); }
     else if (m.t === 'scene') changer(m.nom, m.data, m.temps);
     else if (m.t === 'maj') { Object.assign(data, m.patch); temps(m.temps); if (courante && courante.maj) courante.maj(m.patch, data); if (m.patch.repondus) marquer(m.patch.repondus); }
     else if (m.t === 'flux') { if (courante && courante.flux) courante.flux(m.d); }

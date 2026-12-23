@@ -31,13 +31,22 @@ window.Scenes = {};
         <div class="opt"><h3>Durée</h3><div class="choix">${[['courte', 'Courte'], ['normale', 'Normale'], ['grande', 'Grande veillée']].map(([k, n], i) => `<button data-duree="${k}" class="${C.duree === k ? 'on' : ''}">${n}<small>${M.temps[i]}</small></button>`).join('')}</div></div>
         <div class="opt" ${quiz ? '' : 'hidden'}><h3>Difficulté</h3><div class="choix">${[['facile', 'Facile'], ['melange', 'Mélangée'], ['corse', 'Corsée']].map(([k, n]) => `<button data-diff="${k}" class="${C.difficulte === k ? 'on' : ''}">${n}</button>`).join('')}</div></div>
         <div class="opt" ${avecThemes ? '' : 'hidden'}><h3>Thèmes</h3><div class="outils-s"><button data-auto class="${C.auto ? 'on' : ''}">Au hasard à chaque partie</button><button data-choisir class="${C.auto ? '' : 'on'}">Je choisis</button></div>${C.auto ? '' : `<div class="resume-themes" style="margin-top:10px"><div class="pictos">${choisisT.map((t) => `<span style="--t:${t.couleur}" title="${esc(t.nom)}">${icone(t.id)}</span>`).join('')}</div></div>`}</div>
-        <div class="opt outils-s"><a href="/editeur" target="_blank">Ajouter mes questions</a><button data-general>Classement général</button></div>`;
+        <div class="opt outils-s"><button data-essai>Essayer une épreuve</button><button data-images>Mes images</button><a href="/editeur" target="_blank">Mes questions</a><button data-general>Classement</button></div>`;
+      $('[data-essai]', el).onclick = () => { const v = volet(`<h2>Essayer une épreuve</h2><p class="aide">Une seule épreuve, puis retour ici. Rien ne compte au classement général.</p><div class="grille-t">${d.epreuves.map((e) => `<button data-ep="${e.id}" style="--t:#f4b63f">${icone(e.id)}${esc(e.nom)}</button>`).join('')}</div>`); $$('[data-ep]', v).forEach((b) => { b.onclick = () => { v.remove(); envoyer({ a: 'essai', type: b.dataset.ep }); }; }); };
+      $('[data-images]', el).onclick = () => voletImages(d);
+      if ($('.volet.images', el)) voletImages(d);
       $$('[data-mode]', el).forEach((b) => { b.onclick = () => envoyer({ a: 'config', mode: b.dataset.mode }); });
       $$('[data-duree]', el).forEach((b) => { b.onclick = () => envoyer({ a: 'config', duree: b.dataset.duree }); });
       $$('[data-diff]', el).forEach((b) => { b.onclick = () => envoyer({ a: 'config', difficulte: b.dataset.diff }); });
       $('[data-auto]', el).onclick = () => envoyer({ a: 'config', auto: true });
       $('[data-choisir]', el).onclick = () => voletThemes(d);
-      $('[data-general]', el).onclick = () => volet(`<h2>Classement général</h2><div class="general-fin">${d.classement.length ? `<table><tr><th></th><th></th><th>Points</th><th>Victoires</th><th>Parties</th></tr>${d.classement.slice(0, 9).map((c, i) => `<tr><td>${i + 1}</td><td>${avatar(c.avatar)}${esc(c.nom)}</td><td><b>${nb(c.points)}</b></td><td>${c.victoires}</td><td>${c.parties}</td></tr>`).join('')}</table>` : '<p>Personne pour l’instant. La première partie ouvre le bal.</p>'}</div>`);
+      $('[data-general]', el).onclick = () => volet(`<h2>Classement général</h2><div class="general-fin">${d.classement.length ? `<table><tr><th></th><th></th><th>Points</th><th>Victoires</th><th>Parties</th></tr>${d.classement.slice(0, 9).map((c, i) => `<tr><td>${i + 1}</td><td>${avatar(c.avatar)}${esc(c.nom)}</td><td><b>${nb(c.points)}</b></td><td>${c.victoires}</td><td>${c.parties}</td></tr>`).join('')}</table>` : '<p>Personne pour l’instant. La première partie ouvre le bal.</p>'}</div>`, d.classement.length ? '<button class="second" data-zero>Remettre à zéro</button>' : '') && $('[data-zero]', el) && ($('[data-zero]', el).onclick = (e) => { const b = e.currentTarget; if (b.dataset.sur) { envoyer({ a: 'effacer' }); $('.volet', el).remove(); } else { b.dataset.sur = 1; b.textContent = 'Vraiment tout effacer ?'; } });
+    };
+    const erreur = (texte) => { $('#refus', el)?.remove(); const p = document.createElement('p'); p.id = 'refus'; p.textContent = texte; el.appendChild(p); setTimeout(() => p.remove(), 4500); };
+    const voletImages = (d) => {
+      const v = volet(`<h2>Mes images</h2><p class="aide">Quatre images à toi, proposées à tous avec les autres personnages. Elles restent sur ce PC.</p><div class="mes-images">${d.images.map((id, i) => `<div><button data-choix="${i}" aria-label="Image ${i + 1}">${id ? avatar(id) : '<i>+</i>'}</button>${id ? `<button class="second" data-vider="${i}">Retirer</button>` : '<span>Choisir une image</span>'}</div>`).join('')}</div><p class="note-i">Chacun peut aussi mettre sa propre photo depuis son téléphone, en rejoignant la partie.</p>`); v.classList.add('images');
+      $$('[data-choix]', v).forEach((b) => { b.onclick = () => choisirPhoto((photo) => envoyer({ a: 'image', i: +b.dataset.choix, photo }), erreur); });
+      $$('[data-vider]', v).forEach((b) => { b.onclick = () => envoyer({ a: 'image', i: +b.dataset.vider }); });
     };
     const volet = (html, bas = '') => { $('.volet', el)?.remove(); const v = document.createElement('div'); v.className = 'volet'; v.innerHTML = html + `<div class="bas">${bas}<button class="second" data-fermer>Fermer</button></div>`; el.appendChild(v); $('[data-fermer]', v).onclick = () => v.remove(); return v; };
     const voletThemes = (d) => {
@@ -51,10 +60,10 @@ window.Scenes = {};
       const n = J.length;
       $('.invites', el).innerHTML = J.map((j) => `<div class="invite" style="--c:${couleurDe(j.avatar)}">${avatar(j.avatar)}<b>${esc(j.nom)}</b><small>${j.bot ? 'ordinateur' : j.chef ? 'meneur' : j.enfant ? 'petit lutin' : '&nbsp;'}</small><button data-a="retirer" data-id="${j.id}" title="Retirer" aria-label="Retirer ${esc(j.nom)}">×</button></div>`).join('')
         + (n < 8 ? `<button class="invite vide" data-a="lutin"><i>+</i><b>Ajouter un lutin</b><small>joué par le PC</small></button>` : '')
-        + `<div class="depart"><button class="gros" data-a="lancer" ${n < 2 ? 'disabled' : ''}>Lancer la partie</button><small>${n < 2 ? 'Il faut au moins 2 joueurs' : `${n} joueurs, c’est parti ?`}</small></div>`;
+        + `<div class="depart"><button class="gros" data-a="lancer" ${n ? '' : 'disabled'}>${n === 1 ? 'Jouer seul' : 'Lancer la partie'}</button><small>${!n ? 'Connecte un premier téléphone' : n === 1 ? 'avec trois lutins du PC' : `${n} joueurs, c’est parti ?`}</small></div>`;
     };
     rendre(d); joueurs();
-    return { maj: (_, x) => rendre(x), joueurs, fx: (t, x) => { if (t === 'refus') { $('#refus', el)?.remove(); const p = document.createElement('p'); p.id = 'refus'; p.textContent = x.texte; el.appendChild(p); setTimeout(() => p.remove(), 4500); } } };
+    return { maj: (_, x) => rendre(x), joueurs, fx: (t, x) => { if (t === 'refus') erreur(x.texte); } };
   };
 
   // ───── Introduction ─────

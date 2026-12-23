@@ -6,6 +6,7 @@ const EPREUVES = require('./epreuves');
 const FINALE = require('./epreuves/finale');
 const RESERVE = require('./contenu/reserve');
 const { melanger, hasard: auHasard } = RESERVE;
+const { Photos, base, image } = require('./photos');
 const ASCENSION = require('./epreuves/ascension');
 
 const AVATARS = ['lutin', 'renne', 'bonhomme', 'pingouin', 'ours', 'biscuit', 'soldat', 'renard'];
@@ -45,6 +46,8 @@ class Jeu {
   constructor({ dossier, vitesse = 1 }) {
     this.vitesse = vitesse;
     this.registre = new Registre(dossier);
+    this.photos = new Photos(dossier);
+    this.photos.ranger(this.registre.liste(Infinity).map((f) => image(f.avatar)));
     this.teles = new Set();
     this.joueurs = [];
     this.adresses = [];
@@ -126,16 +129,21 @@ class Jeu {
   }
   cadeauxDe(j) { return j.cadeaux.map((c) => ({ id: c, ...CADEAUX[c] })); }
   etatSalon() {
-    return { modes: MODES, adresses: this.adresses, config: this.config, themes: RESERVE.themes(), reserve: RESERVE.compter(), classement: this.registre.liste(), avatarsPris: this.joueurs.map((j) => j.avatar) };
+    return { modes: MODES, adresses: this.adresses, config: this.config, themes: RESERVE.themes(), reserve: RESERVE.compter(), classement: this.registre.liste(), images: this.photos.places, epreuves: Object.entries(EPREUVES).map(([id, e]) => ({ id, nom: e.nom, accroche: e.accroche })) };
   }
   diffuserSalon() {
     if (this.phase !== 'salon') return;
     this.tele('salon', this.etatSalon());
-    for (const j of this.joueurs) this.ecran(j, 'salon', { chef: this.chef() === j, nb: this.joueurs.length, mode: MODES[this.config.mode].nom, humains: !!MODES[this.config.mode].humains });
+    for (const j of this.joueurs) this.ecran(j, 'salon', { chef: this.chef() === j, nb: this.joueurs.length, mode: MODES[this.config.mode].nom, solo: this.enSolo() });
     for (const ws of this.visiteurs()) this.accueillir(ws);
   }
   visiteurs() { return this._visiteurs || (this._visiteurs = new Set()); }
   chef() { return this.joueurs.find((j) => !j.bot && j.connecte) || null; }
+  // Un seul vrai joueur : tout reste jouable, avec les lutins du PC, et rien ne compte au classement général.
+  enSolo() { return this.joueurs.filter((j) => !j.bot && j.connecte).length === 1; }
+  envoyerPhotos(ws, ids) { const l = {}; for (const id of ids) { const d = id && this.photos.lire(id); if (d) l[id] = d; } if (Object.keys(l).length) this.envoyer(ws, { t: 'photos', photos: l }); }
+  photosUtiles() { return [...new Set([...this.photos.places, ...this.joueurs.map((j) => image(j.avatar))])]; }
+  diffuserPhoto(id) { for (const ws of [...this.teles, ...this.visiteurs(), ...this.joueurs.map((j) => j.ws)]) this.envoyerPhotos(ws, [id]); }
   joueur(id) { return this.joueurs.find((j) => j.id === id); }
   actifs() { return this.joueurs.filter((j) => j.connecte); }
 
@@ -143,7 +151,7 @@ class Jeu {
   accueillir(ws) {
     this.envoyer(ws, {
       t: 'accueil', enCours: this.phase !== 'salon', plein: this.joueurs.length >= MAX,
-      avatars: AVATARS.map((a) => ({ id: a, pris: this.joueurs.some((j) => j.avatar === a) })),
+      avatars: [...AVATARS.map((a) => ({ id: a, pris: this.joueurs.some((j) => base(j.avatar) === a) })), ...[...new Set(this.photos.places.filter(Boolean))].map((a) => ({ id: a, pris: this.joueurs.some((j) => image(j.avatar) === a) }))],
       places: this.joueurs.filter((j) => !j.connecte && !j.bot).map((j) => ({ id: j.id, nom: j.nom, avatar: j.avatar })),
     });
   }
@@ -174,9 +182,9 @@ class Jeu {
     else if (j.ecran) this.envoyer(ws, { t: 'ecran', nom: j.ecran.nom, data: j.ecran.data, temps: this.temps(j.ecran), retour: true });
   }
   creerJoueur({ nom, avatar, enfant = false, bot = false }) {
-    if (!AVATARS.includes(avatar) || this.joueurs.some((j) => j.avatar === avatar)) {
-      avatar = AVATARS.find((a) => !this.joueurs.some((j) => j.avatar === a));
-    }
+    const libres = AVATARS.filter((a) => !this.joueurs.some((j) => base(j.avatar) === a));
+    if (this.photos.lire(avatar) && !this.joueurs.some((j) => image(j.avatar) === avatar)) avatar = `${avatar}~${auHasard(libres)}`;
+    else if (!libres.includes(avatar)) avatar = libres[0];
     const j = { id: crypto.randomBytes(4).toString('hex'), jeton: crypto.randomBytes(12).toString('hex'), nom, avatar, enfant, bot, ws: null, connecte: bot };
     this.remettreAZero(j);
     this.joueurs.push(j);
@@ -190,6 +198,7 @@ class Jeu {
   message(ws, m) {
     if (m.a === 'tele') {
       this.teles.add(ws);
+      this.envoyerPhotos(ws, [...this.photosUtiles(), ...this.registre.liste().map((f) => image(f.avatar))]);
       this.envoyer(ws, { t: 'joueurs', liste: this.resume() });
       this.envoyer(ws, { t: 'pause', pause: this.pause });
       if (this.phase === 'salon') this.diffuserSalon();
@@ -197,6 +206,7 @@ class Jeu {
       return;
     }
     if (m.a === 'bonjour') {
+      this.envoyerPhotos(ws, this.photosUtiles());
       const j = m.jeton && this.joueurs.find((x) => x.jeton === m.jeton);
       if (j) this.brancher(ws, j); else { this.visiteurs().add(ws); this.accueillir(ws); }
       return;
@@ -229,7 +239,9 @@ class Jeu {
     if (this.joueurs.length >= MAX) return erreur('Il y a déjà 8 joueurs.');
     if (!nom) return erreur('Écris ton prénom.');
     if (this.joueurs.some((j) => j.nom.toLowerCase() === nom.toLowerCase())) return erreur('Ce prénom est déjà pris.');
-    const j = this.creerJoueur({ nom, avatar: m.avatar, enfant: !!m.enfant });
+    let avatar = m.avatar;
+    if (m.photo) { avatar = this.photos.garder(m.photo); if (!avatar) return erreur('Cette photo n’est pas passée. Essaie avec une autre.'); this.diffuserPhoto(avatar); }
+    const j = this.creerJoueur({ nom, avatar, enfant: !!m.enfant });
     this.fx('arrivee', { id: j.id });
     this.brancher(ws, j);
   }
@@ -269,14 +281,17 @@ class Jeu {
   commande(m) {
     switch (m.a) {
       case 'lancer':
-        if (this.phase === 'salon' && this.joueurs.length >= 2) {
-          if (MODES[this.config.mode].humains && !process.env.VITESSE && this.joueurs.filter((j) => !j.bot && j.connecte).length < 2) { this.fx('refus', { texte: 'Ce mode se joue à voix haute : il faut au moins 2 vrais joueurs.' }); this.envoyer(this.chef() && this.chef().ws, { t: 'erreur', texte: 'Il faut au moins 2 vrais joueurs pour ce mode.' }); return true; }
+        if (this.phase === 'salon' && (this.joueurs.length >= 2 || this.enSolo())) {
+          this.solo = this.enSolo();
+          // Seul dans le salon : trois lutins du PC viennent jouer, le temps de la partie.
+          if (this.joueurs.length === 1) for (let i = 0; i < 3; i++) this.ajouterLutin().renfort = true;
+          if (MODES[this.config.mode].humains && !process.env.VITESSE && !this.chef()) { this.fx('refus', { texte: 'Ce mode se joue à voix haute : il faut au moins un vrai joueur.' }); return true; }
           this.lancer();
         }
         return true;
       case 'lutin':
         if (this.phase === 'salon' && this.joueurs.length < MAX) {
-          this.creerJoueur({ nom: NOMS_LUTINS.find((n) => !this.joueurs.some((j) => j.nom === n)), bot: true });
+          this.ajouterLutin();
           this.diffuserJoueurs(); this.diffuserSalon();
         }
         return true;
@@ -296,10 +311,25 @@ class Jeu {
       case 'pause': if (this.phase !== 'salon') { this.pause = !this.pause; this.versTele({ t: 'pause', pause: this.pause }); this.diffuserJoueurs(); } return true;
       case 'passer': if (!this.pause) this.passer(); return true;
       case 'arreter': if (this.phase !== 'salon') this.retourSalon(); return true;
+      case 'essai': // une seule épreuve, pour la découvrir ou la montrer
+        if (this.phase === 'salon' && Object.hasOwn(EPREUVES, m.type)) {
+          if (!this.chef()) { this.fx('refus', { texte: 'Connecte d’abord un téléphone.' }); return true; }
+          this.essai = m.type; this.commande({ a: 'lancer' });
+        }
+        return true;
+      case 'image': {
+        if (this.phase !== 'salon' || !(m.i >= 0 && m.i < this.photos.places.length)) return true;
+        const id = m.photo ? this.photos.garder(m.photo) : null;
+        if (m.photo && !id) { this.fx('refus', { texte: 'Cette image n’est pas passée. Essaie avec une autre.' }); return true; }
+        this.photos.placer(m.i, id); if (id) this.diffuserPhoto(id);
+        this.diffuserSalon(); return true;
+      }
       case 'effacer': if (this.phase === 'salon') { this.registre.effacer(); this.diffuserSalon(); } return true;
     }
     return false;
   }
+
+  ajouterLutin() { return this.creerJoueur({ nom: NOMS_LUTINS.find((n) => !this.joueurs.some((j) => j.nom.toLowerCase() === n.toLowerCase())), bot: true }); }
 
   // ───── Points ─────
   gagner(j, pts) {
@@ -329,14 +359,16 @@ class Jeu {
   }
   retourSalon() {
     this.partie++; this.annulerTout();
+    this.essai = null; this.solo = false;
     this.phase = 'salon'; this.pause = false; this.masque = false; this.doree = false; this.surEntree = null; this.cartes = null;
-    this.joueurs = this.joueurs.filter((j) => j.connecte);
+    this.joueurs = this.joueurs.filter((j) => j.connecte && !j.renfort);
     this.joueurs.forEach((j) => this.remettreAZero(j));
     this.versTele({ t: 'pause', pause: false });
     this.diffuserJoueurs(); this.diffuserSalon();
   }
 
   async derouler() {
+    if (this.essai) return this.deroulerEssai(this.essai);
     if (this.config.mode !== 'soiree') return this.deroulerMode(this.config.mode);
     const nb = DUREES[this.config.duree];
     const tous = RESERVE.themes();
@@ -374,6 +406,18 @@ class Jeu {
     this.heure = 23 * 60 + 55;
     await FINALE.jouer(this);
     await this.podium();
+  }
+
+  // Une seule épreuve choisie dans la liste, puis retour au salon. Rien ne compte au classement général.
+  async deroulerEssai(type) {
+    const ep = EPREUVES[type], t = auHasard(RESERVE.themes()), choix = { type, theme: ep.theme === '*' ? t.id : 'joker' };
+    this.themes = [t]; this.heure = null; this.diffuserJoueurs();
+    this.attente(ep.nom, ep.consigne, true);
+    this.tele('annonce', { type, nom: ep.nom, regle: ep.regle, theme: null, themeInfo: ep.theme === '*' ? t : undefined, famille: ep.famille }, 8500);
+    await this.attendre(8500, { passable: true });
+    await ep.jouer(this, choix);
+    this.surEntree = null;
+    await this.bilan({ theme: 'joker' }, Object.fromEntries(this.joueurs.map((j, i) => [j.id, i])), Object.fromEntries(this.joueurs.map((j) => [j.id, 0])), true);
   }
 
   // Modes « un seul jeu » : une annonce, le jeu, le podium.
@@ -421,7 +465,7 @@ class Jeu {
   // Les épreuves à voix haute ou au dessin demandent au moins deux vrais joueurs.
   jouables(famille) {
     const humains = this.joueurs.filter((j) => !j.bot && j.connecte).length;
-    return Object.keys(EPREUVES).filter((t) => (!famille || EPREUVES[t].famille === famille) && (!EPREUVES[t].humains || humains >= 2));
+    return Object.keys(EPREUVES).filter((t) => (!famille || EPREUVES[t].famille === famille) && (!EPREUVES[t].humains || humains >= 2 || this.solo));
   }
   tirerPortes() {
     return melanger(['savoir', 'decouverte', 'arcade']).map((famille) => {
@@ -522,7 +566,7 @@ class Jeu {
     const classes = this.classes();
     this.surEntree = null;
     const recompenses = this.recompenses();
-    this.registre.enregistrer(classes);
+    if (!this.solo) this.registre.enregistrer(classes);
     this.heure = 24 * 60;
     this.attente('Et le vainqueur est…', 'Roulement de tambour');
     const duree = 4000 + classes.length * 2200;

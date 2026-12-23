@@ -58,9 +58,9 @@ class Registre {
     this.donnees.parties++;
     this.sauver();
   }
-  liste() {
+  liste(n = 12) {
     return Object.values(this.donnees.joueurs)
-      .sort((a, b) => b.points - a.points || b.victoires - a.victoires || b.record - a.record).slice(0, 12);
+      .sort((a, b) => b.points - a.points || b.victoires - a.victoires || b.record - a.record).slice(0, n);
   }
   effacer() { this.donnees.joueurs = {}; this.donnees.parties = 0; this.sauver(); }
 

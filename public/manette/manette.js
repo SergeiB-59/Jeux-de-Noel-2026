@@ -19,6 +19,7 @@
   function recevoir(m) {
     switch (m.t) {
       case 'accueil': moi = null; haut.hidden = true; accueil(m); break;
+      case 'photos': recevoirPhotos(m.photos); break;
       case 'bienvenue': memoire.ecrire('mmu-jeton', m.jeton); break;
       case 'moi': moi = m.moi; cadeaux = m.cadeaux; phase = m.phase; $('#paused').hidden = !m.pause; $('#reprendre').hidden = !moi.chef; entete(); break;
       case 'ecran': afficher(m.nom, m.data, m.temps); break;
@@ -42,24 +43,36 @@
   }
 
   // ───── Accueil ─────
+  // Choix du personnage : sa propre photo d'abord, puis les personnages et les images du PC.
+  let choisi = null, maPhoto = null;
+  function persos(m) {
+    const libres = m.avatars.filter((a) => !a.pris);
+    if (choisi === 'photo' ? !maPhoto : !libres.some((a) => a.id === choisi)) choisi = maPhoto ? 'photo' : (libres[Math.floor(Math.random() * libres.length)] || {}).id;
+    $('.persos').innerHTML = `<button class="ma-photo ${choisi === 'photo' ? 'on' : ''}">${maPhoto ? `<img src="${maPhoto}" alt=""><span>Ma photo</span>` : `${icone('photo')}<span>Mettre ma photo</span>`}</button>${maPhoto ? '<button class="autre-photo">Changer de photo</button>' : ''}`
+      + m.avatars.map((a) => `<button class="perso ${a.id === choisi ? 'on' : ''}" data-id="${a.id}" style="--c:${couleurDe(a.id)}" ${a.pris ? 'disabled' : ''} aria-label="${a.id.startsWith('img-') ? 'image' : a.id}">${avatar(a.id)}</button>`).join('');
+    const charger = () => choisirPhoto((d) => { maPhoto = d; memoire.ecrire('mmu-photo', d); choisi = 'photo'; if (courant === 'accueil') persos(m); }, toast);
+    $('.ma-photo').onclick = () => { if (!maPhoto) return charger(); choisi = 'photo'; persos(m); };
+    const b = $('.autre-photo'); if (b) b.onclick = charger;
+    $$('.perso').forEach((x) => { x.onclick = () => { choisi = x.dataset.id; persos(m); }; });
+  }
   function accueil(m) {
-    if (courant === 'accueil' && $('#nom')) { $$('.perso').forEach((b, i) => { b.disabled = m.avatars[i].pris; if (b.disabled) b.classList.remove('on'); }); if (!$('.perso.on')) $('.perso:not(:disabled)')?.classList.add('on'); const e = $('#entrer'); e.disabled = m.enCours || m.plein; if (!m.enCours) $('.avis')?.remove(); return; }
+    if (courant === 'accueil' && $('#nom')) { persos(m); const e = $('#entrer'); e.disabled = m.enCours || m.plein; if (!m.enCours) $('.avis')?.remove(); return; }
     changer('accueil');
-    const libre = m.avatars.filter((a) => !a.pris), prefere = libre.find((a) => a.id === memoire.lire('mmu-avatar')) || libre[Math.floor(Math.random() * libre.length)];
+    choisi = memoire.lire('mmu-avatar'); maPhoto = memoire.lire('mmu-photo');
     ecran.innerHTML = `<div class="accueil"><h1>Minuit moins une</h1>
       ${m.places.length ? `<div class="places"><p>Tu jouais déjà ? Reprends ta place :</p>${m.places.map((p) => `<button data-p="${p.id}">${avatar(p.avatar)}${esc(p.nom)}</button>`).join('')}</div>` : ''}
       ${m.enCours ? '<p class="avis">Une partie est en cours. Reste ici, tu pourras rejoindre la prochaine.</p>' : ''}
       <label>Ton prénom<input id="nom" maxlength="12" autocomplete="off" enterkeyhint="done" value="${esc(memoire.lire('mmu-nom') || '')}"></label>
-      <div class="persos">${m.avatars.map((a) => `<button class="perso ${prefere && a.id === prefere.id ? 'on' : ''}" data-id="${a.id}" style="--c:${couleurDe(a.id)}" ${a.pris ? 'disabled' : ''} aria-label="${a.id}">${avatar(a.id)}</button>`).join('')}</div>
+      <div class="persos"></div>
       <label class="case"><input type="checkbox" id="enfant" ${memoire.lire('mmu-enfant') ? 'checked' : ''}><span>Je suis un petit lutin<small>Pour les enfants : une mauvaise réponse est barrée</small></span></label>
       <button id="entrer" class="gros" ${m.enCours || m.plein ? 'disabled' : ''}>${m.plein && !m.enCours ? 'Partie complète' : 'Entrer dans la partie'}</button></div>`;
-    $$('.perso').forEach((b) => { b.onclick = () => { $$('.perso').forEach((x) => x.classList.remove('on')); b.classList.add('on'); }; });
+    persos(m);
     $$('[data-p]').forEach((b) => { b.onclick = () => { reveiller(); env({ a: 'reprendre', id: b.dataset.p }); }; });
     $('#entrer').onclick = () => {
-      const nom = $('#nom').value.trim(), a = $('.perso.on')?.dataset.id, enfant = $('#enfant').checked;
+      const nom = $('#nom').value.trim(), a = choisi, enfant = $('#enfant').checked;
       if (!nom) { $('#nom').focus(); return toast('Écris ton prénom.'); }
       memoire.ecrire('mmu-nom', nom); memoire.ecrire('mmu-avatar', a); memoire.ecrire('mmu-enfant', enfant ? '1' : '');
-      reveiller(); env({ a: 'rejoindre', nom, avatar: a, enfant });
+      reveiller(); env({ a: 'rejoindre', nom, avatar: a, enfant, photo: a === 'photo' ? maPhoto : undefined });
     };
   }
 
@@ -97,7 +110,7 @@
 
   const E = {
     salon(d) {
-      ecran.innerHTML = `<div class="centre salon"><div class="gros-avatar">${avatar(moi ? moi.avatar : 'lutin')}</div><h1>${esc(moi ? moi.nom : '')}</h1><p>${d.chef ? `Tu es le meneur. Au programme : ${esc(d.mode)}.` : 'Tu es dans la partie. Regarde la télé !'}</p>${d.chef ? `<button id="go" class="gros" ${d.nb < 2 ? 'disabled' : ''}>Lancer la partie</button><small>${d.nb < 2 ? 'Il faut au moins 2 joueurs. Tu peux ajouter un lutin joué par le PC.' : `${d.nb} joueurs`}</small><button id="lutin" class="second">Ajouter un lutin</button>` : ''}${boutonsEmotes()}<button id="partir" class="lien">Changer de prénom ou de personnage</button></div>`;
+      ecran.innerHTML = `<div class="centre salon"><div class="gros-avatar">${avatar(moi ? moi.avatar : 'lutin')}</div><h1>${esc(moi ? moi.nom : '')}</h1><p>${d.chef ? `Tu es le meneur. Au programme : ${esc(d.mode)}.` : 'Tu es dans la partie. Regarde la télé !'}</p>${d.chef ? `<button id="go" class="gros" >${d.nb < 2 ? 'Jouer seul' : 'Lancer la partie'}</button><small>${d.nb < 2 ? 'Trois lutins du PC joueront avec toi.' : `${d.nb} joueurs`}</small><button id="lutin" class="second">Ajouter un lutin</button>` : ''}${boutonsEmotes()}<button id="partir" class="lien">Changer de prénom ou de personnage</button></div>`;
       brancherEmotes(); if ($('#go')) { $('#go').onclick = () => { reveiller(); env({ a: 'lancer' }); }; $('#lutin').onclick = () => env({ a: 'lutin' }); }
       $('#partir').onclick = () => env({ a: 'quitter' });
     },
@@ -157,7 +170,7 @@
       const mime = d.type === 'mime';
       if (d.phase === 'pret') { ecran.innerHTML = `<div class="centre"><h1>${mime ? 'À toi de mimer !' : 'À toi de parler !'}</h1><p>${mime ? 'Lève-toi. Pas un son, que des gestes.' : 'Fais deviner chaque mot à voix haute, sans dire les mots interdits ni un mot de la même famille.'}</p><p>Cache ton écran, puis touche le prénom de celui qui trouve.</p><button class="gros">Je suis prêt</button></div>`; vibre([80, 50, 80]); $('.gros').onclick = () => { reveiller(); env({ a: 'pret' }); }; return; }
       if (d.flash) vibre(d.flash === 'triche' ? 300 : 40);
-      ecran.innerHTML = `${d.flash === 'triche' ? '<p class="alerte-m">Mot interdit, −50 !</p>' : ''}<div class="carte-mot"><h1>${esc(d.mot)}</h1>${d.interdits.length ? `<ul>${d.interdits.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div><p class="petit">Qui a trouvé ?</p><div class="trouveurs" data-n="${d.joueurs.length}">${d.joueurs.map((j) => `<button data-j="${j.id}" style="--c:${couleurDe(j.avatar)}">${avatar(j.avatar)}<span>${esc(j.nom)}</span></button>`).join('')}</div><button class="second passe">Passer ce mot</button>`;
+      ecran.innerHTML = `${d.flash === 'triche' ? '<p class="alerte-m">Mot interdit, −50 !</p>' : ''}<div class="carte-mot"><h1>${esc(d.mot)}</h1>${d.interdits.length ? `<ul>${d.interdits.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div><p class="petit">${d.solo ? 'Tu joues seul : touche un lutin pour dire qu’il a trouvé.' : 'Qui a trouvé ?'}</p><div class="trouveurs" data-n="${d.joueurs.length}">${d.joueurs.map((j) => `<button data-j="${j.id}" style="--c:${couleurDe(j.avatar)}">${avatar(j.avatar)}<span>${esc(j.nom)}</span></button>`).join('')}</div><button class="second passe">Passer ce mot</button>`;
       $$('[data-j]').forEach((b) => { b.onclick = () => env({ a: 'trouve', id: b.dataset.j }); }); $('.passe').onclick = () => env({ a: 'mot-passe' });
     },
     devineur(d) {

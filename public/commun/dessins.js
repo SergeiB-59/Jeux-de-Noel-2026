@@ -14,8 +14,12 @@
     soldat: `<path d="M26 8h48v36H26z" fill="#3a5290"/><path d="M26 34h48v8H26z" fill="#f4b63f"/><path d="M50 12l4 7 8 1-6 6 2 8-8-4-8 4 2-8-6-6 8-1z" fill="#f4b63f"/><path d="M28 42h44v32a22 18 0 0 1-44 0z" fill="#f7d1ae"/><path d="M34 74h32v14a16 8 0 0 1-32 0z" fill="#f4f1e6"/><path d="M34 80h32M42 75v14M50 75v16M58 75v14" stroke="#b8ad95" stroke-width="2"/><path d="M50 66c-6-5-14-4-19 2 8 4 14 4 19 0 5 4 11 4 19 0-5-6-13-7-19-2z" fill="#3b2a20"/>${yeux(40, 60, 54)}${joues(33, 67, 62)}`,
     renard: `<path d="M16 14l24 16-20 20zM84 14L60 30l20 20z" fill="#d9621b"/><path d="M21 21l13 10-11 11zM79 21L66 31l11 11z" fill="#3a2a2a"/><path d="M14 50c4-18 20-26 36-26s32 8 36 26c-6 20-22 38-36 40-14-2-30-20-36-40z" fill="#f07f2f"/><path d="M14 50c12-2 24 4 30 18l6 22C36 88 20 70 14 50zM86 50c-12-2-24 4-30 18l-6 22c14-2 30-20 36-40z" fill="#fdf3e2"/><ellipse cx="50" cy="84" rx="6" ry="5" fill="#1b2436"/>${yeux(37, 63, 54)}`,
   };
-  window.avatar = (id, cls = '') => `<svg class="avatar ${cls}" viewBox="0 0 100 100" aria-hidden="true">${TETES[id] || TETES.lutin}</svg>`;
-  window.couleurDe = (id) => COULEURS[id] || '#fff';
+  // Photos : le serveur envoie les images, l'avatar s'écrit « img-…~personnage ».
+  const PHOTOS = {}; let numero = 0;
+  window.recevoirPhotos = (l) => Object.assign(PHOTOS, l);
+  const photo = (id) => { const [img, perso] = String(id).split('~'), src = PHOTOS[img]; if (!src) return TETES[perso] || null; const n = 'ph' + ++numero; return `<clipPath id="${n}"><circle cx="50" cy="50" r="46"/></clipPath><circle cx="50" cy="50" r="50" fill="${COULEURS[perso] || '#fff'}"/><image href="${src}" x="4" y="4" width="92" height="92" preserveAspectRatio="xMidYMid slice" clip-path="url(#${n})"/>`; };
+  window.avatar = (id, cls = '') => `<svg class="avatar ${cls}" viewBox="0 0 100 100" aria-hidden="true">${TETES[id] || photo(id) || TETES.lutin}</svg>`;
+  window.couleurDe = (id) => COULEURS[id] || COULEURS[String(id).split('~')[1]] || '#fff';
 
   // Icônes au trait, sur une grille de 48
   const P = {
@@ -49,6 +53,7 @@
     croquis: '<path d="M8 40l3-11L33 7l8 8-22 22zM28 12l8 8M8 40l11-3"/>',
     tribunal: '<path d="M10 20l12-12 9 9-12 12zM25 22l16 16M6 42h20"/>',
     ascension: '<path d="M24 4l9 12h-5l8 10h-5l8 11H9l8-11h-5l8-10h-5zM24 37v7"/><path d="M41 18V6M37 10l4-4 4 4"/>',
+    photo: '<path d="M5 14h9l4-6h12l4 6h9v26H5z"/><circle cx="24" cy="26" r="8"/>',
     joker: '<path d="M24 5l5.500 13L43 19 32.500 28 36 42 24 34 12 42l3.500-14L5 19l13.500-1z"/>',
     // épreuves
     eclair: '<path d="M27 4L10 27h12l-3 17 19-25H25z"/>',

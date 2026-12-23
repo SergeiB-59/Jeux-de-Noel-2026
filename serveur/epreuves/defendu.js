@@ -22,7 +22,7 @@ async function tourDeRole(jeu, { type, titre, orateurs, duree = 60000 }) {
     const suivant = (flash) => {
       [mot] = jeu.registre.piocher(mime ? 'mimes' : 'mots', reserve, 1, (m) => m.mot);
       contestes = new Set(); pose = jeu.t;
-      jeu.ecran(o, 'orateur', { type, phase: 'jeu', mot: mot.mot, interdits: mot.interdits, joueurs: equipe, flash, total: duree }, fin - jeu.t);
+      jeu.ecran(o, 'orateur', { type, phase: 'jeu', mot: mot.mot, interdits: mot.interdits, joueurs: equipe, flash, total: duree, solo: jeu.solo }, fin - jeu.t);
       autres.forEach((j) => jeu.ecran(j, 'devineur', { type, orateur: o.nom, total: duree }, fin - jeu.t));
     };
     const maj = (dernier) => jeu.majTele({ trouves: [...trouves], passes, dernier, contestes: contestes.size });
