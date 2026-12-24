@@ -7,6 +7,7 @@ const { spawn } = require('child_process');
 const { WebSocketServer } = require('ws');
 const { Jeu } = require('./jeu');
 const { preparerDossier } = require('./dossier');
+const { Voix } = require('./voix');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
 const PORT_VOULU = Number(process.env.PORT) || 2412;
@@ -33,9 +34,16 @@ function adresses() {
   return liste.sort((a, b) => b.note - a.note);
 }
 
+const voix = new Voix();
 const serveur = http.createServer((req, res) => {
   let chemin;
   try { chemin = decodeURIComponent(new URL(req.url, 'http://x').pathname); } catch { res.writeHead(400).end(); return; }
+  if (chemin === '/voix') {
+    const texte = (new URL(req.url, 'http://x').searchParams.get('t') || '').slice(0, 700).trim();
+    // 501 : pas de voix sur ce PC, la page garde celle du navigateur.
+    (texte ? voix.dire(texte) : Promise.resolve(null)).then((son) => (son ? res.writeHead(200, { 'Content-Type': 'audio/wav', 'Cache-Control': 'no-store' }).end(son) : res.writeHead(voix.etat === 'absente' ? 501 : 503).end()));
+    return;
+  }
   if (chemin === '/') chemin = '/manette/index.html';
   if (chemin === '/tele' || chemin === '/tele/') chemin = '/tele/index.html';
   if (chemin === '/editeur' || chemin === '/editeur/') chemin = '/editeur/index.html';

@@ -1,6 +1,6 @@
 // Tout le son du jeu est synthétisé : clochettes, ambiances, bruitages. Plus la voix du présentateur.
 window.Son = (() => {
-  let ctx, sortie, busMusique, busFx, echo;
+  let ctx, sortie, busMusique, busFx, busVoix, echo;
   let musique = true, voixActive = true, ambiance = null, minuterie = null;
   const DEMI = { C: 0, 'C#': 1, Db: 1, D: 2, 'D#': 3, Eb: 3, E: 4, F: 5, 'F#': 6, Gb: 6, G: 7, 'G#': 8, Ab: 8, A: 9, 'A#': 10, Bb: 10, B: 11 };
   const freq = (n) => { const m = /^([A-G][#b]?)(\d)$/.exec(n); return 440 * 2 ** ((DEMI[m[1]] + (Number(m[2]) + 1) * 12 - 69) / 12); };
@@ -11,6 +11,7 @@ window.Son = (() => {
     sortie = ctx.createDynamicsCompressor(); sortie.connect(ctx.destination);
     busMusique = ctx.createGain(); busMusique.gain.value = 0.5; busMusique.connect(sortie);
     busFx = ctx.createGain(); busFx.gain.value = 0.9; busFx.connect(sortie);
+    busVoix = ctx.createGain(); busVoix.gain.value = 1.3; busVoix.connect(sortie);
     // Petite réverbération de place enneigée
     echo = ctx.createConvolver();
     const n = ctx.sampleRate * 1.8, buf = ctx.createBuffer(2, n, ctx.sampleRate);
@@ -126,20 +127,44 @@ window.Son = (() => {
     }
   }
 
-  // Présentateur : synthèse vocale du navigateur, en français si une voix est installée.
-  let voix = null;
+  // Présentateur : le serveur fabrique un vrai son, joué ici comme la musique, donc transmis à la télé avec la page.
+  // S'il n'y arrive pas, la voix du navigateur prend le relais (elle sort alors sur le PC).
+  let voix = null, sonVoix = null, tour = 0, serveurMuet = false;
   const choisirVoix = () => { const l = speechSynthesis.getVoices().filter((v) => /^fr/i.test(v.lang)); voix = l.find((v) => /natural|online/i.test(v.name)) || l.find((v) => /google/i.test(v.name)) || l.find((v) => /^fr[-_]FR/i.test(v.lang)) || l[0] || null; };
   if ('speechSynthesis' in window) { choisirVoix(); speechSynthesis.addEventListener('voiceschanged', choisirVoix); }
-  function dire(texte) {
-    if (!voixActive || !voix || !ctx) return;
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(texte.replace(/___/g, '… quelque chose…').replace(/[«»]/g, ''));
+  const baisserMusique = () => busMusique.gain.setTargetAtTime(0.16, ctx.currentTime, 0.1), remonterMusique = () => busMusique.gain.setTargetAtTime(0.5, ctx.currentTime, 0.3);
+  function couper() {
+    tour++;
+    if (sonVoix) { sonVoix.onended = null; try { sonVoix.stop(); } catch {} sonVoix = null; }
+    if ('speechSynthesis' in window) speechSynthesis.cancel();
+  }
+  async function dire(texte) {
+    if (!voixActive || !ctx) return;
+    couper(); const moi = tour;
+    const propre = texte.replace(/___/g, '… quelque chose…').replace(/[«»]/g, '');
+    if (!serveurMuet) {
+      try {
+        const r = await fetch('/voix?t=' + encodeURIComponent(propre), { signal: AbortSignal.timeout(6500) });
+        if (r.status === 501) serveurMuet = true;
+        if (r.ok) {
+          const son = await ctx.decodeAudioData(await r.arrayBuffer());
+          if (moi !== tour) return;
+          sonVoix = ctx.createBufferSource(); sonVoix.buffer = son; sonVoix.connect(busVoix);
+          sonVoix.onended = () => { sonVoix = null; remonterMusique(); };
+          baisserMusique(); sonVoix.start(); return;
+        }
+      } catch {}
+      if (moi !== tour) return;
+    }
+    if (voix) direNavigateur(propre);
+  }
+  function direNavigateur(texte) {
+    const u = new SpeechSynthesisUtterance(texte);
     u.voice = voix; u.lang = voix.lang; u.rate = 1.08; u.pitch = 1.02;
-    busMusique.gain.setTargetAtTime(0.16, ctx.currentTime, 0.1);
-    u.onend = u.onerror = () => busMusique.gain.setTargetAtTime(0.5, ctx.currentTime, 0.3);
+    baisserMusique(); u.onend = u.onerror = remonterMusique;
     speechSynthesis.speak(u);
   }
-  const taire = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); if (ctx) busMusique.gain.setTargetAtTime(0.5, ctx.currentTime, 0.3); };
+  const taire = () => { couper(); if (ctx) remonterMusique(); };
   return {
     demarrer, joue, boule, preparerExtrait, jouerExtrait, arreterExtrait, ambiance: jouerAmbiance, dire, taire,
     basculerMusique: () => (musique = !musique), basculerVoix: () => { voixActive = !voixActive; if (!voixActive) taire(); return voixActive; },

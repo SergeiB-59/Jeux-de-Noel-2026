@@ -35,6 +35,8 @@ Dans la grande soirée, le meilleur de chaque manche gagne un éclat, et les ép
 
 **Blind test :** le PC a besoin d'Internet. Les morceaux sont tirés au hasard en direct, et le jeu lit l'extrait de 30 secondes que Deezer ou Apple Music proposent en écoute libre, sans rien garder. Dans le mode Blind test, clique sur **Choisir parmi … thèmes** pour prendre Disney, la WWE, les années 80 ou un seul artiste. Sans Internet, ce mode ne démarre pas, et la grande soirée joue d'autres épreuves à la place.
 
+**Voix du présentateur :** elle est lue par la voix française de Windows et jouée par la page, comme la musique. Elle passe donc sur la télé quand tu diffuses l'onglet avec Caster. La fenêtre noire du jeu affiche « Voix : Microsoft … » quand ça marche. Si elle affiche « Voix : celle du navigateur », Windows n'a pas de voix française utilisable, et la voix sort sur le PC.
+
 Le classement général, tes propres questions et la liste des questions déjà vues sont gardés dans ton dossier personnel (sous Windows : `%APPDATA%\Minuit moins une`). Ils suivent tout seuls quand tu changes de version du jeu.
 
 ## Jouer seul, ou essayer une épreuve
