@@ -11,13 +11,14 @@
   window.resultatsJeu = resultats;
   const compte = (el) => { const c = document.createElement('div'); c.className = 'decompte'; el.appendChild(c); const l = [3, 2, 1].map((n, i) => setTimeout(() => { c.innerHTML = `<b>${n}</b>`; Son.joue('valide'); }, i * 1000 + 200)); l.push(setTimeout(() => { c.innerHTML = '<b>Partez !</b>'; Son.joue('arrivee'); setTimeout(() => c.remove(), 700); }, 3250)); return () => l.forEach(clearTimeout); };
 
-  // ───── 1, 2, 3, Père Noël ─────
-  const PERE = `<svg viewBox="0 0 300 380"><g class="dos"><path d="M40 380c0-130 40-190 110-190s110 60 110 190z" fill="#c4372a"/><path d="M150 190c70 0 110 60 110 190h-60c10-90-10-150-50-190z" fill="#9e2a22"/><path d="M36 352h228v28H36z" fill="#f6ecd8"/><circle cx="150" cy="140" r="66" fill="#f6ecd8"/><path d="M80 130C90 60 130 30 200 20c-4 14 0 20 10 30-14 4-14 14-6 24 12 16 16 36 16 56z" fill="#d8402f"/><path d="M76 118q74-26 148 0v26q-74-24-148 0z" fill="#fff"/><circle cx="206" cy="22" r="16" fill="#fff"/></g>
-    <g class="face"><path d="M40 380c0-130 40-190 110-190s110 60 110 190z" fill="#d8402f"/><path d="M134 200h32v180h-32z" fill="#f6ecd8"/><path d="M36 352h228v28H36z" fill="#f6ecd8"/><path d="M44 300h212v24H44z" fill="#23304a"/><path d="M130 294h40v36h-40z" fill="none" stroke="#f4b63f" stroke-width="8"/><circle cx="150" cy="140" r="62" fill="#f7c9a3"/><path d="M84 146c4 100 40 120 66 124 26-4 62-24 66-124-20 24-40 14-66 14s-46 10-66-14z" fill="#fff"/><path d="M80 130C90 60 130 30 200 20c-4 14 0 20 10 30-14 4-14 14-6 24 12 16 16 36 16 56z" fill="#d8402f"/><path d="M76 104q74-26 148 0v26q-74-24-148 0z" fill="#fff"/><circle cx="206" cy="22" r="16" fill="#fff"/><circle cx="150" cy="156" r="11" fill="#e8705f"/><g class="regard"><circle cx="126" cy="140" r="8" fill="#1b2436"/><circle cx="174" cy="140" r="8" fill="#1b2436"/><path d="M110 122l28 10M190 122l-28 10" stroke="#fff" stroke-width="8" stroke-linecap="round"/></g></g></svg>`;
+  // ───── 1, 2, 3, Minuit ! ─────
+  const HAUT = '<path d="M96 8h108l-8 92H104z" fill="#1b2436"/><path d="M103 74h94l-2 24h-90z" fill="#cf4634"/><path d="M58 98q92-26 184 0 6 18-12 18-80-18-160 0-18 0-12-18z" fill="#1b2436"/>';
+  const MAITRE = `<svg viewBox="0 0 300 380"><g class="dos"><path d="M40 380c0-130 40-190 110-190s110 60 110 190z" fill="#2a3350"/><path d="M150 190c70 0 110 60 110 190h-60c10-90-10-150-50-190z" fill="#1c2440"/><path d="M150 230v150" stroke="#12182c" stroke-width="5"/><circle cx="150" cy="150" r="58" fill="#2b1f1a"/>${HAUT}</g>
+    <g class="face"><path d="M40 380c0-130 40-190 110-190s110 60 110 190z" fill="#2a3350"/><path d="M112 200l38 180 38-180z" fill="#fffaf0"/><path d="M112 198l-30 40 68 142zM188 198l30 40-68 142z" fill="#1c2440"/><path d="M150 216l-34-18v38zM150 216l34-18v38z" fill="#f4b63f"/><circle cx="150" cy="150" r="60" fill="#f7c9a3"/>${HAUT}<path d="M150 182c-14-14-40-10-52 8 20 12 40 10 52 0 12 10 32 12 52 0-12-18-38-22-52-8z" fill="#3b2a20"/><g class="regard"><circle cx="126" cy="146" r="8" fill="#1b2436"/><circle cx="174" cy="146" r="8" fill="#1b2436"/><path d="M110 128l28 10M190 128l-28 10" stroke="#3b2a20" stroke-width="8" stroke-linecap="round"/></g></g></svg>`;
   Scenes.soleil = (el, d) => {
     Son.ambiance('action');
     const n = J.length, H = Math.min(100, 760 / n);
-    el.innerHTML = `<div class="piste">${J.map((j) => `<div class="couloir" style="height:${H - 8}px;--c:${couleurDe(j.avatar)}"><div class="coureur" data-id="${j.id}">${avatar(j.avatar)}</div></div>`).join('')}</div><div class="pere" data-etat="dos">${PERE}</div><span class="alerte">!</span><div class="etat-pere">Avancez…</div>`;
+    el.innerHTML = `<div class="piste">${J.map((j) => `<div class="couloir" style="height:${H - 8}px;--c:${couleurDe(j.avatar)}"><div class="coureur" data-id="${j.id}">${avatar(j.avatar)}</div></div>`).join('')}</div><div class="pere" data-etat="dos">${MAITRE}</div><span class="alerte">!</span><div class="etat-pere">Avancez…</div>`;
     const fin = d.phase === 'pret' ? compte(el) : null;
     const T = { dos: 'Avancez…', feinte: 'Attention !', tourne: 'Attention !', regarde: 'Plus un geste !' };
     let etat = 'dos';
@@ -104,7 +105,7 @@
     return { maj: () => { surv(); $('.consigne-s', el).textContent = { joue: 'À vous de jouer\u00a0!', point: `Encore ${d.survivants.length} en course`, montre: 'Regardez bien…', fini: '' }[d.phase]; if (d.phase === 'fini' && !$('.arrivee', el)) { d.ordre = J.map((j) => j.id).sort((x, y) => (d.gains[y] || 0) - (d.gains[x] || 0)); resultats(el, d, 'Quelle mémoire !'); } }, fin: () => l.forEach(clearTimeout) };
   };
 
-  // ───── La hotte percée ─────
+  // ───── Pluie de cadeaux ─────
   Scenes.hotte = (el, d) => {
     Son.ambiance('action');
     el.innerHTML = `<canvas class="arene" width="1760" height="850"></canvas>`;

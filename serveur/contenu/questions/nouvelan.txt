@@ -1,0 +1,52 @@
+1|Quel jour fête-t-on la Saint-Sylvestre ?|Le 31 décembre|Le 24 décembre|Le 1er janvier|Le 6 janvier
+1|Que compte-t-on à l’envers juste avant minuit ?|Les secondes|Les invités|Les cadeaux|Les bougies
+1|Sous quelle plante s’embrasse-t-on à minuit ?|Le gui|Le houx|Le lierre|La fougère
+1|Dans quelle ville une foule se réunit-elle à Times Square ?|New York|Londres|Chicago|Toronto
+1|Qu’est-ce qui descend à Times Square pendant le compte à rebours ?|Une boule lumineuse|Un sapin|Une étoile filante|Un ballon dirigeable
+1|Dans quelle ville Big Ben sonne-t-il la nouvelle année ?|Londres|Dublin|Édimbourg|Manchester
+1|Comment appelle-t-on les promesses que l’on se fait en début d’année ?|Les bonnes résolutions|Les vœux pieux|Les étrennes|Les augures
+1|Que cache-t-on dans la galette des Rois ?|Une fève|Une bague|Un raisin|Une pièce d’or
+1|Quelle fête célèbre-t-on autour du 6 janvier avec une galette ?|L’Épiphanie|La Chandeleur|Mardi gras|La Toussaint
+1|Quelle région française donne son nom au vin à bulles du réveillon ?|La Champagne|La Bourgogne|L’Alsace|La Savoie
+1|Combien de mois compte une année ?|12|10|11|13
+1|Lequel de ces animaux fait partie du zodiaque chinois ?|Le dragon|Le lion|L’ours|L’éléphant
+1|Que lance-t-on en soufflant dedans, pour faire la fête ?|Un serpentin|Un cerceau|Un pétard|Un fumigène
+1|Dans quelle ville tire-t-on un feu d’artifice depuis le Harbour Bridge ?|Sydney|San Francisco|Auckland|Vancouver
+2|Combien de grains de raisin les Espagnols mangent-ils à minuit ?|12|7|24|31|Un à chaque coup de l’horloge.
+2|Sur quelle place de Madrid les Espagnols suivent-ils les douze coups ?|La Puerta del Sol|La Plaza Mayor|La Plaza de España|La Plaza de Cibeles
+2|Quel dieu romain a donné son nom au mois de janvier ?|Janus|Jupiter|Junon|Mars|Il a deux visages, l’un vers le passé, l’autre vers l’avenir.
+2|Dans quelle ville se tient le célèbre concert du Nouvel An ?|Vienne|Salzbourg|Berlin|Prague
+2|Quelle famille de compositeurs est à l’honneur au concert du Nouvel An de Vienne ?|Les Strauss|Les Bach|Les Couperin|Les Mozart
+2|Quel groupe chante « Happy New Year » en 1980 ?|ABBA|Boney M.|Queen|Bee Gees
+2|Quel est le titre original de « Ce n’est qu’un au revoir » ?|Auld Lang Syne|Scotland the Brave|Danny Boy|Loch Lomond|Le texte vient du poète écossais Robert Burns.
+2|Comment les Écossais appellent-ils leur fête du Nouvel An ?|Hogmanay|Samhain|Burns Night|Beltane
+2|Combien d’animaux compte le zodiaque chinois ?|12|8|10|15
+2|Comment s’appelle le Nouvel An vietnamien ?|Le Têt|Le Holi|Le Vesak|Le Losar
+2|Dans quel pays fête-t-on le Nouvel An en s’aspergeant d’eau, à Songkran ?|La Thaïlande|Le Japon|La Mongolie|Le Pakistan
+2|Comment s’appelle le Nouvel An juif ?|Roch Hachana|Hanoucca|Pourim|Yom Kippour
+2|Quel pays a inventé le feu d’artifice ?|La Chine|L’Italie|Le Portugal|L’Inde
+2|De quelle couleur s’habille-t-on à Rio pour la nuit du Nouvel An ?|En blanc|En rouge|En or|En vert|On rend hommage à Iemanjá, déesse de la mer.
+2|Quel plat les Italiens mangent-ils au Nouvel An pour attirer l’argent ?|Des lentilles|Des pois chiches|Du risotto|Des anchois|Leur forme rappelle des pièces de monnaie.
+2|Comment appelle-t-on l’argent offert au début de l’année ?|Les étrennes|Les arrhes|Les oboles|Les agios
+2|Combien de bouteilles contient un magnum de champagne ?|2|3|4|6
+2|Que désigne la « trêve des confiseurs » ?|La période entre Noël et le Nouvel An|La grève des chocolatiers|Le jeûne de janvier|La nuit du 31 décembre
+2|Qu’évite-t-on de boire pendant le « Dry January » ?|De l’alcool|Du café|Du soda|Du lait
+2|Quelle monnaie est arrivée dans nos porte-monnaie le 1er janvier 2002 ?|L’euro|L’écu|Le nouveau franc|Le florin
+2|Que craignait-on pour les ordinateurs au soir du 31 décembre 1999 ?|Le bug de l’an 2000|Une tempête solaire|Une panne de l’euro|La fin d’Internet
+2|Quel jour a vraiment commencé le XXIe siècle ?|Le 1er janvier 2001|Le 1er janvier 2000|Le 1er janvier 1999|Le 1er janvier 2002|Il n’y a pas eu d’an zéro.
+2|Quelle est la prochaine année bissextile après 2024 ?|2028|2026|2027|2030
+3|Quel roi de France a fixé le début de l’année au 1er janvier ?|Charles IX|Louis XIV|François Ier|Henri IV|Par l’édit de Roussillon, en 1564.
+3|Quel pape a donné son nom à notre calendrier ?|Grégoire XIII|Jules II|Pie V|Urbain VIII
+3|Combien de fois les cloches des temples japonais sonnent-elles au Nouvel An ?|108|12|31|365|Une fois pour chaque tentation humaine selon le bouddhisme.
+3|Quel métal donne la couleur rouge aux feux d’artifice ?|Le strontium|Le cuivre|Le baryum|Le sodium
+3|Quel métal donne la couleur verte aux feux d’artifice ?|Le baryum|Le strontium|Le calcium|Le lithium
+3|Combien de bouteilles contient un nabuchodonosor de champagne ?|20|8|12|16
+3|Que faisait-on à l’origine avec un cotillon ?|On le dansait|On le mangeait|On le brûlait|On le lançait|C’était une danse de fin de bal.
+3|En Italie, que sont les « confetti » ?|Des dragées|Des papiers colorés|Des pétards|Des masques|Les petits papiers s’y appellent « coriandoli ».
+3|Quel pays a sauté le 30 décembre 2011 en changeant de fuseau horaire ?|Les Samoa|Les Fidji|Le Japon|Les Philippines
+3|Quel archipel entre le premier dans la nouvelle année ?|Les Kiribati|Hawaï|Les Açores|Les Galápagos
+3|Que cassent les Danois devant la porte de leurs amis au Nouvel An ?|De la vaisselle|Des œufs|Des miroirs|Des noix|Plus il y a de débris, plus on a d’amis.
+3|Quel sketch en noir et blanc les Allemands regardent-ils chaque 31 décembre ?|Dinner for One|Mr. Bean|Le Muppet Show|Laurel et Hardy
+3|Quelle marche termine chaque année le concert de Vienne ?|La Marche de Radetzky|La Marche turque|La Marche nuptiale|La Marche hongroise
+3|Quel président français a lancé la tradition des vœux télévisés du 31 décembre ?|Charles de Gaulle|Georges Pompidou|René Coty|Vincent Auriol
+3|Quand fête-t-on Norouz, le Nouvel An persan ?|À l’équinoxe de printemps|Au solstice d’hiver|À la première lune d’été|Le 1er novembre

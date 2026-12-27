@@ -12,31 +12,39 @@ const ASCENSION = require('./epreuves/ascension');
 const AVATARS = ['lutin', 'renne', 'bonhomme', 'pingouin', 'ours', 'biscuit', 'soldat', 'renard'];
 const HUIT = require('./cartes/huit');
 const DOUZE = require('./cartes/douze');
+const ENQUETE = require('./enquete/partie');
 const MUSIQUE = require('./contenu/musique');
 const { enLigne } = require('./extraits');
 // Modes de jeu proposés au salon. nb : quantité selon la durée choisie.
 const MODES = {
+  enquete: { nom: 'Meurtre à minuit', accroche: 'Une affaire, deux coupables qui s’ignorent, 2 à 4 joueurs et l’IA', icone: 'enquete', temps: ['5 tours', '7 tours', '9 tours'], nb: { courte: 5, normale: 7, grande: 9 }, regle: 'Trouvez qui a frappé, avec quelle arme et dans quelle pièce. Déplacez-vous, interrogez la table, fouillez, puis accusez. Mais attention : un coupable se cache peut-être sur votre propre téléphone.' },
   soiree: { nom: 'La grande soirée', accroche: 'Toutes les épreuves, l’étoile et la finale', icone: 'finale', temps: ['20 min', '35 min', '50 min'] },
   plateau: { nom: 'Le grand plateau', accroche: 'Rafales, buzzers et indices, façon jeux télé', icone: 'rafale', temps: ['5 épreuves', '8 épreuves', '11 épreuves'], nb: { courte: 5, normale: 8, grande: 11 }, regle: 'Un vrai plateau de jeux télévisés : questions en rafale, buzzers, indices, estimations et glace qui craque. L’ordre et les thèmes changent à chaque partie.' },
   ascension: { nom: 'L’ascension du sapin', accroche: 'Des questions de plus en plus dures', icone: 'ascension', temps: ['9 questions', '12 questions', '14 questions'], nb: { courte: 9, normale: 12, grande: 14 }, regle: 'Chaque bonne réponse te fait grimper d’une branche, et les questions sont de plus en plus dures. Une erreur te fait tomber jusqu’à la dernière cabane. Ton grappin te sauve une seule fois.' },
   defendu: { nom: 'Le mot défendu', accroche: 'Fais deviner sans dire les mots interdits', icone: 'defendu', humains: true, temps: ['1 tour', '2 tours', '3 tours'], nb: { courte: 1, normale: 2, grande: 3 }, regle: 'Chacun son tour fait deviner un maximum de mots en une minute, à voix haute, sans dire le mot, un mot de la même famille ou l’un des quatre mots interdits. Les autres crient leurs réponses !' },
-  atelier: { nom: 'Mimes & croquis', accroche: 'Dessine, mime et accuse tes voisins', icone: 'croquis', humains: true, temps: ['3 épreuves', '5 épreuves', '7 épreuves'], nb: { courte: 3, normale: 5, grande: 7 }, regle: 'On pose les questions et on s’amuse : dessins en direct sur la télé, mimes sans un bruit et votes au tribunal des lutins.' },
+  atelier: { nom: 'Mimes & croquis', accroche: 'Dessine, mime et accuse tes voisins', icone: 'croquis', humains: true, temps: ['3 épreuves', '5 épreuves', '7 épreuves'], nb: { courte: 3, normale: 5, grande: 7 }, regle: 'On pose les questions et on s’amuse : dessins en direct sur la télé, mimes sans un bruit et votes au tribunal du réveillon.' },
   blind: { nom: 'Blind test', accroche: 'De vraies musiques, plus de cent thèmes', icone: 'blind', temps: ['8 titres', '14 titres', '20 titres'], nb: { courte: 8, normale: 14, grande: 20 }, regle: 'Un extrait démarre : buzze dès que tu le reconnais, puis choisis la bonne réponse. Plus tu es rapide, plus ça rapporte. Une erreur coûte 75 points.' },
   geo: { nom: 'Tour du monde', accroche: 'Monuments et pays à placer sur la carte', icone: 'voyages', temps: ['6 lieux', '10 lieux', '16 lieux'], nb: { courte: 6, normale: 10, grande: 16 }, regle: 'Un monument dans la tempête ou la silhouette d’un pays : plante ton drapeau au bon endroit sur la carte. Plus c’est près et plus c’est rapide, plus ça rapporte.' },
   logos: { nom: 'Logo mystère', accroche: 'Reconnais la marque avant les autres', icone: 'logos', temps: ['8 logos', '14 logos', '20 logos'], nb: { courte: 8, normale: 14, grande: 20 }, regle: 'Un logo se dévoile petit à petit. Buzze dès que tu le reconnais. Une erreur coûte 75 points.' },
-  arcade: { nom: 'Arcade des lutins', accroche: 'Les mini-jeux d’action à la suite', icone: 'neige', temps: ['5 jeux', '8 jeux', '10 jeux'], nb: { courte: 5, normale: 8, grande: 10 }, regle: 'Que des mini-jeux d’action, les uns après les autres. Gardez vos pouces au chaud.' },
+  arcade: { nom: 'Arcade du réveillon', accroche: 'Les mini-jeux d’action à la suite', icone: 'neige', temps: ['5 jeux', '8 jeux', '10 jeux'], nb: { courte: 5, normale: 8, grande: 10 }, regle: 'Que des mini-jeux d’action, les uns après les autres. Gardez vos pouces au chaud.' },
   huit: { nom: 'Dernière carte', accroche: 'Couleurs, +2, jokers : vide ta main', icone: 'cartes', temps: ['1 manche', '2 manches', '3 manches'], nb: { courte: 1, normale: 2, grande: 3 }, regle: 'Pose une carte de la même couleur ou du même symbole. À ton avant-dernière carte, appuie sur « Dernière carte ! », sinon les autres peuvent te contrer. Le premier à vider sa main gagne.' },
   douze: { nom: 'Douze flocons', accroche: 'Le plus petit total gagne', icone: 'grille', temps: ['1 manche', '2 manches', '3 manches'], nb: { courte: 1, normale: 2, grande: 3 }, regle: 'Douze cartes cachées devant toi. Pioche ou prends la défausse, puis échange pour avoir le plus petit total. Trois cartes identiques en colonne disparaissent. Quand un joueur a tout retourné, dernier tour !' },
 };
 const THEMES_MUSIQUE = MUSIQUE.THEMES.map((t) => ({ id: t.id, nom: t.nom, famille: t.famille }));
 const DUREES = { courte: 8, normale: 14, grande: 20 };
-const MAX = 8;
+const MAX = 8, HUMAINS_ENQUETE = 4;
+// Réglages du mode enquête : l'affaire, le nombre de personnages à table, et la présence d'un complice.
+const reglerEnquete = (m, avant) => ({
+  affaire: m && (m.affaire === 'hasard' || ENQUETE.LISTE.some((a) => a.id === m.affaire)) ? m.affaire : avant.affaire,
+  table: m && Number.isInteger(m.table) && m.table >= 4 && m.table <= MAX ? m.table : avant.table,
+  alliance: m && ['oui', 'non', 'surprise'].includes(m.alliance) ? m.alliance : avant.alliance,
+});
 // Espaces insécables de la typographie française, pour qu'un « ! » ne passe jamais seul à la ligne.
 const typo = (s) => s.replace(/ ([!?:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 
 const CADEAUX = {
   double: { nom: 'Grelot d’or', texte: 'Tes points sont doublés pendant la prochaine épreuve.', cible: false },
-  vol: { nom: 'Main dans la hotte', texte: 'Vole 150 points à un adversaire.', cible: true },
+  vol: { nom: 'Main dans le sac', texte: 'Vole 150 points à un adversaire.', cible: true },
   gel: { nom: 'Souffle du blizzard', texte: 'Gèle le téléphone d’un adversaire au début de l’épreuve.', cible: true },
   bouclier: { nom: 'Boule à neige', texte: 'Te protège automatiquement du prochain mauvais coup.', cible: false, passif: true },
 };
@@ -54,8 +62,9 @@ class Jeu {
     this.teles = new Set();
     this.joueurs = [];
     this.adresses = [];
-    this.config = { mode: 'soiree', duree: 'normale', auto: true, difficulte: 'melange', musique: [], themes: RESERVE.themes().slice(0, 6).map((t) => t.id) };
+    this.config = { mode: 'soiree', duree: 'normale', auto: true, difficulte: 'melange', musique: [], enquete: { affaire: 'hasard', table: 6, alliance: 'oui' }, themes: RESERVE.themesDeSaison().slice(0, 6).map((t) => t.id) };
     this.registre.chargerPreferences(this.config, MODES, DUREES);
+    this.config.enquete = reglerEnquete(this.registre.donnees.config && this.registre.donnees.config.enquete, this.config.enquete);
     RESERVE.chargerPerso(this.registre.lirePerso());
     this.phase = 'salon';
     this.partie = 0;
@@ -139,7 +148,7 @@ class Jeu {
   }
   cadeauxDe(j) { return j.cadeaux.map((c) => ({ id: c, ...CADEAUX[c] })); }
   etatSalon() {
-    return { modes: MODES, adresses: this.adresses, config: this.config, musique: THEMES_MUSIQUE, themes: RESERVE.themes(), reserve: RESERVE.compter(), classement: this.registre.liste(), images: this.photos.places, epreuves: Object.entries(EPREUVES).map(([id, e]) => ({ id, nom: e.nom, accroche: e.accroche })) };
+    return { affaires: ENQUETE.LISTE, modes: MODES, adresses: this.adresses, config: this.config, musique: THEMES_MUSIQUE, themes: RESERVE.themes(), reserve: RESERVE.compter(), classement: this.registre.liste(), images: this.photos.places, epreuves: Object.entries(EPREUVES).map(([id, e]) => ({ id, nom: e.nom, accroche: e.accroche })) };
   }
   diffuserSalon() {
     if (this.phase !== 'salon') return;
@@ -296,6 +305,12 @@ class Jeu {
           // Seul dans le salon : trois lutins du PC viennent jouer, le temps de la partie.
           if (this.joueurs.length === 1) for (let i = 0; i < 3; i++) this.ajouterLutin().renfort = true;
           if (MODES[this.config.mode].humains && !process.env.VITESSE && !this.chef()) { this.fx('refus', { texte: 'Ce mode se joue à voix haute : il faut au moins un vrai joueur.' }); return true; }
+          if (this.config.mode === 'enquete' && !this.essai) {
+            const n = this.joueurs.filter((j) => !j.bot).length;
+            if (n > HUMAINS_ENQUETE) { this.fx('refus', { texte: 'L’enquête se joue de 2 à 4 vrais joueurs. L’ordinateur complète la table.' }); return true; }
+            if (!n && !process.env.VITESSE) { this.fx('refus', { texte: 'Connecte d’abord un téléphone.' }); return true; }
+            while (this.joueurs.length < this.config.enquete.table) this.ajouterLutin().renfort = true;
+          }
           this.lancer();
         }
         return true;
@@ -315,6 +330,7 @@ class Jeu {
           if (t.length === 6) { this.config.themes = t; this.config.auto = false; }
         }
         if (Array.isArray(m.musique)) this.config.musique = [...new Set(m.musique)].filter(MUSIQUE.existe);
+        this.config.enquete = reglerEnquete(m.enquete, this.config.enquete);
         if (typeof m.auto === 'boolean') this.config.auto = m.auto;
         if (['facile', 'melange', 'corse'].includes(m.difficulte)) this.config.difficulte = m.difficulte;
         this.registre.noterPreferences(this.config);
@@ -379,7 +395,7 @@ class Jeu {
   retourSalon() {
     this.partie++; this.annulerTout();
     this.essai = null; this.solo = false;
-    this.phase = 'salon'; this.pause = false; this.masque = false; this.doree = false; this.surEntree = null; this.cartes = null;
+    this.phase = 'salon'; this.pause = false; this.masque = false; this.doree = false; this.surEntree = null; this.cartes = null; this.enquete = null;
     this.joueurs = this.joueurs.filter((j) => j.connecte && !j.renfort);
     this.joueurs.forEach((j) => this.remettreAZero(j));
     this.versTele({ t: 'pause', pause: false });
@@ -391,8 +407,8 @@ class Jeu {
     if (this.config.mode !== 'soiree') return this.deroulerMode(this.config.mode);
     const nb = DUREES[this.config.duree];
     const tous = RESERVE.themes();
-    this.themes = this.config.auto ? melanger(tous).slice(0, 6) : tous.filter((t) => this.config.themes.includes(t.id));
-    if (this.themes.length < 6) this.themes = [...this.themes, ...melanger(tous.filter((t) => !this.themes.includes(t)))].slice(0, 6);
+    this.themes = this.config.auto ? melanger(RESERVE.themesDeSaison()).slice(0, 6) : tous.filter((t) => this.config.themes.includes(t.id));
+    if (this.themes.length < 6) this.themes = [...this.themes, ...melanger(RESERVE.themesDeSaison().filter((t) => !this.themes.includes(t)))].slice(0, 6);
     this.pioches = { savoir: [], decouverte: [], arcade: [] };
     this.themesJoues = [];
     const ordre = melanger(this.joueurs);
@@ -429,7 +445,7 @@ class Jeu {
 
   // Une seule épreuve choisie dans la liste, puis retour au salon. Rien ne compte au classement général.
   async deroulerEssai(type) {
-    const ep = EPREUVES[type], t = auHasard(RESERVE.themes()), choix = { type, theme: ep.theme === '*' ? t.id : 'joker' };
+    const ep = EPREUVES[type], t = auHasard(RESERVE.themesDeSaison()), choix = { type, theme: ep.theme === '*' ? t.id : 'joker' };
     this.themes = [t]; this.heure = null; this.diffuserJoueurs();
     this.attente(ep.nom, ep.consigne, true);
     this.tele('annonce', { type, nom: ep.nom, regle: ep.regle, theme: null, themeInfo: ep.theme === '*' ? t : undefined, famille: ep.famille }, 8500);
@@ -447,6 +463,7 @@ class Jeu {
     this.attente(M.nom, 'Écoute les règles sur la télé', true);
     this.tele('annonce', { mode, type: M.icone, nom: M.nom, regle: M.regle, theme: null, famille: mode === 'arcade' ? 'arcade' : 'decouverte' }, 13000);
     await this.attendre(13000, { passable: true });
+    if (mode === 'enquete') await ENQUETE.jouer(this, { nb });
     if (mode === 'geo') await EPREUVES.traineau.tour(this, nb);
     if (mode === 'logos') await EPREUVES.logos.jouer(this, { nb });
     if (mode === 'huit') for (let n = 0; n < nb; n++) await HUIT.manche(this, n + 1, nb);
@@ -456,7 +473,7 @@ class Jeu {
     if (mode === 'defendu') for (let n = 0; n < nb; n++) await EPREUVES.defendu.jouer(this, { nb: 0 });
     if (['arcade', 'plateau', 'atelier'].includes(mode)) {
       const types = mode === 'arcade' ? this.jouables('arcade').filter((t) => !EPREUVES[t].humains) : mode === 'atelier' ? ['croquis', 'mime', 'tribunal'] : ['rafale', 'buzzer', 'quisuisje', 'intrus', 'estimation', 'eclair', 'logos'];
-      if (mode !== 'arcade') this.themes = this.config.auto ? melanger(RESERVE.themes()).slice(0, 6) : RESERVE.themes().filter((t) => this.config.themes.includes(t.id));
+      if (mode !== 'arcade') this.themes = this.config.auto ? melanger(RESERVE.themesDeSaison()).slice(0, 6) : RESERVE.themes().filter((t) => this.config.themes.includes(t.id));
       const suite = [];
       while (suite.length < nb) { const l = melanger(types); if (l[0] === suite.at(-1)) l.push(l.shift()); suite.push(...l); }
       const themes = melanger(this.themes);
@@ -612,12 +629,14 @@ class Jeu {
       const c = js.filter((j) => !deja.has(j.id) && val(j) != null && (inverse || val(j) > 0)).sort((a, b) => (inverse ? val(a) - val(b) : val(b) - val(a)))[0];
       if (c) { deja.add(c.id); r.push({ j: c.id, titre, detail: detail(c.stats) }); }
     };
-    donner('Doigt le plus rapide du Pôle', (s) => `${s.buzz} buzz gagnants`, (j) => j.stats.buzz);
+    donner('Fin limier de la soirée', (s) => `${s.demasques} coupable${s.demasques > 1 ? 's' : ''} démasqué${s.demasques > 1 ? 's' : ''}`, (j) => j.stats.demasques);
+    donner('Fantôme de minuit', () => 'jamais démasqué', (j) => j.stats.cavale);
+    donner('Doigt le plus rapide de la soirée', (s) => `${s.buzz} buzz gagnants`, (j) => j.stats.buzz);
     donner('Boussole vivante', (s) => `à ${Math.round(s.km).toLocaleString('fr-FR')} km au plus près`, (j) => j.stats.km, true);
     donner('Menteur de compétition', (s) => `${s.dupes} victime${s.dupes > 1 ? 's' : ''} du bluff`, (j) => j.stats.dupes);
     donner('Tireur d’élite des neiges', (s) => `${s.touches} boule${s.touches > 1 ? 's' : ''} au but`, (j) => j.stats.touches);
     donner('Encyclopédie à moufles', (s) => `${s.bonnes} bonnes réponses`, (j) => j.stats.bonnes);
-    donner('Pickpocket de la hotte', (s) => `${s.vols} vol${s.vols > 1 ? 's' : ''} assumé${s.vols > 1 ? 's' : ''}`, (j) => j.stats.vols);
+    donner('Pickpocket du réveillon', (s) => `${s.vols} vol${s.vols > 1 ? 's' : ''} assumé${s.vols > 1 ? 's' : ''}`, (j) => j.stats.vols);
     donner('Réflexes de lynx', (s) => `réponse juste en ${(s.meilleurTemps / 1000).toFixed(1).replace('.', ',')} s`, (j) => j.stats.meilleurTemps, true);
     return r.slice(0, 6);
   }

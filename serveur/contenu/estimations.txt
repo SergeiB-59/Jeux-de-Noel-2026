@@ -177,3 +177,13 @@ celebrites|En quelle année est morte Édith Piaf ?|1963||Un jour avant son ami 
 celebrites|En quelle année est né Léonard de Vinci ?|1452||Près de Vinci, en Toscane.
 celebrites|En quelle année est né Kylian Mbappé ?|1998||En décembre, l’année du premier titre mondial des Bleus.
 celebrites|Combien de jours Thomas Pesquet est-il resté dans l’espace lors de sa première mission, environ ?|196|jours|De novembre 2016 à juin 2017.
+nouvelan|Combien de minutes y a-t-il dans une année de 365 jours ?|525600|minutes|365 × 24 × 60.
+nouvelan|Combien d’heures y a-t-il dans une année de 365 jours ?|8760|heures|365 × 24.
+nouvelan|En quelle année la boule de Times Square est-elle descendue pour la première fois ?|1907||Elle était en fer et en bois, avec cent ampoules.
+nouvelan|Combien de fois les cloches des temples japonais sonnent-elles au Nouvel An ?|108|coups|
+nouvelan|En quelle année le calendrier grégorien a-t-il été adopté ?|1582||Dix jours ont disparu d’un coup.
+nouvelan|En quelle année la France a-t-elle fixé le Nouvel An au 1er janvier par un édit royal ?|1564||L’édit de Roussillon, signé par Charles IX.
+nouvelan|Quelle est la pression dans une bouteille de champagne ?|6|bars|Environ trois fois celle d’un pneu de voiture.
+nouvelan|Combien de litres contient un nabuchodonosor de champagne ?|15|litres|L’équivalent de vingt bouteilles.
+nouvelan|En quelle année le premier concert du Nouvel An de Vienne a-t-il eu lieu ?|1939||Il se tenait alors le 31 décembre.
+nouvelan|Combien de secondes y a-t-il dans les deux dernières heures de l’année ?|7200|secondes|2 × 60 × 60.

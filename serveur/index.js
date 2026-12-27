@@ -99,7 +99,7 @@ serveur.on('listening', () => {
   maj();
   setInterval(() => { const avant = jeu.adresses.join(); maj(); if (avant !== jeu.adresses.join()) jeu.diffuserSalon(); }, 5000);
   const tele = `http://localhost:${port}/tele`;
-  console.log('\n  ★  MINUIT MOINS UNE  ★\n');
+  console.log('\n  ★  MINUIT MOINS UNE, ÉDITION NOUVEL AN  ★\n');
   console.log(`  Écran télé  : ${tele}`);
   console.log(`  Téléphones  : ${jeu.adresses[0] || '(aucun réseau détecté : connecte le PC au Wi-Fi)'}`);
   console.log('\n  Garde cette fenêtre ouverte pendant la partie. Ferme-la pour arrêter le jeu.\n');

@@ -19,7 +19,7 @@
     ws.onmessage = (e) => recevoir(JSON.parse(e.data));
   }
   function recevoir(m) {
-    if (m.t === 'photos') recevoirPhotos(m.photos);
+    if (m.t === 'photos') { recevoirPhotos(m.photos); if (courante && courante.photos) courante.photos(); }
     else if (m.t === 'joueurs') { const avant = J; J = m.liste; majBarre(avant); if (courante && courante.joueurs) courante.joueurs(); }
     else if (m.t === 'scene') changer(m.nom, m.data, m.temps);
     else if (m.t === 'maj') { Object.assign(data, m.patch); temps(m.temps); if (courante && courante.maj) courante.maj(m.patch, data); if (m.patch.repondus) marquer(m.patch.repondus); }
@@ -28,8 +28,8 @@
     else if (m.t === 'pause') { $('#pause').hidden = !m.pause; Son.pause(m.pause); enPause = m.pause; plateau.classList.toggle('en-pause', m.pause); }
   }
   // Scènes où le bandeau des joueurs reste masqué
-  const SANS_BARRE = new Set(['salon', 'rafale', 'ascension', 'tribunal', 'intro', 'bilan', 'podium', 'etoiles']);
-  const CADRE = { salon: 'salon', carrefour: 'tour', intro: 'recit', podium: 'fete', etoiles: 'ciel', bilan: 'ciel', annonce: 'ciel', ascension: 'ciel', tribunal: 'ciel' };
+  const SANS_BARRE = new Set(['salon', 'rafale', 'ascension', 'tribunal', 'intro', 'bilan', 'podium', 'etoiles', 'casting', 'prologue', 'secrets', 'enquete', 'minuit', 'verite']);
+  const CADRE = { salon: 'salon', carrefour: 'tour', intro: 'recit', podium: 'fete', etoiles: 'ciel', bilan: 'ciel', annonce: 'ciel', ascension: 'ciel', tribunal: 'ciel', casting: 'ciel', secrets: 'ciel', enquete: 'ciel', minuit: 'tour', verite: 'ciel' };
   function changer(nom, d, t) {
     const memeSalon = nom === 'salon' && nomScene === 'salon';
     data = d;
@@ -59,7 +59,7 @@
     const reste = Math.max(0, fin - n), k = Math.ceil((reste / total) * 24);
     if (k === allumees) { return; }
     const s = Math.ceil(reste / 1000);
-    if (allumees !== -1 && s <= 5 && !['intro', 'annonce', 'bilan', 'etoiles', 'podium', 'soleil', 'hotte', 'salon'].includes(nomScene)) Son.joue(s <= 3 ? 'alerte' : 'tic');
+    if (allumees !== -1 && s <= 5 && !['intro', 'annonce', 'bilan', 'etoiles', 'podium', 'soleil', 'hotte', 'salon', 'verite', 'prologue', 'casting', 'minuit'].includes(nomScene)) Son.joue(s <= 3 ? 'alerte' : 'tic');
     allumees = k; amp.forEach((a, i) => a.classList.toggle('off', i >= k)); guirlande.classList.toggle('urgent', reste < 5200);
   }, 60);
 

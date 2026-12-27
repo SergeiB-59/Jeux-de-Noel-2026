@@ -2,7 +2,7 @@ const { BLUFFS } = require('../contenu/reserve');
 const { melanger } = require('./commun');
 const net = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\b(le|la|les|un|une|des|du|de|d|l)\b/g, ' ').replace(/\s+/g, ' ').trim();
 module.exports = {
-  nom: 'Paroles de lutin', famille: 'decouverte', theme: 'joker',
+  nom: 'Paroles de fêtard', famille: 'decouverte', theme: 'joker',
   accroche: 'Invente un mensonge, piège les autres',
   regle: 'Une histoire vraie, avec un trou. Invente une réponse crédible pour piéger les autres, puis retrouve la vérité au milieu des mensonges.',
   consigne: 'Mens bien.',
@@ -11,7 +11,7 @@ module.exports = {
     for (let n = 0; n < qs.length; n++) {
       const b = qs[n];
       const textes = {};
-      const entete = { titre: 'Paroles de lutin', num: n + 1, sur: qs.length, q: b.q };
+      const entete = { titre: 'Paroles de fêtard', num: n + 1, sur: qs.length, q: b.q };
       let duree = 50000;
       jeu.solution = b.faux;
       jeu.surEntree = (j, m) => {

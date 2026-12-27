@@ -31,14 +31,21 @@ window.Scenes = {};
         <div class="opt"><h3>Durée</h3><div class="choix">${[['courte', 'Courte'], ['normale', 'Normale'], ['grande', 'Grande veillée']].map(([k, n], i) => `<button data-duree="${k}" class="${C.duree === k ? 'on' : ''}">${n}<small>${M.temps[i]}</small></button>`).join('')}</div></div>
         <div class="opt" ${quiz ? '' : 'hidden'}><h3>Difficulté</h3><div class="choix">${[['facile', 'Facile'], ['melange', 'Mélangée'], ['corse', 'Corsée']].map(([k, n]) => `<button data-diff="${k}" class="${C.difficulte === k ? 'on' : ''}">${n}</button>`).join('')}</div></div>
         <div class="opt" ${avecThemes ? '' : 'hidden'}><h3>Thèmes</h3><div class="outils-s"><button data-auto class="${C.auto ? 'on' : ''}">Au hasard à chaque partie</button><button data-choisir class="${C.auto ? '' : 'on'}">Je choisis</button></div>${C.auto ? '' : `<div class="resume-themes" style="margin-top:10px"><div class="pictos">${choisisT.map((t) => `<span style="--t:${t.couleur}" title="${esc(t.nom)}">${icone(t.id)}</span>`).join('')}</div></div>`}</div>
+        ${C.mode === 'enquete' ? `<div class="opt"><h3>Affaire</h3><div class="outils-s"><button data-hasard class="${C.enquete.affaire === 'hasard' ? 'on' : ''}">Au hasard</button><button data-affaires class="une-ligne ${C.enquete.affaire === 'hasard' ? '' : 'on'}">${C.enquete.affaire === 'hasard' ? `Choisir parmi ${d.affaires.length}` : esc(d.affaires.find((a) => a.id === C.enquete.affaire).titre)}</button></div></div><div class="opt"><h3>Personnages à table</h3><div class="choix">${[4, 5, 6, 7, 8].map((n) => `<button data-table="${n}" class="${C.enquete.table === n ? 'on' : ''}">${n}</button>`).join('')}</div></div><div class="opt"><h3>Coupables</h3><div class="choix">${[['non', 'Un seul'], ['oui', 'Alliance secrète'], ['surprise', 'Surprise']].map(([k, n]) => `<button data-alliance="${k}" class="${(C.enquete.table < 5 ? 'non' : C.enquete.alliance) === k ? 'on' : ''}" ${C.enquete.table < 5 && k !== 'non' ? 'disabled title="À partir de 5 personnages"' : ''}>${n}</button>`).join('')}</div></div>` : ''}
         ${C.mode === 'blind' ? `<div class="opt"><h3>Musiques</h3><div class="outils-s"><button data-tout class="${C.musique.length ? '' : 'on'}">Tout mélangé</button><button data-musique class="${C.musique.length ? 'on' : ''}">${C.musique.length > 1 ? `${C.musique.length} thèmes choisis` : C.musique.length ? esc(d.musique.find((t) => t.id === C.musique[0]).nom) : `Choisir parmi ${d.musique.length} thèmes`}</button></div></div>` : ''}
-        <div class="opt outils-s"><button data-essai>Essayer une épreuve</button><button data-images>Mes images</button><a href="/editeur" target="_blank">Mes questions</a><button data-general>Classement</button></div>`;
+        <div class="opt outils-s"><button data-essai ${C.mode === 'enquete' ? 'hidden' : ''}>Essayer une épreuve</button><button data-images>Mes images</button><a href="/editeur" target="_blank" ${C.mode === 'enquete' ? 'hidden' : ''}>Mes questions</a><button data-general>Classement</button></div>`;
       $('[data-essai]', el).onclick = () => { const v = volet(`<h2>Essayer une épreuve</h2><p class="aide">Une seule épreuve, puis retour ici. Rien ne compte au classement général.</p><div class="grille-t">${d.epreuves.map((e) => `<button data-ep="${e.id}" style="--t:#f4b63f">${icone(e.id)}${esc(e.nom)}</button>`).join('')}</div>`); $$('[data-ep]', v).forEach((b) => { b.onclick = () => { v.remove(); envoyer({ a: 'essai', type: b.dataset.ep }); }; }); };
       $('[data-images]', el).onclick = () => voletImages(d);
       if ($('.volet.images', el)) voletImages(d);
       $$('[data-mode]', el).forEach((b) => { b.onclick = () => envoyer({ a: 'config', mode: b.dataset.mode }); });
       $$('[data-duree]', el).forEach((b) => { b.onclick = () => envoyer({ a: 'config', duree: b.dataset.duree }); });
       $$('[data-diff]', el).forEach((b) => { b.onclick = () => envoyer({ a: 'config', difficulte: b.dataset.diff }); });
+      if (C.mode === 'enquete') {
+        $('[data-hasard]', el).onclick = () => envoyer({ a: 'config', enquete: { affaire: 'hasard' } });
+        $('[data-affaires]', el).onclick = () => { const v = volet(`<h2>Les affaires</h2><div class="affiches">${d.affaires.map((a) => `<button data-aff="${a.id}" class="${C.enquete.affaire === a.id ? 'on' : ''}">${plan(a)}<b>${esc(a.titre)}</b><span>${esc(a.lieu)}</span></button>`).join('')}</div>`); $$('[data-aff]', v).forEach((b) => { b.onclick = () => { v.remove(); envoyer({ a: 'config', enquete: { affaire: b.dataset.aff } }); }; }); };
+      }
+      $$('[data-table]', el).forEach((b) => { b.onclick = () => envoyer({ a: 'config', enquete: { table: +b.dataset.table } }); });
+      $$('[data-alliance]', el).forEach((b) => { b.onclick = () => envoyer({ a: 'config', enquete: { alliance: b.dataset.alliance } }); });
       $('[data-auto]', el).onclick = () => envoyer({ a: 'config', auto: true });
       if (C.mode === 'blind') { $('[data-tout]', el).onclick = () => envoyer({ a: 'config', musique: [] }); $('[data-musique]', el).onclick = () => voletMusique(d); }
       $('[data-choisir]', el).onclick = () => voletThemes(d);
@@ -69,9 +76,9 @@ window.Scenes = {};
     };
     const joueurs = () => {
       const n = J.length;
-      $('.invites', el).innerHTML = J.map((j) => `<div class="invite" style="--c:${couleurDe(j.avatar)}">${avatar(j.avatar)}<b>${esc(j.nom)}</b><small>${j.bot ? 'ordinateur' : j.chef ? 'meneur' : j.enfant ? 'petit lutin' : '&nbsp;'}</small><button data-a="retirer" data-id="${j.id}" title="Retirer" aria-label="Retirer ${esc(j.nom)}">×</button></div>`).join('')
-        + (n < 8 ? `<button class="invite vide" data-a="lutin"><i>+</i><b>Ajouter un lutin</b><small>joué par le PC</small></button>` : '')
-        + `<div class="depart"><button class="gros" data-a="lancer" ${n ? '' : 'disabled'}>${n === 1 ? 'Jouer seul' : 'Lancer la partie'}</button><small>${!n ? 'Connecte un premier téléphone' : n === 1 ? 'avec trois lutins du PC' : `${n} joueurs, c’est parti ?`}</small></div>`;
+      $('.invites', el).innerHTML = J.map((j) => `<div class="invite" style="--c:${couleurDe(j.avatar)}">${avatar(j.avatar)}<b>${esc(j.nom)}</b><small>${j.bot ? 'ordinateur' : j.chef ? 'meneur' : j.enfant ? 'joueur junior' : '&nbsp;'}</small><button data-a="retirer" data-id="${j.id}" title="Retirer" aria-label="Retirer ${esc(j.nom)}">×</button></div>`).join('')
+        + (n < 8 ? `<button class="invite vide" data-a="lutin"><i>+</i><b>Ajouter un joueur</b><small>joué par le PC</small></button>` : '')
+        + `<div class="depart"><button class="gros" data-a="lancer" ${n ? '' : 'disabled'}>${n === 1 ? 'Jouer seul' : 'Lancer la partie'}</button><small>${!n ? 'Connecte un premier téléphone' : n === 1 ? 'avec trois joueurs du PC' : `${n} joueurs, c’est parti ?`}</small></div>`;
     };
     rendre(d); joueurs();
     return { maj: (_, x) => rendre(x), joueurs };
@@ -81,9 +88,9 @@ window.Scenes = {};
   Scenes.intro = (el, d) => {
     definirThemes(d.themes); Son.ambiance('choix');
     const l = [];
-    el.innerHTML = `<div class="recit"><p class="p1">Le 24 décembre, 20 heures.</p><p class="p2">L’étoile du grand sapin s’est brisée en six éclats.</p><p class="p3">Rassemblez-les avant minuit.</p></div><div class="grande-etoile">${etoile(d.themes, d.themes.map((t) => t.id))}</div>
+    el.innerHTML = `<div class="recit"><p class="p1">Le 31 décembre, 20 heures.</p><p class="p2">L’étoile de l’horloge s’est brisée en six éclats.</p><p class="p3">Rassemblez-les avant minuit.</p></div><div class="grande-etoile">${etoile(d.themes, d.themes.map((t) => t.id))}</div>
       <ul class="legende">${d.themes.map((t) => `<li style="--t:${t.couleur}">${icone(t.id)}${esc(t.nom)}</li>`).join('')}</ul><p class="regle">Le meilleur de chaque manche gagne un éclat. ${d.manches} manches, puis la finale.</p>`;
-    plusTard(l, 600, () => Son.dire('Le 24 décembre, 20 heures. L’étoile du grand sapin s’est brisée en six éclats. Rassemblez-les avant minuit !'));
+    plusTard(l, 600, () => Son.dire('Le 31 décembre, 20 heures. L’étoile de l’horloge s’est brisée en six éclats. Rassemblez-les avant minuit !'));
     plusTard(l, 4300, () => { el.classList.add('brise'); Son.joue('grille'); });
     return { fin: () => l.forEach(clearTimeout) };
   };
@@ -262,7 +269,7 @@ window.Scenes = {};
       if (d.phase === 'vote') { pa.textContent = 'Où est la vérité ? Votez !'; p.innerHTML = d.props.map((t, i) => `<div class="prop-b" style="animation-delay:${i * 0.12}s"><span>${esc(t)}</span></div>`).join(''); p.dataset.n = d.props.length; Son.dire('Où est la vérité ? ' + d.props.join('. ')); }
       if (d.phase === 'revele') {
         pa.textContent = ''; p.dataset.n = d.revele.length;
-        p.innerHTML = d.revele.map((r, i) => `<div class="prop-b" data-i="${i}"><span>${esc(r.texte)}</span><div class="votants">${r.votes.map((v) => pastille(v)).join('')}</div><em>${r.vrai ? 'La vérité !' : r.auteurs.length ? 'Mensonge de ' + r.auteurs.map((a) => esc(joueur(a).nom)).join(' et ') : 'Mensonge du village'}</em></div>`).join('');
+        p.innerHTML = d.revele.map((r, i) => `<div class="prop-b" data-i="${i}"><span>${esc(r.texte)}</span><div class="votants">${r.votes.map((v) => pastille(v)).join('')}</div><em>${r.vrai ? 'La vérité !' : r.auteurs.length ? 'Mensonge de ' + r.auteurs.map((a) => esc(joueur(a).nom)).join(' et ') : 'Mensonge de l’ordinateur'}</em></div>`).join('');
         let t = 1200;
         d.revele.forEach((r, i) => { if (!r.vrai && r.votes.length) { plusTard(l, t, () => { $(`[data-i="${i}"]`, p).classList.add('faux'); Son.joue('mauvais'); }); t += 2200; } });
         plusTard(l, t, () => { d.revele.forEach((r, i) => $(`[data-i="${i}"]`, p).classList.add(r.vrai ? 'vrai' : 'faux')); Son.joue('cymbale'); pa.textContent = d.info; pa.classList.add('info'); Son.dire(d.revele.find((r) => r.vrai).texte + '. ' + d.info); });
@@ -304,17 +311,18 @@ window.Scenes = {};
     const ordre = [6, 4, 2, 0, 1, 3, 5, 7].filter((r) => r < N);
     el.innerHTML = `<h1 class="t-podium">Minuit !</h1><div class="podium">${ordre.map((r) => { const x = d.lignes[r], j = joueur(x.id); return `<div class="marche r${r}" data-r="${r}" style="--c:${couleurDe(j.avatar)}"><div class="tete">${avatar(j.avatar)}</div><b>${esc(j.nom)}</b><span>${nb(x.score)}</span><div class="bloc" style="height:${h(r)}px">${r + 1}</div></div>`; }).join('')}</div>`;
     const montrer = (r) => $(`[data-r="${r}"]`, el).classList.add('vu');
-    const gagnant = () => { const j = joueur(d.lignes[0].id); $('.t-podium', el).textContent = `${j.nom} sauve Noël !`; el.classList.add('fete'); Son.joue('cymbale'); Son.ambiance('fete'); Son.dire(`Et le grand gagnant est ${j.nom} ! Joyeux Noël !`); confettis(el); };
+    const gagnant = () => { const j = joueur(d.lignes[0].id); $('.t-podium', el).textContent = `${j.nom} sauve l’année !`; el.classList.add('fete'); Son.joue('cymbale'); Son.ambiance('fete'); Son.dire(`Et le grand gagnant est ${j.nom} ! Bonne année !`); confettis(el); };
     if (d.etape === 'devoile') {
       for (let r = N - 1; r >= 0; r--) plusTard(l, 3200 + (N - 1 - r) * 2200, () => { if (r === 0) { gagnant(); } else Son.joue('tambour'); montrer(r); });
     } else { d.lignes.forEach((_, r) => montrer(r)); gagnant(); }
     const phase = () => {
       if (d.etape === 'recompenses' && !$('.recomp', el) && d.recompenses.length) { const s = document.createElement('div'); s.className = 'recomp'; s.innerHTML = d.recompenses.map((r, i) => `<div style="animation-delay:${i * 0.5}s">${avatar(joueur(r.j).avatar)}<p><b>${esc(r.titre)}</b>${esc(joueur(r.j).nom)}, ${esc(r.detail)}</p></div>`).join(''); el.appendChild(s); }
-      if (d.etape === 'general') { el.innerHTML = `<h1 class="t-bilan">Classement général</h1><div class="general-fin">${d.classement.length ? `<table><tr><th></th><th></th><th>Points</th><th>Victoires</th><th>Parties</th><th>Record</th></tr>${d.classement.slice(0, 8).map((c, i) => `<tr><td>${i + 1}</td><td>${avatar(c.avatar)}${esc(c.nom)}</td><td><b>${nb(c.points)}</b></td><td>${c.victoires}</td><td>${c.parties}</td><td>${nb(c.record)}</td></tr>`).join('')}</table>` : '<p>Seuls les vrais joueurs y entrent, pas les lutins du PC.</p>'}<button class="gros" data-a="passer">Retour au salon</button></div>`; }
+      if (d.etape === 'general') { el.innerHTML = `<h1 class="t-bilan">Classement général</h1><div class="general-fin">${d.classement.length ? `<table><tr><th></th><th></th><th>Points</th><th>Victoires</th><th>Parties</th><th>Record</th></tr>${d.classement.slice(0, 8).map((c, i) => `<tr><td>${i + 1}</td><td>${avatar(c.avatar)}${esc(c.nom)}</td><td><b>${nb(c.points)}</b></td><td>${c.victoires}</td><td>${c.parties}</td><td>${nb(c.record)}</td></tr>`).join('')}</table>` : '<p>Seuls les vrais joueurs y entrent, pas les joueurs du PC.</p>'}<button class="gros" data-a="passer">Retour au salon</button></div>`; }
     };
     if (d.etape !== 'devoile') phase();
     return { maj: phase, fin: () => l.forEach(clearTimeout) };
   };
+  window.confettis = confettis;
   function confettis(el) {
     const c = document.createElement('div'); c.className = 'confettis';
     c.innerHTML = Array.from({ length: 90 }, (_, i) => `<i style="left:${Math.random() * 100}%;--d:${(Math.random() * 3).toFixed(2)}s;--v:${(3 + Math.random() * 3).toFixed(2)}s;--x:${(Math.random() * 240 - 120).toFixed(0)}px;background:${['#d8402f', '#f4b63f', '#2f9a6f', '#4ba3d6', '#f6ecd8'][i % 5]}"></i>`).join(''); el.appendChild(c);

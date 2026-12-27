@@ -71,6 +71,15 @@ window.Son = (() => {
     indice: (t) => { cloche(784, t, 0.2, 0.9); cloche(1047, t + 0.1, 0.2, 0.9); },
     drapeau: (t) => { osc('triangle', 700, t, 0.12, 0.25, busFx, 250); },
     carte: (t) => { bruit(t, 0.1, 0.25, 2500, 900); },
+    de: (t) => { for (let i = 0; i < 6; i++) bruit(t + i * 0.08, 0.05, 0.3, 2200 - i * 160, 700); },
+    pas: (t) => { for (let i = 0; i < 4; i++) bruit(t + i * 0.24, 0.08, 0.28, 420, 130, 'lowpass'); },
+    tambourin: (t) => { for (let i = 0; i < 9; i++) bruit(t + i * 0.24, 0.1, 0.12, 1200 + (i % 3) * 500, 500); },
+    accuse: (t) => { [147, 175, 208].forEach((f) => osc('sawtooth', f, t, 1.8, 0.16)); osc('sine', 73, t, 2, 0.5); bruit(t, 0.4, 0.3, 500, 100, 'lowpass'); },
+    mystere: (t) => { [587, 554, 415, 392].forEach((f, i) => cloche(f, t + i * 0.24, 0.2, 1.6)); },
+    noir: (t) => { osc('sawtooth', 220, t, 1.1, 0.3, busFx, 28); bruit(t, 0.25, 0.4, 3000, 200); },
+    evenement: (t) => { osc('triangle', 196, t, 0.9, 0.25, busFx, 392); cloche(784, t + 0.7, 0.25, 1.6); },
+    compte: (t) => { cloche(196, t, 0.5, 1.2); osc('sine', 98, t, 0.4, 0.4); },
+    feu: (t) => { for (let i = 0; i < 9; i++) { const d = t + i * 0.55 + (i % 3) * 0.13; osc('sine', 300, d, 0.4, 0.07, busFx, 1500); bruit(d + 0.42, 0.9, 0.38, 1400, 120, 'lowpass'); bruit(d + 0.6, 0.7, 0.07, 6000, 3000, 'highpass'); } },
     emote: (t) => { osc('sine', 600, t, 0.12, 0.1, busFx, 900); },
   };
   const joue = (n) => { if (ctx && FX[n]) FX[n](ctx.currentTime + 0.01); };
@@ -99,6 +108,7 @@ window.Son = (() => {
     reflexion: { bpm: 100, temps: 4, acc: [['D2', 'D4', 'F4', 'A4'], ['D2', 'D4', 'G4', 'Bb4'], ['C2', 'C4', 'E4', 'G4'], ['A2', 'C#4', 'E4', 'A4']], tic: true },
     action: { bpm: 152, temps: 4, acc: [['E2', 'E4', 'G4', 'B4'], ['C2', 'E4', 'G4', 'C5'], ['D2', 'D4', 'F#4', 'A4'], ['B2', 'D#4', 'F#4', 'B4']], rythme: true },
     finale: { bpm: 84, temps: 4, acc: [['D2', 'D4', 'F4', 'A4'], ['Bb2', 'D4', 'F4', 'Bb4'], ['G2', 'D4', 'G4', 'Bb4'], ['A2', 'C#4', 'E4', 'G4']], coeur: true },
+    enquete: { bpm: 88, temps: 4, acc: [['D2', 'F4', 'A4', 'C5'], ['G2', 'F4', 'Bb4', 'D5'], ['E2', 'G4', 'Bb4', 'D5'], ['A2', 'G4', 'C#5', 'E5'], ['D2', 'F4', 'A4', 'E5'], ['Bb2', 'F4', 'A4', 'D5'], ['E2', 'E4', 'Bb4', 'D5'], ['A2', 'G4', 'C#5', 'F5']], jazz: true },
     fete: { bpm: 138, temps: 4, acc: [['G2', 'B4', 'D5', 'G5'], ['C3', 'C5', 'E5', 'G5'], ['D3', 'A4', 'D5', 'F#5'], ['G2', 'B4', 'D5', 'G5']], rythme: true },
   };
   let pas = 0, prochain = 0;
@@ -114,6 +124,14 @@ window.Son = (() => {
   }
   function note(a, k, t) {
     const parM = a.temps * 2, m = Math.floor(k / parM) % a.acc.length, c = k % parM, [b, ...h] = a.acc[m];
+    if (a.jazz) { // contrebasse qui marche, balais et vibraphone : une ambiance de film noir
+      const marche = [1, 1.2, 1.5, 1.335][(c / 2) % 4];
+      if (c % 2 === 0) { osc('triangle', freq(b) * marche, t, 0.5, 0.34, busMusique, null, 0.012); bruit(t, 0.11, c % 4 ? 0.07 : 0.035, 5200, 3800, 'highpass', busMusique); }
+      if (c % 4 === 3) bruit(t + 0.07, 0.05, 0.04, 6000, 5000, 'highpass', busMusique);
+      if (c === 1 || (c === 6 && m % 2)) h.forEach((n) => cloche(freq(n), t, 0.045, 1.5, busMusique));
+      if (m % 4 === 3 && c === 4) cloche(freq(h[2]) * 2, t, 0.05, 1.8, busMusique);
+      return;
+    }
     if (c === 0) { osc('triangle', freq(b), t, a.temps * 0.5, 0.2, busMusique, null, 0.02); h.forEach((n) => osc('sine', freq(n) / 2, t, (60 / a.bpm) * a.temps, 0.05, busMusique, null, 0.25)); }
     if (a.tic) { if (c % 2 === 0) osc('square', c % 4 ? 1100 : 1500, t, 0.025, 0.035, busMusique); if (c % 4 === 2) cloche(freq(h[(m + c) % 3]) * 2, t, 0.05, 0.9, busMusique); } else if (a.coeur) {
       if (c === 0 || c === 1) osc('sine', 62, t, 0.28, 0.55, busMusique, 38);

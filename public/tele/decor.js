@@ -20,11 +20,10 @@ window.Decor = (() => {
     <linearGradient id="gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1830"/><stop offset=".55" stop-color="#17325a"/><stop offset="1" stop-color="#35618f"/></linearGradient></defs>
     <path fill="url(#gc)" d="M0 0h1920v1080H0z"/><g fill="#fdf3d6">${etoiles}</g>
     <g id="lune"><circle cx="1180" cy="190" r="86" fill="#f8ecca"/><circle cx="1148" cy="172" r="15" fill="#e6d6ac"/><circle cx="1206" cy="222" r="21" fill="#e6d6ac"/><circle cx="1210" cy="156" r="9" fill="#e6d6ac"/></g>
-    <g id="traineau-ciel" fill="#0b1830"><path d="M0 22h34l8 14h40l6-26c12 6 10 40-14 42H14C4 52-2 36 0 22zM46 34V6h26v28z"/><path d="M-20 34q-24-14-50-10" stroke="#0b1830" stroke-width="2" fill="none"/><path d="M-120 20l12-8h26l8-14 3 8 8 4-9 6-4 12-4 16h-4l-2-14h-20l-8 14h-4l4-16z"/><path d="M-180 14l12-8h26l8-14 3 8 8 4-9 6-4 12-4 16h-4l-2-14h-20l-8 14h-4l4-16z"/></g>
   </svg>
-  <svg class="plan" id="plan3" viewBox="0 0 1920 1080"><path d="M0 760Q240 610 520 700T1040 640T1560 690T1920 620V1080H0z" fill="#2a5080"/>${[60, 180, 420, 610, 760, 1330, 1500, 1690, 1850].map((x, i) => sapin(x, 735 - (i % 3) * 20, 0.55 + (i % 2) * 0.15, '#234a6e')).join('')}</svg>
+  <svg class="plan" id="plan3" viewBox="0 0 1920 1080"><path d="M0 760Q240 610 520 700T1040 640T1560 690T1920 620H2500V1080H-500z" fill="#2a5080"/>${[60, 180, 420, 610, 760, 1330, 1500, 1690, 1850].map((x, i) => sapin(x, 735 - (i % 3) * 20, 0.55 + (i % 2) * 0.15, '#234a6e')).join('')}</svg>
   <svg class="plan" id="plan2" viewBox="0 0 1920 1080">
-    <path d="M0 850Q300 770 640 820T1240 800T1920 820V1080H0z" fill="#c5d6e4"/>
+    <path d="M-700 850H0Q300 770 640 820T1240 800T1920 820H2700V1080H-700z" fill="#c5d6e4"/>
     ${maison(110, 850, 130, 130, '#b5533c', '#5a2f2a')}${maison(270, 846, 100, 180, '#c98a4b', '#6d3b28')}${maison(400, 842, 150, 115, '#8a5a78', '#432c46')}${maison(590, 838, 105, 165, '#3f7d86', '#22464f')}
     ${maison(1210, 838, 110, 160, '#c26a48', '#5a2f2a')}${maison(1350, 838, 150, 120, '#4c7a5e', '#254536')}${maison(1530, 842, 104, 190, '#d29a56', '#6d3b28')}${maison(1670, 846, 140, 130, '#a24a4a', '#4d2529')}
     <g id="tour"><path d="M868 850V430h184v420z" fill="#d6a868"/><path d="M968 850V430h84v420z" fill="#b98647"/><path d="M850 430h220v26H850zM850 640h220v18H850z" fill="#8d5f35"/>
@@ -32,14 +31,14 @@ window.Decor = (() => {
       <path d="M932 850v-96a28 28 0 0 1 56 0v96z" fill="#4a2f22"/><path class="fen" d="M902 690h26v36h-26zM992 690h26v36h-26z" fill="#ffd46b"/>
       <g transform="translate(960 546)"><circle r="86" fill="#8d5f35"/><circle r="76" fill="#fbf3df"/><g fill="#23304a" transform="scale(.9)">${chiffres}</g>
         <g id="aig-h"><path d="M-5 8L-3-40 0-48l3 8 2 48z" fill="#23304a"/></g><g id="aig-m"><path d="M-4 12L-2-60 0-68l2 8 2 72z" fill="#d8402f"/></g><circle r="7" fill="#23304a"/></g></g>
-    ${sapin(740, 852, 0.95)}${sapin(1130, 850, 1.05)}
+    ${sapin(2010, 850, 1.1)}${maison(2120, 846, 120, 150, '#3f7d86', '#22464f')}${sapin(2330, 850, 0.95)}${sapin(740, 852, 0.95)}${sapin(1130, 850, 1.05)}
   </svg>
-  <svg class="plan" id="plan1" viewBox="0 0 1920 1080"><path d="M0 960Q260 880 620 930T1300 920T1920 900V1080H0z" fill="#eaf1f6"/>${sapin(40, 1000, 1.7)}${sapin(1850, 990, 1.9)}${sapin(210, 1010, 1.05)}${sapin(1690, 1000, 1.1)}<path d="M0 1030Q500 970 1000 1010T1920 1000V1080H0z" fill="#fff"/></svg>`;
+  <svg class="plan" id="plan1" viewBox="0 0 1920 1080"><path d="M0 960Q260 880 620 930T1300 920T1920 900H2500V1080H-500z" fill="#eaf1f6"/>${sapin(40, 1000, 1.7)}${sapin(1850, 990, 1.9)}${sapin(210, 1010, 1.05)}${sapin(1690, 1000, 1.1)}<path d="M0 1030Q500 970 1000 1010T1920 1000V1080H0z" fill="#fff"/></svg>`;
   let flocons = [], c, x, voulu = 1;
   function monter(hote) {
     hote.innerHTML = svg;
     c = document.createElement('canvas'); c.width = 960; c.height = 540; c.id = 'neige'; hote.appendChild(c); x = c.getContext('2d');
-    for (let i = 0; i < 150; i++) flocons.push({ x: Math.random() * 960, y: Math.random() * 540, r: 0.6 + Math.random() * 2, v: 0.3 + Math.random() * 0.9, o: Math.random() * 6 });
+    for (let i = 0; i < 90; i++) flocons.push({ x: Math.random() * 960, y: Math.random() * 540, r: 0.6 + Math.random() * 2, v: 0.3 + Math.random() * 0.9, o: Math.random() * 6 });
     requestAnimationFrame(dessiner);
   }
   let avant = 0;
@@ -53,10 +52,26 @@ window.Decor = (() => {
       x.moveTo(f.x + f.r, f.y); x.arc(f.x, f.y, f.r, 0, 6.3);
     }
     x.fill();
+    feux(t, dt);
   }
+  // Feux d'artifice : quelques-uns au loin sur les écrans de ciel, un bouquet à minuit.
+  const TIRS = ['#ffd873', '#ff7a66', '#7fd8c0', '#8fb8ff', '#ff9ccf'];
+  let etincelles = [], prochain = 0, enFete = false;
+  function feux(t, dt) {
+    const cadre = document.getElementById('decor').dataset.cadre, ciel = enFete || cadre === 'large' || cadre === 'salon' || cadre === 'fete' || cadre === 'recit';
+    if (ciel && !calme && t > prochain) {
+      prochain = t + (enFete || cadre === 'fete' ? 340 : 2600) * (0.6 + Math.random());
+      const cx = 60 + Math.random() * 840, cy = 40 + Math.random() * (enFete ? 230 : 130), c = TIRS[Math.floor(Math.random() * 5)], n = enFete ? 58 : 34, f = enFete ? 1.25 : 0.8;
+      for (let i = 0; i < n; i++) { const a = (i / n) * 6.28, v = (1.6 + Math.random() * 0.9) * f; etincelles.push({ x: cx, y: cy, vx: Math.cos(a) * v, vy: Math.sin(a) * v, vie: 1, c: i % 5 ? c : '#fff' }); }
+    }
+    if (!etincelles.length) return;
+    for (const e of etincelles) { e.x += e.vx * dt; e.y += e.vy * dt; e.vx *= 0.975; e.vy = e.vy * 0.975 + 0.018 * dt; e.vie -= 0.012 * dt; x.globalAlpha = Math.max(0, e.vie); x.strokeStyle = e.c; x.lineWidth = 3; x.beginPath(); x.moveTo(e.x, e.y); x.lineTo(e.x - e.vx * 6, e.y - e.vy * 6); x.stroke(); }
+    x.globalAlpha = 1; etincelles = etincelles.filter((e) => e.vie > 0);
+  }
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
   function heure(min) {
     const h = document.getElementById('aig-h'), m = document.getElementById('aig-m'); if (!h) return;
     h.style.transform = `rotate(${min * 0.5}deg)`; m.style.transform = `rotate(${min * 6}deg)`;
   }
-  return { monter, heure, vent: (v) => { voulu = v; }, cadrer: (n) => { document.getElementById('decor').dataset.cadre = n; } };
+  return { monter, heure, fete: (v) => { enFete = v; }, vent: (v) => { voulu = v; }, cadrer: (n) => { document.getElementById('decor').dataset.cadre = n; } };
 })();

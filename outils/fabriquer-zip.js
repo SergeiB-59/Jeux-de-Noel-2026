@@ -1,6 +1,7 @@
-// Fabrique dist/Minuit-moins-une-Windows.zip : le jeu et Node.js portable, sans rien à installer.
+// Fabrique dist/Minuit-moins-une-Nouvel-An-Windows.zip : le jeu et Node.js portable, sans rien à installer.
 const fs = require('fs'), path = require('path'), crypto = require('crypto'), { execFileSync } = require('child_process');
-const VERSION = 'v22.20.0', racine = path.join(__dirname, '..'), dist = path.join(racine, 'dist'), but = path.join(dist, 'Minuit moins une');
+const DOSSIER = 'Minuit moins une - Nouvel An';
+const VERSION = 'v22.20.0', racine = path.join(__dirname, '..'), dist = path.join(racine, 'dist'), but = path.join(dist, DOSSIER);
 const curl = (url, f) => execFileSync('curl', ['-fsSL', '-o', f, url]);
 fs.rmSync(but, { recursive: true, force: true }); fs.mkdirSync(path.join(but, 'moteur'), { recursive: true });
 const exe = path.join(dist, `node-${VERSION}.exe`), base = `https://nodejs.org/dist/${VERSION}`;
@@ -13,6 +14,6 @@ for (const d of ['serveur', 'public', 'node_modules/ws']) fs.cpSync(path.join(ra
 fs.copyFileSync(path.join(racine, 'package.json'), path.join(but, 'package.json'));
 fs.writeFileSync(path.join(but, 'Lancer le jeu.bat'), fs.readFileSync(path.join(racine, 'Lancer le jeu.bat'), 'utf8').replace(/\r?\n/g, '\r\n'));
 fs.writeFileSync(path.join(but, 'LISEZ-MOI.txt'), '\ufeff' + fs.readFileSync(path.join(racine, 'README.md'), 'utf8').split('\n## Développement')[0].replace(/\r?\n/g, '\r\n'));
-const zip = path.join(dist, 'Minuit-moins-une-Windows.zip'); fs.rmSync(zip, { force: true });
-execFileSync('zip', ['-qr', zip, 'Minuit moins une'], { cwd: dist });
+const zip = path.join(dist, 'Minuit-moins-une-Nouvel-An-Windows.zip'); fs.rmSync(zip, { force: true });
+execFileSync('zip', ['-qr', zip, DOSSIER], { cwd: dist });
 console.log(zip, (fs.statSync(zip).size / 1e6).toFixed(0) + ' Mo');

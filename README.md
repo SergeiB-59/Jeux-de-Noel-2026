@@ -1,6 +1,6 @@
-# Minuit moins une
+# Minuit moins une, édition Nouvel An
 
-Le grand jeu de Noël : le PC affiche la partie sur la télé, chaque joueur joue avec son téléphone. De 2 à 8 joueurs, rien à installer sur les téléphones.
+Le grand jeu du réveillon : le PC affiche la partie sur la télé, chaque joueur joue avec son téléphone. De 2 à 8 joueurs, rien à installer sur les téléphones.
 
 ## Jouer
 
@@ -8,7 +8,7 @@ Le grand jeu de Noël : le PC affiche la partie sur la télé, chaque joueur jou
 2. Branche le PC à la télé et connecte-le au Wi-Fi de la maison.
 3. Double-clique sur **Lancer le jeu**. Une fenêtre noire s'ouvre (garde-la ouverte), puis l'écran de jeu apparaît dans le navigateur.
 4. Au premier lancement, Windows peut demander d'autoriser l'accès au réseau : coche **les deux cases** (privé et public) et clique sur **Autoriser**. Sans cela, les téléphones ne peuvent pas se connecter.
-5. Clique sur **Allumer le village**, puis chacun scanne le QR code avec son téléphone, sur le **même Wi-Fi** que le PC.
+5. Clique sur **Ouvrir la soirée**, puis chacun scanne le QR code avec son téléphone, sur le **même Wi-Fi** que le PC.
 
 Le premier téléphone connecté est le **meneur** : il peut lancer, mettre en pause et passer les explications.
 Au clavier du PC : `Entrée` lance ou passe, `Espace` met en pause, `F` passe en plein écran.
@@ -19,6 +19,7 @@ Sans fichier ZIP (Mac, Linux ou développeurs) : installe [Node.js](https://node
 
 | Mode | Principe |
 |---|---|
+| Meurtre à minuit | Une enquête : qui a frappé, avec quelle arme, dans quelle pièce ? De 2 à 4 vrais joueurs, l'ordinateur complète jusqu'à 8 |
 | La grande soirée | Toutes les épreuves, une étoile à six éclats, des cadeaux pour se venger, une finale à mises secrètes |
 | Le grand plateau | Que des épreuves façon jeu télévisé : boule de neige, qui suis-je, glace qui craque, tribunal, bluff… |
 | L'ascension du sapin | Des questions de plus en plus dures, des cabanes pour se mettre à l'abri, un seul grappin |
@@ -27,7 +28,7 @@ Sans fichier ZIP (Mac, Linux ou développeurs) : installe [Node.js](https://node
 | Blind test | De vraies musiques, dans plus de cent thèmes à choisir ou tout mélangées |
 | Tour du monde | Monuments et silhouettes de pays à placer sur la carte |
 | Logo mystère | Un logo se dévoile, le premier qui buzze répond |
-| Arcade des lutins | Les cinq mini-jeux d'action à la suite |
+| Arcade du réveillon | Les cinq mini-jeux d'action à la suite |
 | Dernière carte | On suit la couleur ou le symbole, avec +2, +4, jokers et contre |
 | Douze flocons | Douze cartes cachées, le plus petit total gagne |
 
@@ -39,9 +40,24 @@ Dans la grande soirée, le meilleur de chaque manche gagne un éclat, et les ép
 
 Le classement général, tes propres questions et la liste des questions déjà vues sont gardés dans ton dossier personnel (sous Windows : `%APPDATA%\Minuit moins une`). Ils suivent tout seuls quand tu changes de version du jeu.
 
+## Meurtre à minuit
+
+**Avant de lancer,** choisis sur la télé l'affaire (ou « Au hasard »), le nombre de personnages à table (4 à 8), la durée (5, 7 ou 9 tours) et le nombre de coupables. L'ordinateur joue les personnages restants, chacun avec un niveau tiré au sort, révélé seulement à la fin.
+
+**Ton personnage :** choisis-le sur ton téléphone, puis change son nom, sa tenue, ses cheveux, son chapeau et ses accessoires. **Mettre ma tête** colle ta photo sur ses épaules. Les images ajoutées dans **Mes images** servent de têtes aux personnages de l'ordinateur.
+
+**À ton tour,** déplace-toi, puis choisis une action :
+- **Interroger :** nomme un suspect et une arme, dans la pièce où tu es. Chaque joueur qui a une de ces cartes t'en montre une, en secret. Une carte montrée est hors de cause.
+- **Fouiller :** tu trouves une preuve ou un objet. Chaque pièce ne se fouille qu'une fois.
+- **Accuser :** il faut le coupable, l'arme et la pièce. Une erreur coûte 150 points et te prive d'accusation.
+
+**L'alliance secrète :** deux personnages sont coupables, et aucun ne sait qui est l'autre. Celui qui a frappé connaît l'arme et la pièce, son complice ne sait rien. Quand l'un tombe, l'autre reste masqué et l'enquête continue. On peut démasquer son propre allié sans le savoir. Il faut au moins 5 personnages. « Surprise » laisse planer le doute : il y a peut-être un complice, peut-être pas.
+
+**Les coupables** peuvent mentir une fois et couper le courant une fois. **Chacun** peut envoyer un mot anonyme sur la télé. À minuit, tout coupable encore caché a gagné.
+
 ## Jouer seul, ou essayer une épreuve
 
-Avec un seul téléphone connecté, le bouton devient **Jouer seul** : trois lutins du PC jouent avec toi, dans tous les modes. Pour voir une épreuve précise, clique sur **Essayer une épreuve**. Ces parties ne comptent pas au classement général. Pour effacer le classement, ouvre **Classement**, puis **Remettre à zéro**.
+Avec un seul téléphone connecté, le bouton devient **Jouer seul** : trois joueurs du PC jouent avec toi, dans tous les modes (cinq pour « Meurtre à minuit »). Pour voir une épreuve précise, clique sur **Essayer une épreuve**. Ces parties ne comptent pas au classement général. Pour effacer le classement, ouvre **Classement**, puis **Remettre à zéro**.
 
 ## Photos
 

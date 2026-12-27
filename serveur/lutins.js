@@ -1,5 +1,5 @@
 // Joueurs contrôlés par l'ordinateur : pour essayer le jeu seul, ou compléter une petite tablée.
-const NOMS_LUTINS = ['Grelot', 'Cannelle', 'Pompon', 'Verglas', 'Noisette', 'Flocon', 'Tambour'];
+const NOMS_LUTINS = ['Confetti', 'Paillette', 'Serpentin', 'Bulle', 'Cotillon', 'Pétard', 'Minuit'];
 const alea = (a, b) => a + Math.random() * (b - a);
 
 function reagir(jeu, j, nom, data) {
@@ -8,6 +8,7 @@ function reagir(jeu, j, nom, data) {
   const boucle = (ms, fn) => { const ecran = j.ecran; const tour = () => { if (j.ecran !== ecran || !jeu.surEntree) return; fn(); jeu.plusTard(ms, tour); }; jeu.plusTard(ms, tour); };
   const s = jeu.solution;
   switch (nom) {
+    case 'casting': case 'enquete': if (!j.bot) require('./enquete/partie').simuler(jeu, j, nom, data, faire); break;
     case 'huit': case 'douze': jeu.cartes && jeu.cartes.lutin(j, faire); break;
     case 'portes': faire(alea(2500, 5000), { a: 'porte', i: Math.floor(Math.random() * 3) }); break;
     case 'cadeaux':

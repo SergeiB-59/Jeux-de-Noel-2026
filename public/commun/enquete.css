@@ -1,0 +1,6 @@
+/* Cartes, médaillons et pièces de « Meurtre à minuit », pour la télé et les téléphones. --l : largeur d'une carte. */
+.figurine, .medaillon-p, .arme { display: block; overflow: visible; }
+.ce { position: relative; width: var(--l); height: calc(var(--l) * 1.42); display: inline-flex; flex-direction: column; border-radius: calc(var(--l) * .07); overflow: hidden; background: #fffaf0; color: #23304a; border: calc(var(--l) * .035) solid #fffaf0; box-shadow: 0 5px 14px rgba(8,18,34,.45); flex: none; text-align: center; }
+.ce > div { flex: 1; min-height: 0; display: grid; place-items: center; overflow: hidden; border-radius: calc(var(--l) * .05); background: color-mix(in srgb, var(--t) 38%, #fffaf0); } .ce .figurine { height: 100%; width: 100%; } .ce.suspect > div { background: var(--t); align-items: end; } .ce.suspect .figurine { height: 98%; } .ce .arme { width: 74%; height: 74%; } .ce .vignette { width: 100%; height: 100%; }
+.ce > b { height: calc(var(--l) * .32); display: grid; place-items: center; font-size: calc(var(--l) * .112); line-height: 1.08; font-weight: 800; padding: 0 3%; }
+.ce.dos { background: repeating-linear-gradient(45deg, #5b1f2a 0 9%, #70283a 9% 18%); display: inline-grid; place-items: center; } .ce.dos i { font: 850 calc(var(--l) * .6)/1 var(--titre); color: #ffe9b8; }

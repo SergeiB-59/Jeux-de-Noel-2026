@@ -17,6 +17,7 @@
   // Photos : le serveur envoie les images, l'avatar s'écrit « img-…~personnage ».
   const PHOTOS = {}; let numero = 0;
   window.recevoirPhotos = (l) => Object.assign(PHOTOS, l);
+  window.photoSource = (id) => PHOTOS[id] || null;
   const photo = (id) => { const [img, perso] = String(id).split('~'), src = PHOTOS[img]; if (!src) return TETES[perso] || null; const n = 'ph' + ++numero; return `<clipPath id="${n}"><circle cx="50" cy="50" r="46"/></clipPath><circle cx="50" cy="50" r="50" fill="${COULEURS[perso] || '#fff'}"/><image href="${src}" x="4" y="4" width="92" height="92" preserveAspectRatio="xMidYMid slice" clip-path="url(#${n})"/>`; };
   window.avatar = (id, cls = '') => `<svg class="avatar ${cls}" viewBox="0 0 100 100" aria-hidden="true">${TETES[id] || photo(id) || TETES.lutin}</svg>`;
   window.couleurDe = (id) => COULEURS[id] || COULEURS[String(id).split('~')[1]] || '#fff';
@@ -24,6 +25,7 @@
   // Icônes au trait, sur une grille de 48
   const P = {
     // thèmes
+    nouvelan: '<path d="M14 5h12l-2 15a5 5 0 0 1-8 0zM20 23v18M13 43h14M34 6v8M34 20v8M23 17h0M27 17h4M37 17h8M29 12l3 3M39 12l-3 3M29 22l3-3M39 22l-3-3"/>',
     noel: '<path d="M24 5l11 14h-6l9 11h-7l8 10H9l8-10h-7l9-11h-6z"/><path d="M24 40v5"/>',
     ecrans: '<path d="M6 18h36v24H6zM6 18l3-9 34 0-1 9M15 9l-4 9M25 9l-4 9M35 9l-4 9"/><path d="M20 25l10 5-10 6z"/>',
     musique: '<path d="M17 37V10l23-5v27"/><ellipse cx="11.500" cy="37" rx="5.500" ry="4.500"/><ellipse cx="34.500" cy="32" rx="5.500" ry="4.500"/>',
@@ -54,6 +56,8 @@
     tribunal: '<path d="M10 20l12-12 9 9-12 12zM25 22l16 16M6 42h20"/>',
     ascension: '<path d="M24 4l9 12h-5l8 10h-5l8 11H9l8-11h-5l8-10h-5zM24 37v7"/><path d="M41 18V6M37 10l4-4 4 4"/>',
     photo: '<path d="M5 14h9l4-6h12l4 6h9v26H5z"/><circle cx="24" cy="26" r="8"/>',
+    enquete: '<circle cx="20" cy="20" r="13"/><path d="M30 30l13 13M16 16c0-5 8-5 8 0 0 3-4 3-4 6M20 26v.5"/>',
+    loupe: '<circle cx="20" cy="20" r="13"/><path d="M30 30l13 13M13 18q2-5 7-6"/>',
     joker: '<path d="M24 5l5.500 13L43 19 32.500 28 36 42 24 34 12 42l3.500-14L5 19l13.500-1z"/>',
     // épreuves
     eclair: '<path d="M27 4L10 27h12l-3 17 19-25H25z"/>',

@@ -1,8 +1,8 @@
 const { PLACES } = require('./commun');
 module.exports = {
-  nom: '1, 2, 3, Père Noël !', famille: 'arcade', theme: 'joker',
+  nom: '1, 2, 3, Minuit !', famille: 'arcade', theme: 'joker',
   accroche: 'Avance sans te faire voir',
-  regle: 'Maintiens ton écran pour avancer vers les cadeaux. Lâche avant que le Père Noël se retourne, sinon tu recules et tu restes figé.',
+  regle: 'Maintiens ton écran pour avancer vers les cadeaux. Lâche avant que le maître de cérémonie se retourne, sinon tu recules et tu restes figé.',
   consigne: 'Maintiens pour avancer, lâche pour te figer.',
   async jouer(jeu) {
     const e = Object.fromEntries(jeu.joueurs.map((j) => [j.id, { x: 0, tient: false, vu: false, fini: 0 }]));

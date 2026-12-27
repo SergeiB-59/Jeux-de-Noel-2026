@@ -52,7 +52,7 @@ async function tourDeRole(jeu, { type, titre, orateurs, duree = 60000 }) {
     await jeu.attendre(4500, { passable: true });
   }
 }
-// Qui parle : d'abord ceux qui ont le moins parlé pendant la soirée. Les lutins du PC ne parlent pas.
+// Qui parle : d'abord ceux qui ont le moins parlé pendant la soirée. Les joueurs du PC ne parlent pas.
 function orateurs(jeu, nb) {
   const humains = melanger(jeu.actifs().filter((j) => !j.bot || process.env.VITESSE)).sort((a, b) => (a.paroles || 0) - (b.paroles || 0));
   const choisis = nb ? humains.slice(0, nb) : humains;

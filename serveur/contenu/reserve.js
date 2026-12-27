@@ -58,6 +58,8 @@ const SCENES = { mimes: lignes('mimes.txt').map((l) => l[0]), dessins: lignes('d
 // ───── Thèmes personnels ─────
 let perso = { themes: [], ajouts: {} };
 const themes = () => [...THEMES, ...perso.themes.filter((t) => (perso.ajouts[t.id] || []).length >= 4)];
+// Ceux que le hasard peut choisir en ce moment.
+const themesDeSaison = () => themes().filter((t) => !t.horsSaison);
 function chargerPerso(p) { perso = { themes: p.themes || [], ajouts: p.ajouts || {} }; }
 const questions = (t) => [...(QUESTIONS[t] || []), ...(perso.ajouts[t] || []).map((p) => ({ id: p.q + '|' + p.b, niv: p.niv || 2, perso: true, faire: () => [p.q, p.b, p.f, p.info || ''] }))];
 const estimations = (t) => (ESTIMATIONS[t] && ESTIMATIONS[t].length ? ESTIMATIONS[t] : Object.values(ESTIMATIONS).flat());
@@ -99,4 +101,4 @@ const compter = () => ({
   questions: THEMES.reduce((s, t) => s + QUESTIONS[t.id].length, 0), estimations: Object.values(ESTIMATIONS).flat().length,
   autres: BLUFFS.length + PERSONNAGES.length + MOTS.length + PIEGES.length + SCENES.mimes.length + SCENES.dessins.length + SCENES.tribunal.length,
 });
-module.exports = { THEMES, QUESTIONS, themes, questions, estimations, chargerPerso, perso: () => perso, tirer, echelle, compter, melanger, hasard, BLUFFS, PERSONNAGES, MOTS, PIEGES, CHANSONS, SCENES };
+module.exports = { THEMES, QUESTIONS, themes, themesDeSaison, questions, estimations, chargerPerso, perso: () => perso, tirer, echelle, compter, melanger, hasard, BLUFFS, PERSONNAGES, MOTS, PIEGES, CHANSONS, SCENES };

@@ -1,8 +1,8 @@
 const L = 1600, H = 780, SOL = 700;
 module.exports = {
-  nom: 'La hotte percée', famille: 'arcade', theme: 'joker',
+  nom: 'Pluie de cadeaux', famille: 'arcade', theme: 'joker',
   accroche: 'Attrape les cadeaux, évite le charbon',
-  regle: 'La hotte du Père Noël fuit ! Glisse ton doigt pour déplacer ton traîneau, attrape les cadeaux avant les autres et évite le charbon. Les étoiles valent très cher.',
+  regle: 'Minuit approche et il pleut des cadeaux ! Glisse ton doigt pour déplacer ton traîneau, attrape les cadeaux avant les autres et évite le charbon. Les étoiles valent très cher.',
   consigne: 'Glisse ton doigt de gauche à droite.',
   async jouer(jeu) {
     const N = jeu.joueurs.length;
@@ -11,7 +11,7 @@ module.exports = {
     let objets = [], idO = 0;
     jeu.hotte = { e, L, objets: () => objets };
     const cadre = () => ({ p: ps.map((p) => [p.j.id, Math.round(p.x), p.pts, jeu.t < p.etourdi ? 1 : 0]), o: objets.map((o) => [o.id, o.k, Math.round(o.x), Math.round(o.y)]) });
-    jeu.attente('Sous la hotte !', 'Glisse ton doigt pour te déplacer');
+    jeu.attente('Il pleut des cadeaux !', 'Glisse ton doigt pour te déplacer');
     jeu.tele('hotte', { phase: 'pret', L, H, sol: SOL });
     jeu.flux(cadre());
     await jeu.attendre(3500);
@@ -56,7 +56,7 @@ module.exports = {
     ordre.forEach((p) => { gains[p.j.id] = jeu.gagner(p.j, (p.pts / haut) * 500); });
     jeu.majTele({ phase: 'fini', ordre: ordre.map((p) => p.j.id), butin: Object.fromEntries(ps.map((p) => [p.j.id, p.pts])), gains }, null);
     jeu.diffuserJoueurs();
-    ordre.forEach((p, i) => jeu.ecran(p.j, 'resultat', { ok: i === 0, points: gains[p.j.id], titre: i === 0 ? 'La hotte est à toi !' : `${i + 1}e`, texte: `Butin : ${p.pts}` }));
+    ordre.forEach((p, i) => jeu.ecran(p.j, 'resultat', { ok: i === 0, points: gains[p.j.id], titre: i === 0 ? 'Le butin est à toi !' : `${i + 1}e`, texte: `Butin : ${p.pts}` }));
     await jeu.attendre(5500, { passable: true });
   },
 };
