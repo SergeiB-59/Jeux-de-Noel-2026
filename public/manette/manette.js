@@ -128,6 +128,26 @@
       ecran.innerHTML = d.actif ? `<button class="buzzer"><span>Buzz !</span></button>` : '<div class="centre"><h1>Hors jeu</h1><p>Prochaine question dans un instant.</p></div>';
       const b = $('.buzzer'); if (b) b.onpointerdown = (e) => { e.preventDefault(); b.classList.add('bas'); vibre(60); env({ a: 'buzz' }); };
     },
+    // Blind test : on écrit le titre ou l'artiste, ou on demande les propositions. Le champ garde le clavier ouvert.
+    blind(d, temps) {
+      ecran.innerHTML = `${temps ? `<div class="temps"><i style="animation-duration:${temps.total}ms;animation-delay:-${temps.total - temps.reste}ms"></i></div>` : ''}<div class="bt"></div>`;
+      const z = $('.bt');
+      const cases = (d) => `<div class="bt-cases">${d.parts.map((p) => `<div class="${p.etat}"><small>${esc(p.nom)}</small><b>${p.etat === 'trouve' ? esc(p.texte) : p.etat === 'faux' ? 'raté' : '?'}</b></div>`).join('')}</div>`;
+      const rendre = (d) => {
+        const champ = $('#mens');
+        if (d.fini) { z.innerHTML = `${cases(d)}<div class="centre"><h1>${d.parts.every((p) => p.etat === 'trouve') ? 'Tout trouvé !' : 'C’est noté'}</h1><p>On attend les autres.</p></div>`; return; }
+        if (d.aide) {
+          z.innerHTML = `${cases(d)}${d.parts.filter((p) => p.etat === 'cherche').map((p) => `<h3>${esc(p.nom)} ?</h3><div class="bt-choix">${p.options.map((o, i) => `<button data-k="${p.k}" data-i="${i}" ${p.barre.includes(i) ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>`).join('')}`;
+          $$('[data-k]', z).forEach((b) => { b.onclick = () => { $$(`[data-k="${b.dataset.k}"]`, z).forEach((x) => { x.disabled = true; }); b.classList.add('choisi'); vibre(30); env({ a: 'rep', k: b.dataset.k, i: +b.dataset.i }); }; }); return;
+        }
+        if (champ) { $('.bt-cases', z).outerHTML = cases(d); champ.value = ''; champ.placeholder = `${d.parts.find((p) => p.etat === 'cherche').nom}…`; return; }
+        z.innerHTML = `${cases(d)}<form><input id="mens" maxlength="80" placeholder="${d.parts.map((p) => esc(p.nom)).join(' ou ').replace(/ ou (.)/, (t, c) => ' ou ' + c.toLowerCase())}…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="send"><button class="gros">Valider</button></form><p class="petit">Essaie autant de fois que tu veux. Une petite faute passe.</p><button class="bt-aide">Voir les propositions<small>moitié moins de points</small></button>`;
+        const i = $('#mens'); $('form', z).onsubmit = (e) => { e.preventDefault(); const v = i.value.trim(); if (v) { env({ a: 'texte', v }); i.select(); } i.focus(); };
+        $('.bt .gros').onpointerdown = (e) => e.preventDefault(); // le clavier reste ouvert
+        $('.bt-aide').onclick = () => { vibre(30); env({ a: 'aide' }); };
+      };
+      E.blind.maj = rendre; rendre(d);
+    },
     nombre(d) {
       let v = ''; ecran.innerHTML = `<p class="question">${esc(d.q)}</p><div class="afficheur"><b>…</b><span>${esc(d.unite)}</span></div><div class="pave">${[1, 2, 3, 4, 5, 6, 7, 8, 9, '⌫', 0, 'OK'].map((k) => `<button data-k="${k}" class="${k === 'OK' ? 'ok' : ''}">${k}</button>`).join('')}</div>`;
       $$('[data-k]').forEach((b) => { b.onpointerdown = (e) => { e.preventDefault(); const k = b.dataset.k; vibre(12);

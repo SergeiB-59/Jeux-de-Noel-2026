@@ -1,6 +1,6 @@
 {
   "name": "minuit-moins-une",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "description": "Le grand jeu du réveillon, édition Nouvel An : une télé, des téléphones, de 2 à 8 joueurs.",
   "private": true,
   "main": "serveur/index.js",

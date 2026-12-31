@@ -1028,3 +1028,48 @@ J’aime les filles, Jacques Dutronc|J’aime les filles|Jacques Dutronc|540429
 Les Cornichons, Nino Ferrer|Les Cornichons|Nino Ferrer|2628774
 Le Téléfon, Nino Ferrer|Le Téléfon|Nino Ferrer|2628776
 Mirza, Nino Ferrer|Mirza|Nino Ferrer|2628773
+
+# nouvelan|Fêtes et ambiances|Nouvel An : la bande-son|
+Happy New Year, ABBA|Happy New Year|ABBA|2502165
+New Year’s Day, U2|New Year’s Day|U2|1579267
+New Year’s Day, Taylor Swift|New Year’s Day|Taylor Swift|435491582
+Auld Lang Syne, Mariah Carey|Auld Lang Syne|Mariah Carey|1609405822
+Ce n’est qu’un au revoir, Jeane Manson|Ce n’est qu’un au revoir|Jeane Manson|565689
+The Final Countdown, Europe|The Final Countdown|Europe|858371
+1999, Prince|1999|Prince|1172188062
+Millennium, Robbie Williams|Millennium|Robbie Williams|3099002
+Disco 2000, Pulp|Disco 2000|Pulp|910079
+Celebration, Kool & The Gang|Celebration|Kool & The Gang|95873824
+I Gotta Feeling, The Black Eyed Peas|I Gotta Feeling|The Black Eyed Peas|7706035
+Firework, Katy Perry|Firework|Katy Perry|17135111
+New York, New York, Frank Sinatra|New York, New York|Frank Sinatra|139902529
+Champagne, Jacques Higelin|Champagne|Jacques Higelin|365911091
+Les démons de minuit, Images|Les démons de minuit|Images|2556952472
+Gimme! Gimme! Gimme! (A Man After Midnight), ABBA|Gimme! Gimme! Gimme! (A Man After Midnight)|ABBA|884041
+After Midnight, J.J. Cale|After Midnight|J.J. Cale|1172218
+Il est cinq heures, Paris s’éveille, Jacques Dutronc|Il est cinq heures, Paris s’éveille|Jacques Dutronc|540432
+Alexandrie Alexandra, Claude François|Alexandrie Alexandra|Claude François|793796
+Le bal masqué, La Compagnie Créole|Le bal masqué|La Compagnie Créole|13025821
+La danse des canards, JJ Lionel|La danse des canards|JJ Lionel|254954
+Les sardines, Patrick Sébastien|Les sardines|Patrick Sébastien|2445471485
+Joyeux Anniversaire, Patrick Sébastien|Joyeux Anniversaire|Patrick Sébastien|7372374
+Premier Gaou, Magic System|Premier Gaou|Magic System|482681822
+All Night Long (All Night), Lionel Richie|All Night Long (All Night)|Lionel Richie|906588
+Get the Party Started, P!nk|Get the Party Started|P!nk|655356162
+September, Earth, Wind & Fire|September|Earth, Wind & Fire|649393032
+Dynamite, Taio Cruz|Dynamite|Taio Cruz|7063920
+The Nights, Avicii|The Nights|Avicii|90632837
+Closing Time, Semisonic|Closing Time|Semisonic|546248912
+I Will Survive, Gloria Gaynor|I Will Survive|Gloria Gaynor|1421635422
+Dancing Queen, ABBA|Dancing Queen|ABBA|884025
+Party Rock Anthem, LMFAO|Party Rock Anthem|LMFAO|12660659
+One More Time, Daft Punk|One More Time|Daft Punk|3135553
+Don’t Stop The Music, Rihanna|Don’t Stop The Music|Rihanna|925108
+Hung Up, Madonna|Hung Up|Madonna|679217
+Don’t Stop Me Now, Queen|Don’t Stop Me Now|Queen|4092329741
+Freed From Desire, Gala|Freed From Desire|Gala|6177415
+I’m Coming Out, Diana Ross|I’m Coming Out|Diana Ross|4677575
+We Are Family, Sister Sledge|We Are Family|Sister Sledge|846327
+Y.M.C.A., Village People|Y.M.C.A.|Village People|436646702
+A Long December, Counting Crows|A Long December|Counting Crows|2963069
+La java de Broadway, Michel Sardou|La java de Broadway|Michel Sardou|2294374

@@ -159,3 +159,4 @@ button:focus-visible { outline: 4px solid var(--ambre); outline-offset: 3px; }
 .marche > b, .marche > span { display: table; margin: 0 auto; padding: 0 14px; background: #0d1c33cc; border-radius: 8px; } .marche > span { margin-bottom: 6px; }
 
 .plan { overflow: visible; }
+.titre-salon .an { position: absolute; left: 925px; top: 26px; width: 190px; text-align: center; font: 750 36px/1 var(--titre); color: var(--ambre); transform: rotate(-5deg); } .titre-salon .an b { display: block; font-size: 78px; }

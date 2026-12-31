@@ -49,7 +49,7 @@
 
   // ───── Guirlande : 24 ampoules qui s'éteignent avec le temps ─────
   let fin = null, total = 0, allumees = -1, enPause = false;
-  guirlande.innerHTML = '<svg viewBox="0 0 1920 70"><path d="M0 8Q240 52 480 14T960 14T1440 14T1920 8" fill="none" stroke="#0a1526" stroke-width="4"/></svg>' + Array.from({ length: 24 }, (_, i) => `<i style="left:${40 + i * 80}px;top:${14 + Math.abs(Math.sin(((i * 80 + 40) / 480) * Math.PI)) * 17}px;--a:${['#d8402f', '#f4b63f', '#2f9a6f', '#4ba3d6'][i % 4]}"></i>`).join('');
+  guirlande.innerHTML = '<svg viewBox="0 0 1920 70"><path d="M0 8Q240 52 480 14T960 14T1440 14T1920 8" fill="none" stroke="#0a1526" stroke-width="4"/></svg>' + Array.from({ length: 24 }, (_, i) => `<i style="left:${40 + i * 80}px;top:${14 + Math.abs(Math.sin(((i * 80 + 40) / 480) * Math.PI)) * 17}px;--a:${['#f4b63f', '#fff3d2', '#e58fb8', '#8fc7ff'][i % 4]}"></i>`).join('');
   const amp = [...guirlande.querySelectorAll('i')];
   function temps(t) { if (!t) { fin = null; guirlande.hidden = true; return; } fin = performance.now() + t.reste; total = t.total; allumees = -1; guirlande.hidden = false; }
   let dernierT = performance.now();

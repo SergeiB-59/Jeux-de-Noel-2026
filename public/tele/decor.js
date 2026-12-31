@@ -10,6 +10,13 @@ window.Decor = (() => {
     }
     return s + '</g>';
   };
+  // Ampoules dorées tendues d'un toit à l'autre.
+  const guirlande = (x1, y1, x2, y2) => {
+    const creux = 46, n = Math.round((x2 - x1) / 34); let s = `<path d="M${x1} ${y1}Q${(x1 + x2) / 2} ${(y1 + y2) / 2 + creux * 2} ${x2} ${y2}" fill="none" stroke="#1a1838" stroke-width="3"/>`;
+    for (let i = 1; i < n; i++) { const u = i / n, x = x1 + (x2 - x1) * u, y = (1 - u) ** 2 * y1 + 2 * u * (1 - u) * ((y1 + y2) / 2 + creux * 2) + u * u * y2; s += `<circle class="fen" style="animation-delay:-${(alea() * 20).toFixed(1)}s" cx="${x.toFixed(0)}" cy="${(y + 6).toFixed(0)}" r="6" fill="${['#ffd873', '#fff3d2', '#ff9ccf'][i % 3]}"/>`; }
+    return s;
+  };
+  const jour = new Date(), annee = jour.getFullYear() + (jour.getMonth() === 11 ? 1 : 0);
   const sapin = (x, y, k, c = '#1e5a49') => `<g transform="translate(${x} ${y}) scale(${k})"><path d="M-7 0h14v-20h-14z" fill="#3b2a20"/><path d="M-52-18L0-88 52-18zM-42-58L0-122 42-58zM-30-98L0-152 30-98z" fill="${c}"/><path d="M0-152l30 54H12zM0-122l42 64H16zM0-88l52 70H20z" fill="#000" opacity=".16"/><path d="M-30-98L0-152 30-98q-15 9-30-3-15 12-30 3zM-42-58l14-21q14 10 28 0 14 10 28 0l14 21q-20 9-42-3-22 12-42 3z" fill="#eef4f8" opacity=".92"/></g>`;
   let etoiles = '';
   for (let i = 0; i < 120; i++) etoiles += `<circle cx="${(alea() * 1920).toFixed(0)}" cy="${(alea() * 640).toFixed(0)}" r="${(0.8 + alea() * 2).toFixed(1)}" opacity="${(0.25 + alea() * 0.65).toFixed(2)}"/>`;
@@ -17,7 +24,7 @@ window.Decor = (() => {
   for (let i = 0; i < 12; i++) chiffres += `<path transform="rotate(${i * 30})" d="M${i % 3 ? -2.5 : -4}-78h${i % 3 ? 5 : 8}v${i % 3 ? 10 : 17}h-${i % 3 ? 5 : 8}z"/>`;
   const svg = `
   <svg id="ciel" viewBox="0 0 1920 1080"><defs>
-    <linearGradient id="gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1830"/><stop offset=".55" stop-color="#17325a"/><stop offset="1" stop-color="#35618f"/></linearGradient></defs>
+    <linearGradient id="gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1330"/><stop offset=".55" stop-color="#232a5e"/><stop offset="1" stop-color="#5a4a8c"/></linearGradient></defs>
     <path fill="url(#gc)" d="M0 0h1920v1080H0z"/><g fill="#fdf3d6">${etoiles}</g>
     <g id="lune"><circle cx="1180" cy="190" r="86" fill="#f8ecca"/><circle cx="1148" cy="172" r="15" fill="#e6d6ac"/><circle cx="1206" cy="222" r="21" fill="#e6d6ac"/><circle cx="1210" cy="156" r="9" fill="#e6d6ac"/></g>
   </svg>
@@ -31,6 +38,8 @@ window.Decor = (() => {
       <path d="M932 850v-96a28 28 0 0 1 56 0v96z" fill="#4a2f22"/><path class="fen" d="M902 690h26v36h-26zM992 690h26v36h-26z" fill="#ffd46b"/>
       <g transform="translate(960 546)"><circle r="86" fill="#8d5f35"/><circle r="76" fill="#fbf3df"/><g fill="#23304a" transform="scale(.9)">${chiffres}</g>
         <g id="aig-h"><path d="M-5 8L-3-40 0-48l3 8 2 48z" fill="#23304a"/></g><g id="aig-m"><path d="M-4 12L-2-60 0-68l2 8 2 72z" fill="#d8402f"/></g><circle r="7" fill="#23304a"/></g></g>
+    ${guirlande(175, 720, 640, 672)}${guirlande(640, 672, 868, 640)}${guirlande(1052, 640, 1265, 672)}${guirlande(1265, 672, 1740, 712)}
+    <g transform="translate(960 385)"><path d="M-104-30h208l-14 30 14 30h-208l14-30z" fill="#f4b63f"/><text text-anchor="middle" y="16" font-size="46" font-weight="850" fill="#2a1c4a" style="font-family:var(--titre)">${annee}</text></g>
     ${sapin(2010, 850, 1.1)}${maison(2120, 846, 120, 150, '#3f7d86', '#22464f')}${sapin(2330, 850, 0.95)}${sapin(740, 852, 0.95)}${sapin(1130, 850, 1.05)}
   </svg>
   <svg class="plan" id="plan1" viewBox="0 0 1920 1080"><path d="M0 960Q260 880 620 930T1300 920T1920 900H2500V1080H-500z" fill="#eaf1f6"/>${sapin(40, 1000, 1.7)}${sapin(1850, 990, 1.9)}${sapin(210, 1010, 1.05)}${sapin(1690, 1000, 1.1)}<path d="M0 1030Q500 970 1000 1010T1920 1000V1080H0z" fill="#fff"/></svg>`;
@@ -60,7 +69,7 @@ window.Decor = (() => {
   function feux(t, dt) {
     const cadre = document.getElementById('decor').dataset.cadre, ciel = enFete || cadre === 'large' || cadre === 'salon' || cadre === 'fete' || cadre === 'recit';
     if (ciel && !calme && t > prochain) {
-      prochain = t + (enFete || cadre === 'fete' ? 340 : 2600) * (0.6 + Math.random());
+      prochain = t + (enFete || cadre === 'fete' ? 340 : cadre === 'salon' ? 1100 : 2600) * (0.6 + Math.random());
       const cx = 60 + Math.random() * 840, cy = 40 + Math.random() * (enFete ? 230 : 130), c = TIRS[Math.floor(Math.random() * 5)], n = enFete ? 58 : 34, f = enFete ? 1.25 : 0.8;
       for (let i = 0; i < n; i++) { const a = (i / n) * 6.28, v = (1.6 + Math.random() * 0.9) * f; etincelles.push({ x: cx, y: cy, vx: Math.cos(a) * v, vy: Math.sin(a) * v, vie: 1, c: i % 5 ? c : '#fff' }); }
     }

@@ -15,6 +15,14 @@ function reagir(jeu, j, nom, data) {
       if (Math.random() < 0.5) { const c = data.cadeaux[0]; faire(alea(1500, 5000), { a: 'cadeau', id: c.id, cible: data.cibles[Math.floor(Math.random() * data.cibles.length)].id }); }
       break;
     case 'qcm': faire(alea(1800, 8000) * (data.presse ? 0.5 : 1), { a: 'rep', i: Math.random() < 0.58 ? s : Math.floor(Math.random() * 4) }); break;
+    case 'blind': {
+      const cles = data.parts.filter((p) => p.etat === 'cherche'), sol = (k) => s.find((x) => x.k === k), d = data.duree;
+      if (j.blind === s) { if (data.aide && !j.blindAide) { j.blindAide = true; cles.forEach((p, i) => faire(alea(600, 1400) + i * 900, { a: 'rep', k: p.k, i: Math.random() < 0.65 ? sol(p.k).bonne : Math.floor(Math.random() * 4) })); } break; }
+      j.blind = s; j.blindAide = false; // premier affichage de ce morceau
+      if (Math.random() < 0.4) faire(alea(0.35, 0.7) * d, { a: 'aide' });
+      else cles.forEach((p) => { if (Math.random() < 0.45) faire(alea(0.3, 0.95) * d, { a: 'texte', v: sol(p.k).texte }); });
+      break;
+    }
     case 'buzzer': if (data.actif && Math.random() < 0.7) faire(alea(3500, 13000), { a: 'buzz' }); break;
     case 'carte': {
       const e = Math.random() < 0.5 ? 6 : 45;

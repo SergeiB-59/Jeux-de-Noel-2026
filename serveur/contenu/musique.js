@@ -33,6 +33,11 @@ for (const { tete: [id, famille, nom, question], lignes } of blocs('musique.txt'
 const VEDETTES = 'Johnny Hallyday;Jean-Jacques Goldman;Céline Dion;Francis Cabrel;Michel Sardou;Mylène Farmer;Renaud;Claude François;Dalida;Indochine;Stromae;Jacques Brel;Charles Aznavour;Édith Piaf;Georges Brassens;Serge Gainsbourg;Angèle;Soprano;Orelsan;Gims;Jul;Queen;The Beatles;Michael Jackson;Madonna;ABBA;Elton John;U2;Coldplay;The Rolling Stones;AC/DC;Daft Punk;David Guetta;Beyoncé;Rihanna;Taylor Swift;Lady Gaga;Bruno Mars;Ed Sheeran;Eminem;Bob Marley & The Wailers;Elvis Presley'.split(';');
 for (const n of VEDETTES) { const a = parNom.get(n); THEMES.push({ id: 'art-' + a.id, famille: 'Un seul artiste', nom: n, type: 'vedette', artiste: a, question: `Quel est ce titre de ${n} ?` }); }
 
+// Ce qu'il faut trouver quand la réponse n'est pas le titre : [première réponse, seconde réponse s'il y en a une].
+const CHERCHE = { disney: ['Film'], disney2: ['Film'], anim: ['Film'], films: ['Film', 'artiste'], compositeurs: ['Film', 'artiste'], filmsfr: ['Film'], bond: ['Film', 'artiste'], comedies: ['Film', 'titre'], series: ['Série'], series2: ['Série'], telefr: ['Émission ou série'], dessins: ['Dessin animé'], anime: ['Animé'], jeux: ['Jeu vidéo'], wwe: ['Catcheur'], hymnes: ['Pays'], noelfr: ['Titre'], comptines: ['Titre'], spectacles: ['Spectacle', 'titre'], classique: ['Œuvre', 'compositeur'], opera: ['Opéra', 'compositeur'] };
+const NOMS = { titre: 'Titre', artiste: 'Artiste', compositeur: 'Compositeur' };
+const HORS_SAISON = new Set(['noel', 'noelfr']); // jouables en les choisissant, jamais tirés au hasard
+
 const parId = new Map(THEMES.map((t) => [t.id, t]));
 const existe = (id) => parId.has(id);
 // Tout mélangé : chaque famille a sa part, pour passer d'un tube à un générique ou à un air classique.
@@ -40,8 +45,11 @@ const PARTS = [['Genres', 34], ['Époques', 20], ['Films et dessins animés', 15
 function auSort() {
   let x = Math.random() * PARTS.reduce((s, p) => s + p[1], 0);
   const [famille] = PARTS.find((p) => (x -= p[1]) < 0) || PARTS[0];
-  return hasard(THEMES.filter((t) => t.famille === famille));
+  return hasard(THEMES.filter((t) => t.famille === famille && !HORS_SAISON.has(t.id)));
 }
+
+// « Carmen, de Bizet » devient l'œuvre et son compositeur.
+const couper = (r) => { const x = /^(.*), (?:de |d’)(.+)$/.exec(r); return x ? [x[1], x[2]] : [r, null]; };
 
 // Une partie de blind test : donne les morceaux un par un, sans jamais redonner le même.
 class Tirage {
@@ -55,7 +63,7 @@ class Tirage {
     if (!this.pile.length) this.pile = melanger(this.themes);
     return this.pile.pop();
   }
-  // Rend { theme, titre, artiste, extrait, options, bonne, info } ou null si rien ne répond.
+  // Rend { theme, extrait, parts, info } ou null si rien ne répond.
   async suivant() {
     for (let essai = 0; essai < 5; essai++) {
       const t = this.theme();
@@ -84,7 +92,14 @@ class Tirage {
     if (!extrait) return null;
     this.noter(cle(m));
     const memes = t.titres.filter((x) => x.langue && x.langue === m.langue), reponses = (x) => melanger([...new Set(x.map((y) => y.reponse))].filter((r) => r !== m.reponse));
-    return this.question(m.reponse, [...reponses(memes), ...reponses(t.titres)], extrait, t.question && t.id !== 'hymnes' && m.titre.length < 60 ? `${m.titre}, ${m.artiste}` : '');
+    const info = t.question && t.id !== 'hymnes' && m.titre.length < 60 ? `${m.titre}, ${m.artiste}` : '';
+    if (!t.question) return this.titreEtArtiste(m, [...melanger(memes), ...melanger(t.titres)], extrait);
+    const [nom, second] = CHERCHE[t.id] || ['Titre'], autres = [...reponses(memes), ...reponses(t.titres)];
+    if (second === 'compositeur') {
+      const [oeuvre, auteur] = couper(m.reponse), duo = autres.map(couper);
+      return this.fiche([this.part('reponse', nom, oeuvre, duo.map((x) => x[0])), auteur && this.part('artiste', NOMS.compositeur, auteur, duo.map((x) => x[1]))], extrait, info);
+    }
+    return this.fiche([this.part('reponse', nom, m.reponse, autres), second && this.part(second, second === 'titre' ? 'Chanson' : NOMS[second], nettoyer(m[second]), melanger(t.titres).map((x) => nettoyer(x[second])))], extrait, second ? '' : info);
   }
   async artiste(t) {
     let l = t.artistes.filter((a) => !this.artistes.has(a.id));
@@ -102,20 +117,27 @@ class Tirage {
     const tous = [...l.values()], cle = (m) => cleTitre(m.titre) + '|' + cleTitre(m.artiste).slice(0, 12), libres = this.neufs(tous.slice(0, profondeur), cle);
     if (!libres.length) return null;
     const m = hasard(libres); this.noter(cle(m));
-    const nom = (x) => (vedette ? x.titre : `${x.titre}, ${x.artiste}`), autres = melanger(tous.filter((x) => x !== m)).map(nom);
-    let leurres = autres;
+    const memes = melanger(tous.filter((x) => x !== m));
+    if (vedette) return this.fiche([this.part('titre', NOMS.titre, m.titre, memes.map((x) => x.titre))], m.extrait, '');
+    let leurres = memes;
     if (t.artistes) {
-      const voisins = melanger(t.artistes.filter((a) => a !== artiste && a.exemples.length)).map((a) => `${hasard(a.exemples)}, ${a.nom}`);
+      const voisins = melanger(t.artistes.filter((a) => a !== artiste && a.exemples.length)).map((a) => ({ titre: hasard(a.exemples), artiste: a.nom }));
       // Un piège du même artiste, sauf en facile.
-      leurres = [...(this.difficulte === 'corse' || (this.difficulte === 'melange' && Math.random() < 0.4) ? autres.slice(0, 1) : []), ...voisins];
+      leurres = [...(this.difficulte === 'corse' || (this.difficulte === 'melange' && Math.random() < 0.4) ? memes.slice(0, 1) : []), ...voisins];
     }
-    return this.question(nom(m), leurres, m.extrait, '');
+    return this.titreEtArtiste(m, leurres, m.extrait);
   }
-  question(juste, leurres, extrait, info) {
-    const faux = [...new Set(leurres)].filter((x) => cleTitre(x) !== cleTitre(juste)).slice(0, 3);
-    if (faux.length < 3) return null;
-    const options = melanger([juste, ...faux]);
-    return { extrait, options, bonne: options.indexOf(juste), info };
+  titreEtArtiste(m, leurres, extrait) {
+    return this.fiche([this.part('titre', NOMS.titre, nettoyer(m.titre), leurres.map((x) => nettoyer(x.titre))), this.part('artiste', NOMS.artiste, m.artiste, melanger(leurres).map((x) => x.artiste))], extrait, '');
   }
+  // Une chose à trouver : quatre propositions, montrées seulement à ceux qui les demandent.
+  part(k, nom, juste, leurres) {
+    const j = cleTitre(juste), faux = new Map();
+    for (const x of leurres) { const c = x && cleTitre(x); if (c && c !== j && !c.includes(j) && !j.includes(c) && !faux.has(c)) faux.set(c, x); }
+    if (!j || faux.size < 3) return null;
+    const options = melanger([juste, ...[...faux.values()].slice(0, 3)]);
+    return { k, nom, options, bonne: options.indexOf(juste) };
+  }
+  fiche(parts, extrait, info) { const p = parts.filter(Boolean); return p.length ? { extrait, parts: p, info } : null; }
 }
 module.exports = { THEMES, existe, Tirage, compter: () => THEMES.length };

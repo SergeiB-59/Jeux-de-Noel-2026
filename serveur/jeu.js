@@ -23,7 +23,7 @@ const MODES = {
   ascension: { nom: 'L’ascension du sapin', accroche: 'Des questions de plus en plus dures', icone: 'ascension', temps: ['9 questions', '12 questions', '14 questions'], nb: { courte: 9, normale: 12, grande: 14 }, regle: 'Chaque bonne réponse te fait grimper d’une branche, et les questions sont de plus en plus dures. Une erreur te fait tomber jusqu’à la dernière cabane. Ton grappin te sauve une seule fois.' },
   defendu: { nom: 'Le mot défendu', accroche: 'Fais deviner sans dire les mots interdits', icone: 'defendu', humains: true, temps: ['1 tour', '2 tours', '3 tours'], nb: { courte: 1, normale: 2, grande: 3 }, regle: 'Chacun son tour fait deviner un maximum de mots en une minute, à voix haute, sans dire le mot, un mot de la même famille ou l’un des quatre mots interdits. Les autres crient leurs réponses !' },
   atelier: { nom: 'Mimes & croquis', accroche: 'Dessine, mime et accuse tes voisins', icone: 'croquis', humains: true, temps: ['3 épreuves', '5 épreuves', '7 épreuves'], nb: { courte: 3, normale: 5, grande: 7 }, regle: 'On pose les questions et on s’amuse : dessins en direct sur la télé, mimes sans un bruit et votes au tribunal du réveillon.' },
-  blind: { nom: 'Blind test', accroche: 'De vraies musiques, plus de cent thèmes', icone: 'blind', temps: ['8 titres', '14 titres', '20 titres'], nb: { courte: 8, normale: 14, grande: 20 }, regle: 'Un extrait démarre : buzze dès que tu le reconnais, puis choisis la bonne réponse. Plus tu es rapide, plus ça rapporte. Une erreur coûte 75 points.' },
+  blind: { nom: 'Blind test', accroche: 'Titre ou artiste ? Le plus rapide gagne plus de points', icone: 'blind', temps: ['8 titres', '14 titres', '20 titres'], nb: { courte: 8, normale: 14, grande: 20 }, regle: EPREUVES.blind.regle },
   geo: { nom: 'Tour du monde', accroche: 'Monuments et pays à placer sur la carte', icone: 'voyages', temps: ['6 lieux', '10 lieux', '16 lieux'], nb: { courte: 6, normale: 10, grande: 16 }, regle: 'Un monument dans la tempête ou la silhouette d’un pays : plante ton drapeau au bon endroit sur la carte. Plus c’est près et plus c’est rapide, plus ça rapporte.' },
   logos: { nom: 'Logo mystère', accroche: 'Reconnais la marque avant les autres', icone: 'logos', temps: ['8 logos', '14 logos', '20 logos'], nb: { courte: 8, normale: 14, grande: 20 }, regle: 'Un logo se dévoile petit à petit. Buzze dès que tu le reconnais. Une erreur coûte 75 points.' },
   arcade: { nom: 'Arcade du réveillon', accroche: 'Les mini-jeux d’action à la suite', icone: 'neige', temps: ['5 jeux', '8 jeux', '10 jeux'], nb: { courte: 5, normale: 8, grande: 10 }, regle: 'Que des mini-jeux d’action, les uns après les autres. Gardez vos pouces au chaud.' },
@@ -39,6 +39,12 @@ const reglerEnquete = (m, avant) => ({
   table: m && Number.isInteger(m.table) && m.table >= 4 && m.table <= MAX ? m.table : avant.table,
   alliance: m && ['oui', 'non', 'surprise'].includes(m.alliance) ? m.alliance : avant.alliance,
 });
+// Six thèmes au hasard, dont toujours celui du Nouvel An.
+const themesAuSort = () => { const l = RESERVE.themesDeSaison(), fete = l.filter((t) => t.id === 'nouvelan'); return melanger([...fete, ...melanger(l.filter((t) => t.id !== 'nouvelan')).slice(0, 6 - fete.length)]); };
+const reglerBlind = (m, avant) => ({
+  nb: m && EPREUVES.blind.MANCHES.includes(m.nb) ? m.nb : avant.nb,
+  delai: m && EPREUVES.blind.DELAIS.includes(m.delai) ? m.delai : avant.delai,
+});
 // Espaces insécables de la typographie française, pour qu'un « ! » ne passe jamais seul à la ligne.
 const typo = (s) => s.replace(/ ([!?:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 
@@ -49,7 +55,7 @@ const CADEAUX = {
   bouclier: { nom: 'Boule à neige', texte: 'Te protège automatiquement du prochain mauvais coup.', cible: false, passif: true },
 };
 // Écrans sur lesquels le givre a du sens.
-const INTERACTIFS = new Set(['qcm', 'buzzer', 'rafale', 'blocs', 'devine', 'carte', 'nombre', 'texte', 'vote', 'maintenir', 'joystick', 'pile', 'simon', 'curseur']);
+const INTERACTIFS = new Set(['qcm', 'buzzer', 'blind', 'rafale', 'blocs', 'devine', 'carte', 'nombre', 'texte', 'vote', 'maintenir', 'joystick', 'pile', 'simon', 'curseur']);
 
 class PartieAnnulee extends Error {}
 
@@ -62,9 +68,10 @@ class Jeu {
     this.teles = new Set();
     this.joueurs = [];
     this.adresses = [];
-    this.config = { mode: 'soiree', duree: 'normale', auto: true, difficulte: 'melange', musique: [], enquete: { affaire: 'hasard', table: 6, alliance: 'oui' }, themes: RESERVE.themesDeSaison().slice(0, 6).map((t) => t.id) };
+    this.config = { mode: 'soiree', duree: 'normale', auto: true, difficulte: 'melange', musique: [], blind: { nb: 15, delai: 20 }, enquete: { affaire: 'hasard', table: 6, alliance: 'oui' }, themes: RESERVE.themesDeSaison().slice(0, 6).map((t) => t.id) };
     this.registre.chargerPreferences(this.config, MODES, DUREES);
     this.config.enquete = reglerEnquete(this.registre.donnees.config && this.registre.donnees.config.enquete, this.config.enquete);
+    this.config.blind = reglerBlind(this.registre.donnees.config && this.registre.donnees.config.blind, this.config.blind);
     RESERVE.chargerPerso(this.registre.lirePerso());
     this.phase = 'salon';
     this.partie = 0;
@@ -148,7 +155,7 @@ class Jeu {
   }
   cadeauxDe(j) { return j.cadeaux.map((c) => ({ id: c, ...CADEAUX[c] })); }
   etatSalon() {
-    return { affaires: ENQUETE.LISTE, modes: MODES, adresses: this.adresses, config: this.config, musique: THEMES_MUSIQUE, themes: RESERVE.themes(), reserve: RESERVE.compter(), classement: this.registre.liste(), images: this.photos.places, epreuves: Object.entries(EPREUVES).map(([id, e]) => ({ id, nom: e.nom, accroche: e.accroche })) };
+    return { affaires: ENQUETE.LISTE, modes: MODES, reglagesBlind: { manches: EPREUVES.blind.MANCHES, delais: EPREUVES.blind.DELAIS }, adresses: this.adresses, config: this.config, musique: THEMES_MUSIQUE, themes: RESERVE.themes(), reserve: RESERVE.compter(), classement: this.registre.liste(), images: this.photos.places, epreuves: Object.entries(EPREUVES).map(([id, e]) => ({ id, nom: e.nom, accroche: e.accroche })) };
   }
   diffuserSalon() {
     if (this.phase !== 'salon') return;
@@ -330,6 +337,7 @@ class Jeu {
           if (t.length === 6) { this.config.themes = t; this.config.auto = false; }
         }
         if (Array.isArray(m.musique)) this.config.musique = [...new Set(m.musique)].filter(MUSIQUE.existe);
+        this.config.blind = reglerBlind(m.blind, this.config.blind);
         this.config.enquete = reglerEnquete(m.enquete, this.config.enquete);
         if (typeof m.auto === 'boolean') this.config.auto = m.auto;
         if (['facile', 'melange', 'corse'].includes(m.difficulte)) this.config.difficulte = m.difficulte;
@@ -407,7 +415,7 @@ class Jeu {
     if (this.config.mode !== 'soiree') return this.deroulerMode(this.config.mode);
     const nb = DUREES[this.config.duree];
     const tous = RESERVE.themes();
-    this.themes = this.config.auto ? melanger(RESERVE.themesDeSaison()).slice(0, 6) : tous.filter((t) => this.config.themes.includes(t.id));
+    this.themes = this.config.auto ? themesAuSort() : tous.filter((t) => this.config.themes.includes(t.id));
     if (this.themes.length < 6) this.themes = [...this.themes, ...melanger(RESERVE.themesDeSaison().filter((t) => !this.themes.includes(t)))].slice(0, 6);
     this.pioches = { savoir: [], decouverte: [], arcade: [] };
     this.themesJoues = [];
@@ -468,12 +476,12 @@ class Jeu {
     if (mode === 'logos') await EPREUVES.logos.jouer(this, { nb });
     if (mode === 'huit') for (let n = 0; n < nb; n++) await HUIT.manche(this, n + 1, nb);
     if (mode === 'douze') for (let n = 0; n < nb; n++) await DOUZE.manche(this, n + 1, nb);
-    if (mode === 'blind' && !(await EPREUVES.blind.jouer(this, { nb, themes: this.config.musique, seul: true }))) return this.attendre(4000);
+    if (mode === 'blind' && !(await EPREUVES.blind.jouer(this, { nb: this.config.blind.nb, seul: true }))) return this.attendre(4000);
     if (mode === 'ascension') await ASCENSION.jouer(this, { nb });
     if (mode === 'defendu') for (let n = 0; n < nb; n++) await EPREUVES.defendu.jouer(this, { nb: 0 });
     if (['arcade', 'plateau', 'atelier'].includes(mode)) {
       const types = mode === 'arcade' ? this.jouables('arcade').filter((t) => !EPREUVES[t].humains) : mode === 'atelier' ? ['croquis', 'mime', 'tribunal'] : ['rafale', 'buzzer', 'quisuisje', 'intrus', 'estimation', 'eclair', 'logos'];
-      if (mode !== 'arcade') this.themes = this.config.auto ? melanger(RESERVE.themesDeSaison()).slice(0, 6) : RESERVE.themes().filter((t) => this.config.themes.includes(t.id));
+      if (mode !== 'arcade') this.themes = this.config.auto ? themesAuSort() : RESERVE.themes().filter((t) => this.config.themes.includes(t.id));
       const suite = [];
       while (suite.length < nb) { const l = melanger(types); if (l[0] === suite.at(-1)) l.push(l.shift()); suite.push(...l); }
       const themes = melanger(this.themes);

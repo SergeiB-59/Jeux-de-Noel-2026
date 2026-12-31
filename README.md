@@ -25,7 +25,7 @@ Sans fichier ZIP (Mac, Linux ou développeurs) : installe [Node.js](https://node
 | L'ascension du sapin | Des questions de plus en plus dures, des cabanes pour se mettre à l'abri, un seul grappin |
 | Le mot défendu | Fais deviner un mot à voix haute sans dire les mots interdits (mieux à partir de 3 vrais joueurs) |
 | Mimes & croquis | Mime ou dessine sur ton téléphone, les autres devinent |
-| Blind test | De vraies musiques, dans plus de cent thèmes à choisir ou tout mélangées |
+| Blind test | De vraies musiques : écris le titre ou l'artiste, le plus rapide gagne plus de points |
 | Tour du monde | Monuments et silhouettes de pays à placer sur la carte |
 | Logo mystère | Un logo se dévoile, le premier qui buzze répond |
 | Arcade du réveillon | Les cinq mini-jeux d'action à la suite |
@@ -34,7 +34,9 @@ Sans fichier ZIP (Mac, Linux ou développeurs) : installe [Node.js](https://node
 
 Dans la grande soirée, le meilleur de chaque manche gagne un éclat, et les épreuves et les questions sont tirées au hasard, en évitant celles que vous avez déjà vues.
 
-**Blind test :** le PC a besoin d'Internet. Les morceaux sont tirés au hasard en direct, et le jeu lit l'extrait de 30 secondes que Deezer ou Apple Music proposent en écoute libre, sans rien garder. Dans le mode Blind test, clique sur **Choisir parmi … thèmes** pour prendre Disney, la WWE, les années 80 ou un seul artiste. Sans Internet, ce mode ne démarre pas, et la grande soirée joue d'autres épreuves à la place.
+**Blind test :** sur la télé, choisis les catégories (109, dont Nouvel An), le nombre de manches (5 à 30) et le temps pour trouver (5 à 30 secondes). Tout le monde cherche en même temps et écrit le titre ou l'artiste sur son téléphone, autant de fois qu'il veut. Une réponse vaut 200 points au début, 100 à la fin du temps. Trouver les deux ajoute 100 points, être le premier en ajoute 50. **Voir les propositions** affiche quatre choix, avec un seul essai et moitié moins de points.
+
+Le PC a besoin d'Internet. Le jeu lit en direct l'extrait de 30 secondes que Deezer ou Apple Music proposent en écoute libre, sans rien garder. Sans Internet, ce mode ne démarre pas, et la grande soirée joue d'autres épreuves à la place.
 
 **Voix du présentateur :** elle est lue par la voix française de Windows et jouée par la page, comme la musique. Elle passe donc sur la télé quand tu diffuses l'onglet avec Caster. La fenêtre noire du jeu affiche « Voix : Microsoft … » quand ça marche. Si elle affiche « Voix : celle du navigateur », Windows n'a pas de voix française utilisable, et la voix sort sur le PC.
 
